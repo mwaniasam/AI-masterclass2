@@ -1,6 +1,6 @@
 # AI Masterclass — Phase II (Track B: Data Analyst)
 
-Projects, scripts, datasets, and written exercises from Phase II of the AI Masterclass (Data Analyst track). Each week is organized into self-contained folders with consistent naming (`week_1/`, `week_2/`, `week_3/`), a single `requirements.txt`, and relative paths inside every script so any analysis can be reproduced directly from the repository root.
+Projects, scripts, datasets, and written exercises from Phase II of the AI Masterclass (Data Analyst track). Each week is organized into self-contained folders with consistent naming (`week_1/`, `week_2/`, `week_3/`, `week_4/`), a single `requirements.txt`, and relative paths inside every script so any analysis can be reproduced directly from the repository root.
 
 ---
 
@@ -57,33 +57,46 @@ AI-masterclass2/
 |       |-- price.txt
 |       \-- README.md
 |
-\-- week_3/                                          # Advanced data analysis (pandas, stats, charts)
-    |-- README.md                                    # Week 3 overview and findings
-    |-- day11_nakuru_dairy/
-    |   |-- data/                                    # daily_collection.csv, farmer_details.csv, summary CSV
-    |   |-- dairy_zone_analysis.py
+|-- week_3/                                          # Advanced data analysis (pandas, stats, charts)
+|   |-- README.md                                    # Week 3 overview and findings
+|   |-- day11_nakuru_dairy/
+|   |   |-- data/                                    # daily_collection.csv, farmer_details.csv, summary CSV
+|   |   |-- dairy_zone_analysis.py
+|   |   \-- notes.md
+|   |-- day12_nairobi_supermarket/
+|   |   |-- data/                                    # nairobi_supermarket_transactions.csv
+|   |   |-- charts/                                  # supermarket_traffic_trend.png
+|   |   |-- supermarket_traffic_analysis.py
+|   |   \-- notes.md
+|   |-- day13_mombasa_mfi_loans/
+|   |   |-- data/                                    # mombasa_mfi_loans.csv
+|   |   |-- charts/                                  # loan_amount_distribution.png
+|   |   |-- loan_statistical_analysis.py
+|   |   \-- notes.md
+|   |-- day14_kisumu_schools/
+|   |   |-- data/                                    # kisumu_school_attendance.csv, infrastructure CSV
+|   |   |-- charts/                                  # school_attendance_vs_classrooms.png
+|   |   |-- school_infrastructure_attendance_analysis.py
+|   |   \-- notes.md
+|   \-- day15_nairobi_produce_market/                # Tagged week3-v1.0
+|       |-- data/                                    # produce_daily_prices.csv, vegetable_metadata.csv
+|       |-- charts/                                  # Trends, volatility, and monthly heatmap charts
+|       |-- produce_market_analysis.py
+|       |-- notes.md
+|       \-- README.md
+|
+\-- week_4/                                          # SQL for data (SQLite, joins, subqueries)
+    |-- README.md                                    # Week 4 overview and findings
+    |-- day16_sql_basics/
+    |   |-- data/                                    # distributor_orders.db, schema_and_seed.sql
+    |   |-- charts/                                  # county_revenue_summary.png
+    |   |-- wholesale_orders_analysis.py
     |   \-- notes.md
-    |-- day12_nairobi_supermarket/
-    |   |-- data/                                    # nairobi_supermarket_transactions.csv
-    |   |-- charts/                                  # supermarket_traffic_trend.png
-    |   |-- supermarket_traffic_analysis.py
-    |   \-- notes.md
-    |-- day13_mombasa_mfi_loans/
-    |   |-- data/                                    # mombasa_mfi_loans.csv
-    |   |-- charts/                                  # loan_amount_distribution.png
-    |   |-- loan_statistical_analysis.py
-    |   \-- notes.md
-    |-- day14_kisumu_schools/
-    |   |-- data/                                    # kisumu_school_attendance.csv, infrastructure CSV
-    |   |-- charts/                                  # school_attendance_vs_classrooms.png
-    |   |-- school_infrastructure_attendance_analysis.py
-    |   \-- notes.md
-    \-- day15_nairobi_produce_market/                # Tagged week3-v1.0
-        |-- data/                                    # produce_daily_prices.csv, vegetable_metadata.csv
-        |-- charts/                                  # Trends, volatility, and monthly heatmap charts
-        |-- produce_market_analysis.py
-        |-- notes.md
-        \-- README.md
+    \-- day17_joins_and_subqueries/
+        |-- data/                                    # distributor_crm.db, schema_and_seed.sql
+        |-- charts/                                  # tier_revenue_and_top_county_customers.png
+        |-- customer_revenue_joins.py
+        \-- notes.md
 ```
 
 ---
@@ -124,3 +137,15 @@ Five self-contained Kenyan data analysis projects using pandas, NumPy, SciPy, an
 | 13 | [Mombasa MFI Loans](week_3/day13_mombasa_mfi_loans/) | 8 commercial outliers above KES 69,938; loan size correlates with repayment lag ($r = 0.57$) | `python3 week_3/day13_mombasa_mfi_loans/loan_statistical_analysis.py` |
 | 14 | [Kisumu Schools](week_3/day14_kisumu_schools/) | Cleaned messy names & duplicates; classrooms ($r = 0.74$) and water (+11.6% pts) drive attendance | `python3 week_3/day14_kisumu_schools/school_infrastructure_attendance_analysis.py` |
 | 15 | [Nairobi Produce Market](week_3/day15_nairobi_produce_market/) | 6-month Wakulima prices (`week3-v1.0`): Tomatoes most volatile (CV = 33.5%, peak May 8 at KES 220.3/kg) | `python3 week_3/day15_nairobi_produce_market/produce_market_analysis.py` |
+
+---
+
+## Week 4: SQL for Data
+
+SQLite and Python database reporting projects. Full findings are in [`week_4/README.md`](week_4/README.md).
+
+| Day | Project | Key Result | Run Command |
+|:---:|:---|:---|:---|
+| 16 | [Wholesale Orders SQL Basics](week_4/day16_sql_basics/) | 24-row SQLite DB & 5 weekly reports; Nairobi leads revenue (KES 388,750), 6 pending orders > KES 50k | `python3 week_4/day16_sql_basics/wholesale_orders_analysis.py` |
+| 17 | [Customer Tier Joins & Subqueries](week_4/day17_joins_and_subqueries/) | Gold tier drives KES 1,486,200; 4 repeat accounts (>3 orders); window-ranked county leaders + dormant check | `python3 week_4/day17_joins_and_subqueries/customer_revenue_joins.py` |
+
