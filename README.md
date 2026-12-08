@@ -1,6 +1,6 @@
 # AI Masterclass — Phase II (Track B: Data Analyst)
 
-Projects, scripts, datasets, and written exercises from Phase II of the AI Masterclass (Data Analyst track). Each week is organized into self-contained folders with consistent naming (`week_1/`, `week_2/`, `week_3/`, `week_4/`), a single `requirements.txt`, and relative paths inside every script so any analysis can be reproduced directly from the repository root.
+Projects, scripts, datasets, and written exercises from Phase II of the AI Masterclass (Data Analyst track). Each week is organized into self-contained folders with consistent naming (`week_1/`, `week_2/`, `week_3/`, `week_4/`, `week_5/`), a single `requirements.txt`, and relative paths inside every script so any analysis can be reproduced directly from the repository root.
 
 ---
 
@@ -85,34 +85,45 @@ AI-masterclass2/
 |       |-- notes.md
 |       \-- README.md
 |
-\-- week_4/                                          # SQL for data (SQLite, joins, subqueries, analytics)
-    |-- README.md                                    # Week 4 overview and findings
-    |-- day16_sql_basics/
-    |   |-- data/                                    # distributor_orders.db, schema_and_seed.sql
-    |   |-- charts/                                  # county_revenue_summary.png
-    |   |-- wholesale_orders_analysis.py
+|-- week_4/                                          # SQL for data (SQLite, joins, subqueries, analytics)
+|   |-- README.md                                    # Week 4 overview and findings
+|   |-- day16_sql_basics/
+|   |   |-- data/                                    # distributor_orders.db, schema_and_seed.sql
+|   |   |-- charts/                                  # county_revenue_summary.png
+|   |   |-- wholesale_orders_analysis.py
+|   |   \-- notes.md
+|   |-- day17_joins_and_subqueries/
+|   |   |-- data/                                    # distributor_crm.db, schema_and_seed.sql
+|   |   |-- charts/                                  # tier_revenue_and_top_county_customers.png
+|   |   |-- customer_revenue_joins.py
+|   |   \-- notes.md
+|   |-- day18_connecting_python_to_database/
+|   |   |-- data/                                    # distributor_sales.db, schema_and_seed.sql
+|   |   |-- charts/                                  # october_county_product_revenue.png
+|   |   |-- county_report_automation.py
+|   |   \-- notes.md
+|   |-- day19_writing_analytical_queries/
+|   |   |-- data/                                    # distributor_analytics.db, schema_and_seed.sql
+|   |   |-- charts/                                  # cfo_analytical_trends.png
+|   |   |-- analytical_queries.py
+|   |   \-- notes.md
+|   \-- day20_kisumu_fish_market/                # Tagged week4-v1.0
+|       |-- data/                                    # kisumu_fish_market.db, schema_and_seed.sql
+|       |-- charts/                                  # kisumu_fish_market_summary.png
+|       |-- fish_market_analysis.py
+|       |-- notes.md
+|       \-- README.md
+|
+\-- week_5/                                          # Dashboards and reporting (Streamlit)
+    |-- README.md                                    # Week 5 overview and run commands
+    |-- day21_nakuru_attendance_dashboard/
+    |   |-- data/                                    # nakuru_daily_attendance.csv
+    |   |-- app.py
     |   \-- notes.md
-    |-- day17_joins_and_subqueries/
-    |   |-- data/                                    # distributor_crm.db, schema_and_seed.sql
-    |   |-- charts/                                  # tier_revenue_and_top_county_customers.png
-    |   |-- customer_revenue_joins.py
-    |   \-- notes.md
-    |-- day18_connecting_python_to_database/
-    |   |-- data/                                    # distributor_sales.db, schema_and_seed.sql
-    |   |-- charts/                                  # october_county_product_revenue.png
-    |   |-- county_report_automation.py
-    |   \-- notes.md
-    |-- day19_writing_analytical_queries/
-    |   |-- data/                                    # distributor_analytics.db, schema_and_seed.sql
-    |   |-- charts/                                  # cfo_analytical_trends.png
-    |   |-- analytical_queries.py
-    |   \-- notes.md
-    \-- day20_kisumu_fish_market/                # Tagged week4-v1.0
-        |-- data/                                    # kisumu_fish_market.db, schema_and_seed.sql
-        |-- charts/                                  # kisumu_fish_market_summary.png
-        |-- fish_market_analysis.py
-        |-- notes.md
-        \-- README.md
+    \-- day22_teacher_attendance_portal/
+        |-- data/                                    # term3_all_classes.csv + 2 teacher sample CSVs
+        |-- app.py
+        \-- notes.md
 ```
 
 ---
@@ -168,5 +179,14 @@ SQLite and Python database reporting projects. Full findings are in [`week_4/REA
 | 19 | [Writing Analytical Queries](week_4/day19_writing_analytical_queries/) | County status mix, 3 gold accounts with 2+ MoM `LAG` streaks, KES 1,883,300 cumulative revenue + index check | `python3 week_4/day19_writing_analytical_queries/analytical_queries.py` |
 | 20 | [Kisumu Fish Market Project](week_4/day20_kisumu_fish_market/) | 60-row Q3 analysis (`week4-v1.0`): top 3 vendors drive 58.2%, retail earns +14.7%/kg, revenue up +92.8% Jul–Sep | `python3 week_4/day20_kisumu_fish_market/fish_market_analysis.py` |
 
+---
 
+## Week 5: Dashboards and Reporting
+
+Interactive Streamlit dashboards and executive reporting projects. Full details are in [`week_5/README.md`](week_5/README.md).
+
+| Day | Project | Key Result | Run Command |
+|:---:|:---|:---|:---|
+| 21 | [Nakuru Attendance Monitor](week_5/day21_nakuru_attendance_dashboard/) | 10-week principal dashboard across 5 classes; last 30 days at 88.6% (`Form 3 Central` drops to 77.5%) | `streamlit run week_5/day21_nakuru_attendance_dashboard/app.py` |
+| 22 | [Teacher Attendance Portal](week_5/day22_teacher_attendance_portal/) | CSV upload, class/date filters, cached loader, dual charts, CSV export; verified across 2 teacher files | `streamlit run week_5/day22_teacher_attendance_portal/app.py` |
 
