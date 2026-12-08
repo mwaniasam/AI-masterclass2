@@ -14,12 +14,33 @@ week_5/
 |   |   \-- nakuru_daily_attendance.csv
 |   |-- app.py
 |   \-- notes.md
-\-- day22_teacher_attendance_portal/
+|-- day22_teacher_attendance_portal/
+|   |-- data/
+|   |   |-- term3_all_classes.csv
+|   |   |-- teacher_form2_north.csv
+|   |   \-- teacher_form4_south.csv
+|   |-- app.py
+|   \-- notes.md
+|-- day23_ngo_nutrition_storytelling/
+|   |-- data/
+|   |   \-- ngo_nutrition_outcomes.csv
+|   |-- charts/
+|   |   |-- finding1_county_performance.png
+|   |   |-- finding2_attendance_vs_weight_gain.png
+|   |   \-- finding3_age_group_outcomes.png
+|   |-- nutrition_storytelling.py
+|   \-- notes.md
+\-- day24_automated_ngo_reports/
     |-- data/
-    |   |-- term3_all_classes.csv
-    |   |-- teacher_form2_north.csv
-    |   \-- teacher_form4_south.csv
-    |-- app.py
+    |   \-- ngo_nutrition_outcomes.csv
+    |-- charts/
+    |   |-- county_weight_gain.png
+    |   |-- attendance_vs_gain.png
+    |   \-- age_group_weight_gain.png
+    |-- reports/
+    |   |-- report_2026-12-07.html
+    |   \-- report_2026-12-08.html
+    |-- generate_weekly_report.py
     \-- notes.md
 ```
 
@@ -47,6 +68,31 @@ Extends the attendance dashboard with CSV upload (`st.file_uploader`), class dro
 
 ```bash
 streamlit run week_5/day22_teacher_attendance_portal/app.py
+```
+
+---
+
+## Day 23: Data Storytelling (Nairobi NGO Nutrition Outcomes)
+
+Translates 6-month outcomes across 180 enrollees (`Kajiado`, `Kiambu`, `Turkana`) into three plain-language donor headlines and dedicated 300 DPI charts:
+
+1. **Kajiado clinics delivered the strongest child and maternal recovery gains** (`3.71 kg` vs. Kiambu `3.31 kg` and Turkana `2.67 kg`).
+2. **Participants who attended nutrition sessions consistently gained more weight** ($r = 0.797$).
+3. **Younger children aged six to twenty-three months responded fastest to support** (`3.73 kg` vs. `3.14 kg` for 24–59 months and `2.82 kg` for Pregnant & Lactating).
+
+```bash
+python3 week_5/day23_ngo_nutrition_storytelling/nutrition_storytelling.py
+```
+
+---
+
+## Day 24: Automated Reports (Weekly Monday 07:00 HTML Report)
+
+Generates three PNG charts, embeds them as base64 data URIs inside self-contained dated HTML reports (`reports/report_YYYY-MM-DD.html`), and supports Monday 07:00 scheduling via `schedule`:
+
+```bash
+python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py
+python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py --schedule
 ```
 
 ---

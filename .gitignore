@@ -9,6 +9,7 @@ venv/
 
 # Cached API outputs and local scratch files
 *.json
+*.log
 field_manual.md
 /week-1/requests
 /week_1/requests

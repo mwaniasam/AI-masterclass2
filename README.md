@@ -114,15 +114,26 @@ AI-masterclass2/
 |       |-- notes.md
 |       \-- README.md
 |
-\-- week_5/                                          # Dashboards and reporting (Streamlit)
+\-- week_5/                                          # Dashboards and reporting (Streamlit, storytelling, HTML reports)
     |-- README.md                                    # Week 5 overview and run commands
     |-- day21_nakuru_attendance_dashboard/
     |   |-- data/                                    # nakuru_daily_attendance.csv
     |   |-- app.py
     |   \-- notes.md
-    \-- day22_teacher_attendance_portal/
-        |-- data/                                    # term3_all_classes.csv + 2 teacher sample CSVs
-        |-- app.py
+    |-- day22_teacher_attendance_portal/
+    |   |-- data/                                    # term3_all_classes.csv + 2 teacher sample CSVs
+    |   |-- app.py
+    |   \-- notes.md
+    |-- day23_ngo_nutrition_storytelling/
+    |   |-- data/                                    # ngo_nutrition_outcomes.csv
+    |   |-- charts/                                  # 3 plain-language donor charts
+    |   |-- nutrition_storytelling.py
+    |   \-- notes.md
+    \-- day24_automated_ngo_reports/
+        |-- data/                                    # ngo_nutrition_outcomes.csv
+        |-- charts/                                  # 3 embedded PNG charts
+        |-- reports/                                 # Self-contained dated HTML reports
+        |-- generate_weekly_report.py
         \-- notes.md
 ```
 
@@ -189,4 +200,6 @@ Interactive Streamlit dashboards and executive reporting projects. Full details 
 |:---:|:---|:---|:---|
 | 21 | [Nakuru Attendance Monitor](week_5/day21_nakuru_attendance_dashboard/) | 10-week principal dashboard across 5 classes; last 30 days at 88.6% (`Form 3 Central` drops to 77.5%) | `streamlit run week_5/day21_nakuru_attendance_dashboard/app.py` |
 | 22 | [Teacher Attendance Portal](week_5/day22_teacher_attendance_portal/) | CSV upload, class/date filters, cached loader, dual charts, CSV export; verified across 2 teacher files | `streamlit run week_5/day22_teacher_attendance_portal/app.py` |
+| 23 | [NGO Nutrition Storytelling](week_5/day23_ngo_nutrition_storytelling/) | 3 plain-language donor charts across 180 enrollees: Kajiado leads (3.71 kg), attendance ($r = 0.797$), 6–23 mo cohort | `python3 week_5/day23_ngo_nutrition_storytelling/nutrition_storytelling.py` |
+| 24 | [Automated NGO Weekly Reports](week_5/day24_automated_ngo_reports/) | Self-contained dated HTML (`report_YYYY-MM-DD.html`) with 3 base64 PNGs + Monday 07:00 scheduler | `python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py` |
 
