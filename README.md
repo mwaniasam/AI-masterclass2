@@ -85,17 +85,27 @@ AI-masterclass2/
 |       |-- notes.md
 |       \-- README.md
 |
-\-- week_4/                                          # SQL for data (SQLite, joins, subqueries)
+\-- week_4/                                          # SQL for data (SQLite, joins, subqueries, analytics)
     |-- README.md                                    # Week 4 overview and findings
     |-- day16_sql_basics/
     |   |-- data/                                    # distributor_orders.db, schema_and_seed.sql
     |   |-- charts/                                  # county_revenue_summary.png
     |   |-- wholesale_orders_analysis.py
     |   \-- notes.md
-    \-- day17_joins_and_subqueries/
-        |-- data/                                    # distributor_crm.db, schema_and_seed.sql
-        |-- charts/                                  # tier_revenue_and_top_county_customers.png
-        |-- customer_revenue_joins.py
+    |-- day17_joins_and_subqueries/
+    |   |-- data/                                    # distributor_crm.db, schema_and_seed.sql
+    |   |-- charts/                                  # tier_revenue_and_top_county_customers.png
+    |   |-- customer_revenue_joins.py
+    |   \-- notes.md
+    |-- day18_connecting_python_to_database/
+    |   |-- data/                                    # distributor_sales.db, schema_and_seed.sql
+    |   |-- charts/                                  # october_county_product_revenue.png
+    |   |-- county_report_automation.py
+    |   \-- notes.md
+    \-- day19_writing_analytical_queries/
+        |-- data/                                    # distributor_analytics.db, schema_and_seed.sql
+        |-- charts/                                  # cfo_analytical_trends.png
+        |-- analytical_queries.py
         \-- notes.md
 ```
 
@@ -148,4 +158,7 @@ SQLite and Python database reporting projects. Full findings are in [`week_4/REA
 |:---:|:---|:---|:---|
 | 16 | [Wholesale Orders SQL Basics](week_4/day16_sql_basics/) | 24-row SQLite DB & 5 weekly reports; Nairobi leads revenue (KES 388,750), 6 pending orders > KES 50k | `python3 week_4/day16_sql_basics/wholesale_orders_analysis.py` |
 | 17 | [Customer Tier Joins & Subqueries](week_4/day17_joins_and_subqueries/) | Gold tier drives KES 1,486,200; 4 repeat accounts (>3 orders); window-ranked county leaders + dormant check | `python3 week_4/day17_joins_and_subqueries/customer_revenue_joins.py` |
+| 18 | [Connecting Python to a Database](week_4/day18_connecting_python_to_database/) | Parameterized `get_county_report()` + `to_sql()` enrichment; Nairobi Oct leads at KES 321,200 | `python3 week_4/day18_connecting_python_to_database/county_report_automation.py` |
+| 19 | [Writing Analytical Queries](week_4/day19_writing_analytical_queries/) | County status mix, 3 gold accounts with 2+ MoM `LAG` streaks, KES 1,883,300 cumulative revenue + index check | `python3 week_4/day19_writing_analytical_queries/analytical_queries.py` |
+
 

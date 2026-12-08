@@ -17,13 +17,29 @@ week_4/
 |   |   \-- county_revenue_summary.png
 |   |-- wholesale_orders_analysis.py
 |   \-- notes.md
-\-- day17_joins_and_subqueries/
+|-- day17_joins_and_subqueries/
+|   |-- data/
+|   |   |-- distributor_crm.db
+|   |   \-- schema_and_seed.sql
+|   |-- charts/
+|   |   \-- tier_revenue_and_top_county_customers.png
+|   |-- customer_revenue_joins.py
+|   \-- notes.md
+|-- day18_connecting_python_to_database/
+|   |-- data/
+|   |   |-- distributor_sales.db
+|   |   \-- schema_and_seed.sql
+|   |-- charts/
+|   |   \-- october_county_product_revenue.png
+|   |-- county_report_automation.py
+|   \-- notes.md
+\-- day19_writing_analytical_queries/
     |-- data/
-    |   |-- distributor_crm.db
+    |   |-- distributor_analytics.db
     |   \-- schema_and_seed.sql
     |-- charts/
-    |   \-- tier_revenue_and_top_county_customers.png
-    |-- customer_revenue_joins.py
+    |   \-- cfo_analytical_trends.png
+    |-- analytical_queries.py
     \-- notes.md
 ```
 
@@ -55,6 +71,45 @@ Normalizes distributor tracking into `customers` and `orders` tables with foreig
 
 ```bash
 python3 week_4/day17_joins_and_subqueries/customer_revenue_joins.py
+```
+
+---
+
+## Day 18: Connecting Python to a Database (Automated County Reports)
+
+Automates weekly SQL reporting via `get_county_report(county, start_date, end_date)` using `?` parameterized queries, empty-state handling, and `DataFrame.to_sql("orders_enriched")`:
+
+```python
+get_county_report("Nairobi", "2026-10-01", "2026-10-31")
+```
+
+```text
+                    product  total_orders  total_quantity  total_revenue_kes
+              Rice 25kg Bag             1              40           128000.0
+Maize Flour 2kg Bale (12pk)             1              50            84000.0
+ Bar Soap 1kg Carton (25pc)             1              18            61200.0
+Wheat Flour 2kg Bale (12pk)             1              25            48000.0
+```
+
+- **October Active Totals**: Nairobi KES 321,200 (4 orders), Mombasa KES 270,700 (4 orders), Kisumu KES 229,200 (3 orders), Nakuru KES 164,550 (3 orders), Turkana (0 orders, handled cleanly).
+
+```bash
+python3 week_4/day18_connecting_python_to_database/county_report_automation.py
+```
+
+---
+
+## Day 19: Writing Analytical Queries (CFO Board Report)
+
+Answers three board-level trend questions across 4 months (`Jul-Oct 2026`) using conditional aggregation, `LAG()` window streaks, cumulative `SUM() OVER`, and `EXPLAIN QUERY PLAN` index checks:
+
+- **County Fulfillment Mix**: Kisumu and Mombasa lead fulfillment at 71.4% completed orders (14.3% pending, 14.3% cancelled across 7 orders each), whereas Nairobi (66.7% completed, 22.2% pending, 11.1% cancelled), Nakuru (66.7% completed, 16.7% pending, 16.7% cancelled), and Eldoret (66.7% completed, 33.3% pending) carry higher unfinished order exposure.
+- **Consecutive MoM Growth (`LAG`)**: Three gold-tier accounts (`Hassan Traders`, `Kamau Stores`, and `Otieno Wholesale`) expanded order values for two or more consecutive months—led by `Hassan Traders` growing continuously from KES 64,000 in July to KES 144,000 in October—confirming reliable organic up-sell momentum among core regional buyers.
+- **Cumulative Revenue Running Total**: Active cumulative revenue expanded steadily from KES 50,400 on July 6 to KES 1,883,300 by October 25, adding KES 651,950 in October alone as key wholesale accounts scaled reorder sizes.
+- **Query Plan Optimization**: Adding `idx_customers_county` converts `SCAN customers` into `SEARCH customers USING INDEX idx_customers_county (county=?)`.
+
+```bash
+python3 week_4/day19_writing_analytical_queries/analytical_queries.py
 ```
 
 ---
