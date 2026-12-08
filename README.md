@@ -102,11 +102,17 @@ AI-masterclass2/
     |   |-- charts/                                  # october_county_product_revenue.png
     |   |-- county_report_automation.py
     |   \-- notes.md
-    \-- day19_writing_analytical_queries/
-        |-- data/                                    # distributor_analytics.db, schema_and_seed.sql
-        |-- charts/                                  # cfo_analytical_trends.png
-        |-- analytical_queries.py
-        \-- notes.md
+    |-- day19_writing_analytical_queries/
+    |   |-- data/                                    # distributor_analytics.db, schema_and_seed.sql
+    |   |-- charts/                                  # cfo_analytical_trends.png
+    |   |-- analytical_queries.py
+    |   \-- notes.md
+    \-- day20_kisumu_fish_market/                # Tagged week4-v1.0
+        |-- data/                                    # kisumu_fish_market.db, schema_and_seed.sql
+        |-- charts/                                  # kisumu_fish_market_summary.png
+        |-- fish_market_analysis.py
+        |-- notes.md
+        \-- README.md
 ```
 
 ---
@@ -160,5 +166,7 @@ SQLite and Python database reporting projects. Full findings are in [`week_4/REA
 | 17 | [Customer Tier Joins & Subqueries](week_4/day17_joins_and_subqueries/) | Gold tier drives KES 1,486,200; 4 repeat accounts (>3 orders); window-ranked county leaders + dormant check | `python3 week_4/day17_joins_and_subqueries/customer_revenue_joins.py` |
 | 18 | [Connecting Python to a Database](week_4/day18_connecting_python_to_database/) | Parameterized `get_county_report()` + `to_sql()` enrichment; Nairobi Oct leads at KES 321,200 | `python3 week_4/day18_connecting_python_to_database/county_report_automation.py` |
 | 19 | [Writing Analytical Queries](week_4/day19_writing_analytical_queries/) | County status mix, 3 gold accounts with 2+ MoM `LAG` streaks, KES 1,883,300 cumulative revenue + index check | `python3 week_4/day19_writing_analytical_queries/analytical_queries.py` |
+| 20 | [Kisumu Fish Market Project](week_4/day20_kisumu_fish_market/) | 60-row Q3 analysis (`week4-v1.0`): top 3 vendors drive 58.2%, retail earns +14.7%/kg, revenue up +92.8% Jul–Sep | `python3 week_4/day20_kisumu_fish_market/fish_market_analysis.py` |
+
 
 

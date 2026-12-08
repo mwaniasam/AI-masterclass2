@@ -33,14 +33,23 @@ week_4/
 |   |   \-- october_county_product_revenue.png
 |   |-- county_report_automation.py
 |   \-- notes.md
-\-- day19_writing_analytical_queries/
+|-- day19_writing_analytical_queries/
+|   |-- data/
+|   |   |-- distributor_analytics.db
+|   |   \-- schema_and_seed.sql
+|   |-- charts/
+|   |   \-- cfo_analytical_trends.png
+|   |-- analytical_queries.py
+|   \-- notes.md
+\-- day20_kisumu_fish_market/
     |-- data/
-    |   |-- distributor_analytics.db
+    |   |-- kisumu_fish_market.db
     |   \-- schema_and_seed.sql
     |-- charts/
-    |   \-- cfo_analytical_trends.png
-    |-- analytical_queries.py
-    \-- notes.md
+    |   \-- kisumu_fish_market_summary.png
+    |-- fish_market_analysis.py
+    |-- notes.md
+    \-- README.md
 ```
 
 ---
@@ -110,6 +119,20 @@ Answers three board-level trend questions across 4 months (`Jul-Oct 2026`) using
 
 ```bash
 python3 week_4/day19_writing_analytical_queries/analytical_queries.py
+```
+
+---
+
+## Day 20: Project — Kisumu Fish Market Association (Q3 2026)
+
+Combines 60 digital sales records (`3,192.0 kg`, `KES 1,243,025.00`) across 8 market vendors in a county sponsor report (`week4-v1.0`). Full report, summary tables, pricing comparison, and 3-panel chart are in [`day20_kisumu_fish_market/README.md`](day20_kisumu_fish_market/README.md).
+
+- **Top 3 Vendors**: `Achieng Fish Depot` (KES 316,115.00, 25.4%), `Odhiambo Catch Traders` (KES 218,720.00, 17.6%), and `Anyango Fresh Fisheries` (KES 188,835.00, 15.2%) account for **58.2%** of revenue.
+- **Retail vs. Wholesale Profitability**: Retail earns **KES 434.67/kg** weighted average (simple mean KES 442.00/kg) vs. **KES 379.12/kg** for wholesale (+14.7% per-kg margin premium across every species).
+- **Q3 Revenue Trajectory**: Monthly revenue grew **+92.8%** from July (KES 284,225.00) to August (KES 410,860.00, +44.6%) and September (KES 547,940.00, +33.4%).
+
+```bash
+python3 week_4/day20_kisumu_fish_market/fish_market_analysis.py
 ```
 
 ---
