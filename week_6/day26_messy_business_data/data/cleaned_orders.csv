@@ -1,0 +1,35 @@
+order_id,order_date,customer,county,product,amount_kes,channel
+ORD-1001,2026-11-01,Kamau Stores,Nairobi,Cement 50kg,45000.0,M-Pesa
+ORD-1002,2026-11-01,Otieno Wholesale,Kisumu,Cooking Oil 20L,28500.0,M-Pesa
+ORD-1003,2026-11-02,Njoroge Supplies,Nakuru,Sugar 50kg,31200.0,Bank
+ORD-1004,2026-11-02,Hassan Traders,Mombasa,Rice 25kg — Grade 1,64000.0,M-Pesa
+ORD-1005,2026-11-03,Kamau Stores,Nairobi,Cement 50kg,45000.0,M-Pesa
+ORD-1006,2026-11-03,Walk-In Customer,Nairobi,Maize Flour 2kg,12400.0,Cash
+ORD-1007,2026-11-04,Kiprono Hardware,Eldoret,Iron Sheets 3m,52800.5,M-Pesa
+ORD-1008,2026-11-04,Baraka Distributors,Unknown,Steel Rods 12mm,88000.0,Bank
+ORD-1010,2026-11-05,Amina Mart,Mombasa,Cooking Oil 20L,34200.0,M-Pesa
+ORD-1011,2026-11-06,Ochieng Trading,Kisumu,Rice 25kg,42000.0,M-Pesa
+ORD-1012,2026-11-06,Waweru Ltd,Nairobi,Cement 50kg,72000.0,Bank
+ORD-1013,2026-11-07,Waweru Ltd,Nairobi,Cement 50kg,72000.0,Bank
+ORD-1014,2026-11-07,Muthoni General,Nairobi,Sugar 50kg,19500.0,M-Pesa
+ORD-1016,2026-11-08,Karanja Mart,Mombasa,Cooking Oil 20L,29000.0,M-Pesa
+ORD-1017,2026-11-09,Savannah Retail,Nakuru,Maize Flour 2kg,18500.0,Cash
+ORD-1018,2026-11-09,Walk-In Customer,Kisumu,Salt 1kg Bale,6800.0,M-Pesa
+ORD-1019,2026-11-10,Akinyi Stores,Kisumu,Sugar 50kg,24600.0,M-Pesa
+ORD-1020,2026-11-11,Mutua Wholesale,Thika,Rice 25kg,39500.0,M-Pesa
+ORD-1021,2026-11-11,Kiptoo Builders,Eldoret,Cement 50kg,91000.0,Bank
+ORD-1022,2026-11-12,Fatuma Traders,Mombasa,Cooking Oil 20L,41250.0,M-Pesa
+ORD-1024,2026-11-13,Rift Valley Mart,Nakuru,Paint 20L — Blue,27400.0,M-Pesa
+ORD-1025,2026-11-13,Coastline Wholesalers,Mombasa,Rice 25kg,58000.0,Bank
+ORD-1026,2026-11-14,Omondi Supplies,Kisumu,Maize Flour 2kg,16200.0,M-Pesa
+ORD-1027,2026-11-14,Maina Distributors,Nairobi,Cement 50kg,84000.0,Bank
+ORD-1028,2026-11-15,Walk-In Customer,Unknown,Sugar 50kg,11500.0,Cash
+ORD-1029,2026-11-15,Kiprop Agro,Eldoret,Animal Feed 70kg,33800.0,M-Pesa
+ORD-1030,2026-11-16,Njoroge Supplies,Nakuru,Cooking Oil 20L,26900.0,M-Pesa
+ORD-1031,2026-11-16,Hassan Traders,Mombasa,Rice 25kg,64000.0,M-Pesa
+ORD-1032,2026-11-17,Wanjiku Stores,Nairobi,Maize Flour 2kg,21300.0,M-Pesa
+ORD-1033,2026-11-17,Otieno Wholesale,Kisumu,Cooking Oil 20L,28500.0,M-Pesa
+ORD-1034,2026-11-18,Kamau Stores,Nairobi,Cement 50kg,54000.0,M-Pesa
+ORD-1036,2026-11-19,Chebet Agrovet,Eldoret,Animal Feed 70kg,37500.0,M-Pesa
+ORD-1037,2026-11-19,Amina Mart,Mombasa,Rice 25kg,49500.0,M-Pesa
+ORD-1038,2026-11-20,Savannah Retail,Nakuru,Sugar 50kg,22800.0,M-Pesa

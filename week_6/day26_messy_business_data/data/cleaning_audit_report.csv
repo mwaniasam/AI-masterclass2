@@ -1,0 +1,7 @@
+order_id,customer,county,amount_raw,action,reason
+ORD-1009,Mwangi Enterprises,Nairobi,-,Dropped,Missing/unparseable amount
+ORD-1015,Chebet Agrovet,Eldoret,,Dropped,Missing/unparseable amount
+ORD-1023,Ndegwa Hardware,Nairobi,0,Dropped,Negative/zero amount (reversal or void)
+ORD-1035,Baraka Distributors,Nairobi,KES -4500,Dropped,Negative/zero amount (reversal or void)
+ORD-1001,Kamau Stores,Nairobi,"KES 45,000",Removed Duplicate,"Duplicate entry matching (2026-11-01, Kamau Stores, KES 45,000)"
+ORD-1019-DUP,Akinyi Stores,Kisumu,"24,600",Removed Duplicate,"Duplicate entry matching (2026-11-10, Akinyi Stores, KES 24,600)"

@@ -146,6 +146,14 @@ AI-masterclass2/
         |-- README.md
         |-- requirements.txt
         \-- styles.py
+|-- week_6/
+|   |-- README.md
+|   \-- day26_messy_business_data/
+|       |-- data/                                    # messy_orders_cp1252.csv, cleaned_orders.csv, cleaning_audit_report.csv
+|       |-- charts/                                  # cleaning_impact_summary.png
+|       |-- cleaning_pipeline.py
+|       |-- notes.md
+|       \-- README.md
 ```
 
 ---
@@ -215,3 +223,12 @@ Interactive Streamlit dashboards and executive reporting projects. Full details 
 | 24 | [Automated NGO Weekly Reports](week_5/day24_automated_ngo_reports/) | Self-contained dated HTML (`report_YYYY-MM-DD.html`) with 3 base64 PNGs + Monday 07:00 scheduler | `python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py` |
 | 25 | [M-Pesa Business Tracker](week_5/day25_mpesa_business_tracker/) | Light Editorial SaaS workbench (`week5-v1.5`, [Live App](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/)): `562` tx, Net `+KES 572,064`, Gross Inflows `KES 1,961,232`, Float `KES 717,064`, Fees `KES 8,411` | `streamlit run week_5/day25_mpesa_business_tracker/app.py` |
 
+---
+
+## Week 6: Business Data Work
+
+Applied data cleaning, KPI definitions, cohort/retention analysis, Excel automation, and business reporting workflows. Full details are in [`week_6/README.md`](week_6/README.md).
+
+| Day | Project | Key Result | Run Command |
+|:---:|:---|:---|:---|
+| 26 | [Messy Business Data](week_6/day26_messy_business_data/) | `cp1252` pipeline cleans `40` raw rows -> `34` valid (`KES 1,392,650.50`), quarantines `4` invalid & `2` duplicates, consolidates `25` county variants -> `7` | `python3 week_6/day26_messy_business_data/cleaning_pipeline.py` |
