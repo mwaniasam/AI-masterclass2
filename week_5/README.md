@@ -111,9 +111,9 @@ python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py --schedule
 
 ## Day 25: Project — M-Pesa Business Tracker
 
-Modular Dark Fintech Slate 5-tab dashboard (`week5-v1.3`, live at [https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/)) built on a 90-day Kenyan SME statement (`562` rows, `556` completed, `6` failed excluded) with Executive Overview, Day×Hour Peak-Hours Heatmap, Fee Leakage & Expense Control, Customer & Supplier CRM, Anomaly Radar, and 4-sheet Excel export. Full details are in [`day25_mpesa_business_tracker/README.md`](day25_mpesa_business_tracker/README.md).
+Modular Light Editorial SaaS workbench (`week5-v1.4`, live at [https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/)) built on a 90-day Kenyan SME statement (`562` rows, `556` completed, `6` failed excluded) with left-rail workspace navigation, compact popover filters, inline SVG sparklines, Treasury & Working Capital scorecard, Priority Action Queue, Day×Hour Revenue Matrix, Fee Leakage & Expenses, Customer & Supplier CRM, Anomaly Radar, and 4-sheet Excel export. Full details are in [`day25_mpesa_business_tracker/README.md`](day25_mpesa_business_tracker/README.md).
 
-- **Verified Totals**: Net Cash Flow **+KES 572,064**, Gross Inflows **KES 1,961,232**, Outflows **KES 1,380,758**, M-Pesa Fees **KES 8,411** (`0.43%` of revenue), `8` anomalies flagged.
+- **Verified Totals**: Net Cash Flow **+KES 572,064**, Gross Inflows **KES 1,961,232**, Outflows **KES 1,380,758**, M-Pesa Fees **KES 8,411** (`0.43%` of revenue), Closing Float **KES 717,064**, `8` anomalies flagged.
 
 ```bash
 streamlit run week_5/day25_mpesa_business_tracker/app.py

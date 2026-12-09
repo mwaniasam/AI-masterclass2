@@ -1,276 +1,786 @@
-"""Visual design system, Dark Fintech Slate CSS, and HTML KPI card helpers."""
+"""Visual design system: Light Editorial Fintech palette, SaaS CSS shell, and HTML/SVG components."""
 
 import html
+from typing import Iterable
 
 PALETTE = {
-    "bg": "#0A0E17",
-    "surface": "#121826",
-    "surface_elevated": "#182032",
-    "border": "rgba(255, 255, 255, 0.08)",
-    "border_hover": "rgba(255, 255, 255, 0.16)",
-    "emerald": "#00B359",
-    "emerald_soft": "rgba(0, 179, 89, 0.14)",
-    "sky": "#38BDF8",
-    "sky_soft": "rgba(56, 189, 248, 0.14)",
-    "rose": "#F43F5E",
-    "rose_soft": "rgba(244, 63, 94, 0.14)",
-    "amber": "#F59E0B",
-    "amber_soft": "rgba(245, 158, 11, 0.14)",
-    "text": "#F8FAFC",
-    "muted": "#94A3B8",
-    "grid": "rgba(255, 255, 255, 0.06)",
+    "bg": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "surface_subtle": "#F1F5F9",
+    "border": "#E2E8F0",
+    "border_hover": "#CBD5E1",
+    "emerald": "#059669",
+    "emerald_light": "#10B981",
+    "emerald_soft": "#ECFDF5",
+    "indigo": "#4F46E5",
+    "indigo_soft": "#EEF2FF",
+    "slate_ink": "#0F172A",
+    "slate_mid": "#334155",
+    "muted": "#64748B",
+    "faint": "#94A3B8",
+    "rose": "#E11D48",
+    "rose_soft": "#FFF1F2",
+    "amber": "#D97706",
+    "amber_soft": "#FFFBEB",
+    "grid": "#E2E8F0",
 }
 
 FINTECH_CSS = """
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap');
 
   html, body, [class*="css"] {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: #0F172A;
+    -webkit-font-smoothing: antialiased;
   }
 
   .stApp {
-    background-color: #0A0E17;
-    color: #F8FAFC;
+    background-color: #F8FAFC;
+    color: #0F172A;
   }
 
   .block-container {
-    padding-top: 1.25rem;
-    padding-bottom: 2.5rem;
-    max-width: 1320px;
+    padding-top: 1.4rem;
+    padding-bottom: 3rem;
+    padding-left: 2.2rem;
+    padding-right: 2.2rem;
+    max-width: 1360px;
   }
 
-  #MainMenu { visibility: hidden; }
-  footer { visibility: hidden; }
+  /* Hide default Streamlit prototype chrome */
+  #MainMenu, footer, .stAppDeployButton, [data-testid="stDeployButton"] {
+    display: none !important;
+  }
   header[data-testid="stHeader"] {
-    background: rgba(10, 14, 23, 0.72);
-    backdrop-filter: blur(8px);
+    background: transparent;
+    height: 2.2rem;
   }
 
-  /* Sidebar Dark Fintech Surface */
+  /* Left Navigation Rail */
   section[data-testid="stSidebar"] {
-    background-color: #0E1420;
-    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    background-color: #FFFFFF;
+    border-right: 1px solid #E2E8F0;
+    width: 268px !important;
   }
-  section[data-testid="stSidebar"] .stMarkdown h2,
-  section[data-testid="stSidebar"] .stMarkdown h3 {
-    color: #F8FAFC;
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
+  section[data-testid="stSidebar"] > div:first-child {
+    padding-top: 1.1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
 
-  /* Top Workspace Header */
-  .topbar {
+  /* Transform sidebar radio into crisp SaaS navigation links */
+  section[data-testid="stSidebar"] div[role="radiogroup"] {
+    gap: 4px;
+  }
+  section[data-testid="stSidebar"] div[role="radiogroup"] > label {
+    display: flex;
+    align-items: center;
+    padding: 9px 12px;
+    border-radius: 8px;
+    margin: 0;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #475569;
+  }
+  section[data-testid="stSidebar"] div[role="radiogroup"] > label:hover {
+    background-color: #F8FAFC;
+    color: #0F172A;
+  }
+  section[data-testid="stSidebar"] div[role="radiogroup"] > label[data-checked="true"],
+  section[data-testid="stSidebar"] div[role="radiogroup"] > label:has(input:checked) {
+    background-color: #ECFDF5;
+    border-color: #D1FAE5;
+    color: #065F46;
+    font-weight: 600;
+  }
+  /* Hide raw radio circle indicators in sidebar nav */
+  section[data-testid="stSidebar"] div[role="radiogroup"] > label > div:first-child {
+    display: none !important;
+  }
+
+  .nav-section-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #94A3B8;
+    margin: 14px 4px 6px 4px;
+  }
+
+  /* Brand Identity Card in Sidebar */
+  .brand-card {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 10px 12px;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  .brand-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    color: #FFFFFF;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    letter-spacing: 0.02em;
+  }
+  .brand-name {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #0F172A;
+    line-height: 1.2;
+  }
+  .brand-meta {
+    font-size: 11.5px;
+    color: #64748B;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 2px;
+  }
+  .status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #10B981;
+    display: inline-block;
+  }
+
+  /* Workspace Header */
+  .page-header {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
     padding-bottom: 14px;
-    margin-bottom: 18px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    margin-bottom: 14px;
+    border-bottom: 1px solid #E2E8F0;
     flex-wrap: wrap;
     gap: 12px;
   }
-  .topbar-title {
+  .page-breadcrumb {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #64748B;
+    letter-spacing: 0.02em;
+    margin-bottom: 3px;
+  }
+  .page-title {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-size: 24px;
     font-weight: 700;
     letter-spacing: -0.025em;
-    color: #F8FAFC;
-    margin: 0 0 3px 0;
-  }
-  .topbar-sub {
-    font-size: 13px;
-    color: #94A3B8;
+    color: #0F172A;
     margin: 0;
+    line-height: 1.15;
   }
-  .live-dot {
-    display: inline-block;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #00B359;
-    box-shadow: 0 0 8px rgba(0, 179, 89, 0.75);
-    margin-right: 7px;
-    vertical-align: middle;
+  .header-right-pills {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
   }
-  .topbar-meta-pill {
-    background: #121826;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    color: #94A3B8;
+  .header-pill {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    color: #475569;
     font-size: 12px;
     font-weight: 500;
     padding: 6px 12px;
-    border-radius: 8px;
+    border-radius: 999px;
     font-variant-numeric: tabular-nums;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
   }
-  .topbar-meta-pill strong {
-    color: #F8FAFC;
+  .header-pill strong {
+    color: #0F172A;
+    font-weight: 600;
   }
 
-  /* Custom KPI Cards */
+  /* Refined Horizontal Controls (Segmented & Popover triggers) */
+  div[data-testid="stSegmentedControl"] {
+    background: #FFFFFF;
+  }
+  div[data-testid="stPopover"] > button {
+    background: #FFFFFF !important;
+    border: 1px solid #E2E8F0 !important;
+    color: #334155 !important;
+    border-radius: 8px !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    padding: 0.42rem 0.85rem !important;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03) !important;
+  }
+  div[data-testid="stPopover"] > button:hover {
+    border-color: #CBD5E1 !important;
+    background: #F8FAFC !important;
+  }
+
+  /* Elevated White Bento Cards */
+  div[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 12px !important;
+    padding: 18px 20px !important;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px -1px rgba(15, 23, 42, 0.03);
+  }
+
+  /* Custom KPI Card */
   .kpi-card {
-    background: #121826;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
     border-radius: 12px;
-    padding: 18px 20px;
-    transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+    padding: 16px 18px 14px 18px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px -1px rgba(15, 23, 42, 0.03);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
     height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   }
   .kpi-card:hover {
-    transform: translateY(-2px);
-    border-color: rgba(255, 255, 255, 0.18);
-    background: #151C2C;
+    border-color: #CBD5E1;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+    transform: translateY(-1px);
   }
-  .kpi-micro {
-    font-size: 11px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #94A3B8;
+  .kpi-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     margin-bottom: 8px;
   }
-  .kpi-num {
-    font-size: 25px;
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748B;
+    letter-spacing: 0.01em;
+  }
+  .kpi-body-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 10px;
+  }
+  .kpi-value {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-size: 21px;
     font-weight: 700;
-    color: #F8FAFC;
+    letter-spacing: -0.025em;
+    color: #0F172A;
     font-variant-numeric: tabular-nums;
-    letter-spacing: -0.02em;
-    line-height: 1.2;
-    margin-bottom: 10px;
+    white-space: nowrap;
+    line-height: 1.15;
+    margin-bottom: 8px;
+  }
+  .kpi-spark {
+    flex-shrink: 0;
+    margin-bottom: 2px;
   }
   .kpi-delta {
-    display: inline-block;
-    font-size: 11.5px;
+    display: inline-flex;
+    align-items: center;
+    font-size: 11px;
     font-weight: 600;
-    padding: 3px 9px;
-    border-radius: 6px;
+    padding: 2px 8px;
+    border-radius: 999px;
     font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    width: fit-content;
   }
-  .delta-pos { background: rgba(0, 179, 89, 0.14); color: #34D399; }
-  .delta-neg { background: rgba(244, 63, 94, 0.14); color: #FB7185; }
-  .delta-sky { background: rgba(56, 189, 248, 0.14); color: #38BDF8; }
-  .delta-amber { background: rgba(245, 158, 11, 0.14); color: #FBBF24; }
-  .delta-muted { background: rgba(148, 163, 184, 0.12); color: #94A3B8; }
+  .delta-pos {
+    background: #ECFDF5;
+    color: #047857;
+    border: 1px solid #D1FAE5;
+  }
+  .delta-neg {
+    background: #FFF1F2;
+    color: #BE123C;
+    border: 1px solid #FFE4E6;
+  }
+  .delta-muted {
+    background: #F1F5F9;
+    color: #475569;
+    border: 1px solid #E2E8F0;
+  }
+
+  /* Panel Header */
+  .panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    gap: 12px;
+  }
+  .panel-title {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: #0F172A;
+    margin: 0 0 2px 0;
+    letter-spacing: -0.01em;
+  }
+  .panel-sub {
+    font-size: 12.5px;
+    color: #64748B;
+    margin: 0;
+  }
 
   /* Health Summary Strip */
-  .health-banner {
-    background: #121826;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+  .health-strip {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-left: 3.5px solid #059669;
     border-radius: 10px;
-    padding: 12px 16px;
-    margin: 14px 0 18px 0;
-    font-size: 13.5px;
-    color: #CBD5E1;
+    padding: 11px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 14px 0 16px 0;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+  }
+  .health-tag {
+    background: #ECFDF5;
+    color: #065F46;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 4px 9px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+  .health-text {
+    font-size: 13px;
+    color: #334155;
+    line-height: 1.45;
+  }
+
+  /* Treasury Scorecard Rows */
+  .metric-list {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin-top: 6px;
+  }
+  .metric-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #F1F5F9;
+  }
+  .metric-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .metric-row-label {
+    font-size: 12.5px;
+    color: #64748B;
+    font-weight: 500;
+  }
+  .metric-row-val {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0F172A;
+    font-variant-numeric: tabular-nums;
+  }
+  .ratio-bar-track {
+    width: 100%;
+    height: 8px;
+    background: #F1F5F9;
+    border-radius: 999px;
+    overflow: hidden;
+    display: flex;
+    margin: 10px 0 6px 0;
+  }
+  .ratio-bar-in {
+    background: #059669;
+    height: 100%;
+  }
+  .ratio-bar-out {
+    background: #CBD5E1;
+    height: 100%;
+  }
+  .ratio-caption {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: #64748B;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Action Queue Cards */
+  .action-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .action-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 11px 13px;
+    border-radius: 9px;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+  }
+  .action-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-top: 5px;
+    flex-shrink: 0;
+  }
+  .dot-high { background: #E11D48; }
+  .dot-amber { background: #D97706; }
+  .dot-emerald { background: #059669; }
+  .action-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0F172A;
+    margin-bottom: 2px;
+  }
+  .action-desc {
+    font-size: 12px;
+    color: #64748B;
+    line-height: 1.4;
+  }
+  .action-badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .badge-high { background: #FFF1F2; color: #BE123C; }
+  .badge-amber { background: #FFFBEB; color: #B45309; }
+  .badge-emerald { background: #ECFDF5; color: #047857; }
+
+  /* Recent Activity Feed */
+  .feed-list {
+    display: flex;
+    flex-direction: column;
+  }
+  .feed-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 2px;
+    border-bottom: 1px solid #F1F5F9;
+    gap: 10px;
+  }
+  .feed-row:last-child {
+    border-bottom: none;
+    padding-bottom: 2px;
+  }
+  .feed-left {
     display: flex;
     align-items: center;
     gap: 10px;
+    min-width: 0;
   }
-  .health-tag {
-    background: rgba(0, 179, 89, 0.14);
-    color: #34D399;
+  .feed-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
     font-size: 11px;
     font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    padding: 3px 8px;
-    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .av-in { background: #ECFDF5; color: #047857; }
+  .av-out { background: #F1F5F9; color: #334155; }
+  .feed-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0F172A;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .feed-meta {
+    font-size: 11.5px;
+    color: #64748B;
+  }
+  .feed-amt-in {
+    font-size: 13px;
+    font-weight: 700;
+    color: #059669;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .feed-amt-out {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0F172A;
+    font-variant-numeric: tabular-nums;
     white-space: nowrap;
   }
 
-  /* Section & Chart Titles */
-  .panel-title {
-    font-size: 14.5px;
-    font-weight: 600;
-    color: #F8FAFC;
-    margin-bottom: 2px;
+  /* Channel Mix Horizontal Stacked Widget */
+  .mix-bar {
+    display: flex;
+    height: 12px;
+    border-radius: 999px;
+    overflow: hidden;
+    background: #F1F5F9;
+    gap: 2px;
+    margin: 10px 0 14px 0;
   }
-  .panel-sub {
-    font-size: 12px;
-    color: #94A3B8;
-    margin-bottom: 10px;
-  }
-
-  /* Sleek Pill / Segmented Tabs */
-  .stTabs [data-baseweb="tab-list"] {
-    gap: 6px;
-    background: #121826;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 10px;
-    padding: 4px;
-    margin-bottom: 14px;
-  }
-  .stTabs [data-baseweb="tab"] {
-    border-radius: 7px;
-    padding: 8px 16px;
-    font-size: 13px;
-    font-weight: 500;
-    color: #94A3B8;
-    background: transparent;
-  }
-  .stTabs [aria-selected="true"] {
-    background: #1E293B !important;
-    color: #F8FAFC !important;
-    font-weight: 600 !important;
-    box-shadow: inset 0 0 0 1px rgba(0, 179, 89, 0.35);
-  }
-  .stTabs [data-baseweb="tab-highlight"] {
-    display: none;
-  }
-
-  /* Surface container borders */
-  div[data-testid="stVerticalBlockBorderWrapper"] {
-    background-color: #121826;
-    border: 1px solid rgba(255, 255, 255, 0.08) !important;
-    border-radius: 12px !important;
-  }
-
-  /* Anomaly / Optimization Callout Cards */
-  .flag-card {
-    background: #121826;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 10px;
-    padding: 14px 16px;
-    margin-bottom: 10px;
-  }
-  .flag-title {
-    font-size: 13px;
-    font-weight: 600;
-    color: #F8FAFC;
-    margin-bottom: 4px;
-  }
-  .flag-desc {
+  .mix-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #F1F5F9;
     font-size: 12.5px;
-    color: #94A3B8;
-    margin: 0;
+  }
+  .mix-row:last-child {
+    border-bottom: none;
+  }
+  .mix-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 3px;
+    display: inline-block;
+    margin-right: 8px;
+  }
+
+  /* Clean tables */
+  div[data-testid="stDataFrame"] {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Buttons */
+  .stDownloadButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 13px;
+    border: 1px solid #E2E8F0;
+    background-color: #FFFFFF;
+    color: #0F172A;
+  }
+  .stDownloadButton > button:hover {
+    border-color: #059669;
+    color: #059669;
   }
 </style>
 """
 
 
-def kpi_card_html(label: str, value: str, delta_text: str, delta_class: str = "delta-muted") -> str:
-    """Build escaped HTML for a Dark Fintech Slate KPI card."""
-    return f"""
-    <div class="kpi-card">
-      <div class="kpi-micro">{html.escape(label)}</div>
-      <div class="kpi-num">{html.escape(value)}</div>
-      <span class="kpi-delta {delta_class}">{html.escape(delta_text)}</span>
-    </div>
-    """
-
-
-def health_banner_html(tag: str, message: str) -> str:
-    """Build escaped HTML for the 1-sentence financial health banner."""
-    return f"""
-    <div class="health-banner">
-      <span class="health-tag">{html.escape(tag)}</span>
-      <span>{html.escape(message)}</span>
-    </div>
-    """
-
-
-def panel_header(title: str, subtitle: str) -> str:
-    """Render consistent title and muted subtitle inside surface containers."""
+def merchant_brand_html(name: str, till_meta: str, initials: str = "SF") -> str:
+    """Render sidebar merchant workspace header card."""
     return (
-        f'<div class="panel-title">{html.escape(title)}</div>'
-        f'<div class="panel-sub">{html.escape(subtitle)}</div>'
+        f'<div class="brand-card">'
+        f'  <div class="brand-avatar">{html.escape(initials)}</div>'
+        f'  <div>'
+        f'    <div class="brand-name">{html.escape(name)}</div>'
+        f'    <div class="brand-meta"><span class="status-dot"></span>{html.escape(till_meta)}</div>'
+        f'  </div>'
+        f'</div>'
+    )
+
+
+def svg_sparkline(values: Iterable[float], color: str = "#059669", width: int = 62, height: int = 26) -> str:
+    """Generate an inline crisp SVG micro-sparkline with gradient area fill."""
+    vals = [float(v) for v in values]
+    if len(vals) < 2:
+        vals = [0.0, 0.0]
+    vmin, vmax = min(vals), max(vals)
+    span = vmax - vmin if vmax != vmin else 1.0
+    pad_y = 3.0
+    usable_h = height - 2 * pad_y
+    n = len(vals)
+
+    points = []
+    for idx, val in enumerate(vals):
+        x = (idx / (n - 1)) * width
+        y = height - pad_y - ((val - vmin) / span) * usable_h
+        points.append((round(x, 1), round(y, 1)))
+
+    line_pts = " ".join(f"{x},{y}" for x, y in points)
+    area_pts = f"0,{height} " + line_pts + f" {width},{height}"
+    grad_id = f"sg_{abs(hash((color, round(sum(vals), 2)))) % 100000}"
+
+    return (
+        f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none" xmlns="http://www.w3.org/2000/svg">'
+        f'  <defs>'
+        f'    <linearGradient id="{grad_id}" x1="0" y1="0" x2="0" y2="1">'
+        f'      <stop offset="0%" stop-color="{color}" stop-opacity="0.22"/>'
+        f'      <stop offset="100%" stop-color="{color}" stop-opacity="0.0"/>'
+        f'    </linearGradient>'
+        f'  </defs>'
+        f'  <polygon points="{area_pts}" fill="url(#{grad_id})"/>'
+        f'  <polyline points="{line_pts}" stroke="{color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+        f'</svg>'
+    )
+
+
+def kpi_card_html(
+    label: str,
+    value: str,
+    delta_text: str,
+    delta_class: str = "delta-pos",
+    sparkline_html: str = "",
+) -> str:
+    """Render an elevated Light Editorial KPI card with optional inline SVG sparkline."""
+    spark_block = f'<div class="kpi-spark">{sparkline_html}</div>' if sparkline_html else ""
+    return (
+        f'<div class="kpi-card">'
+        f'  <div class="kpi-top-row"><span class="kpi-label">{html.escape(label)}</span></div>'
+        f'  <div class="kpi-body-row">'
+        f'    <div>'
+        f'      <div class="kpi-value">{html.escape(value)}</div>'
+        f'      <span class="kpi-delta {html.escape(delta_class)}">{html.escape(delta_text)}</span>'
+        f'    </div>'
+        f'    {spark_block}'
+        f'  </div>'
+        f'</div>'
+    )
+
+
+def health_banner_html(insight_text: str) -> str:
+    """Render a calm, executive 1-line cash health strip."""
+    return (
+        '<div class="health-strip">'
+        '  <span class="health-tag">Treasury Summary</span>'
+        f'  <span class="health-text">{html.escape(insight_text)}</span>'
+        '</div>'
+    )
+
+
+def panel_header(title: str, subtitle: str = "") -> str:
+    """Render a consistent panel title + muted subtitle."""
+    sub_html = f'<p class="panel-sub">{html.escape(subtitle)}</p>' if subtitle else ""
+    return f'<div class="panel-head"><div><div class="panel-title">{html.escape(title)}</div>{sub_html}</div></div>'
+
+
+def treasury_card_html(metrics: dict) -> str:
+    """Render the Treasury & Working Capital scorecard HTML block."""
+    in_pct = max(0.0, min(100.0, float(metrics.get("inflow_share_pct", 50.0))))
+    out_pct = round(100.0 - in_pct, 1)
+    return (
+        '<div class="metric-list">'
+        '  <div class="metric-row">'
+        '    <span class="metric-row-label">Closing Float Balance</span>'
+        f'    <span class="metric-row-val">KES {metrics["closing_balance"]:,.0f}</span>'
+        '  </div>'
+        '  <div class="metric-row">'
+        '    <span class="metric-row-label">Net Cash Margin</span>'
+        f'    <span class="metric-row-val">{metrics["net_margin_pct"]:.1f}%</span>'
+        '  </div>'
+        '  <div class="metric-row">'
+        '    <span class="metric-row-label">Daily Inflow Velocity</span>'
+        f'    <span class="metric-row-val">KES {metrics["daily_inflow"]:,.0f} / day</span>'
+        '  </div>'
+        '  <div class="metric-row">'
+        '    <span class="metric-row-label">Daily Cash Burn (incl. Fees)</span>'
+        f'    <span class="metric-row-val">KES {metrics["daily_burn"]:,.0f} / day</span>'
+        '  </div>'
+        '  <div class="metric-row">'
+        '    <span class="metric-row-label">Est. Working Capital Limit</span>'
+        f'    <span class="metric-row-val">KES {metrics["credit_capacity"]:,.0f}</span>'
+        '  </div>'
+        '</div>'
+        '<div class="ratio-bar-track">'
+        f'  <div class="ratio-bar-in" style="width:{in_pct:.1f}%;"></div>'
+        f'  <div class="ratio-bar-out" style="width:{out_pct:.1f}%;"></div>'
+        '</div>'
+        '<div class="ratio-caption">'
+        f'  <span>Inflows {in_pct:.1f}%</span>'
+        f'  <span>Outflows + Fees {out_pct:.1f}%</span>'
+        '</div>'
+    )
+
+
+def action_queue_html(items: list[dict]) -> str:
+    """Render Ramp-style prioritized financial action queue items."""
+    if not items:
+        return '<p class="panel-sub">No open treasury actions for this window.</p>'
+    rows = []
+    for item in items:
+        sev = item.get("severity", "emerald")
+        dot_cls = {"high": "dot-high", "amber": "dot-amber"}.get(sev, "dot-emerald")
+        badge_cls = {"high": "badge-high", "amber": "badge-amber"}.get(sev, "badge-emerald")
+        rows.append(
+            '<div class="action-item">'
+            '  <div style="display:flex; gap:10px; align-items:flex-start;">'
+            f'    <span class="action-dot {dot_cls}"></span>'
+            '    <div>'
+            f'      <div class="action-title">{html.escape(item["title"])}</div>'
+            f'      <div class="action-desc">{html.escape(item["desc"])}</div>'
+            '    </div>'
+            '  </div>'
+            f'  <span class="action-badge {badge_cls}">{html.escape(item["badge"])}</span>'
+            '</div>'
+        )
+    return '<div class="action-list">' + "".join(rows) + "</div>"
+
+
+def recent_activity_html(rows: list[dict]) -> str:
+    """Render a Mercury-style recent transaction activity feed."""
+    if not rows:
+        return '<p class="panel-sub">No recent transactions match current filters.</p>'
+    blocks = []
+    for r in rows:
+        is_in = bool(r["is_inflow"])
+        av_cls = "av-in" if is_in else "av-out"
+        amt_cls = "feed-amt-in" if is_in else "feed-amt-out"
+        sign = "+" if is_in else "-"
+        blocks.append(
+            '<div class="feed-row">'
+            '  <div class="feed-left">'
+            f'    <div class="feed-avatar {av_cls}">{html.escape(r["initials"])}</div>'
+            '    <div style="min-width:0;">'
+            f'      <div class="feed-name">{html.escape(r["name"])}</div>'
+            f'      <div class="feed-meta">{html.escape(r["meta"])}</div>'
+            '    </div>'
+            '  </div>'
+            f'  <div class="{amt_cls}">{sign}KES {r["amount"]:,.0f}</div>'
+            '</div>'
+        )
+    return '<div class="feed-list">' + "".join(blocks) + "</div>"
+
+
+def channel_mix_html(channels: list[dict]) -> str:
+    """Render Stripe-style horizontal stacked bar + channel breakdown list."""
+    if not channels:
+        return '<p class="panel-sub">No inflow channel activity in this filter range.</p>'
+    segments = []
+    rows = []
+    for ch in channels:
+        segments.append(
+            f'<div style="width:{ch["pct"]:.2f}%; background:{ch["color"]}; height:100%;"></div>'
+        )
+        rows.append(
+            '<div class="mix-row">'
+            '  <div>'
+            f'    <span class="mix-dot" style="background:{ch["color"]};"></span>'
+            f'    <strong style="color:#0F172A;">{html.escape(ch["channel"])}</strong>'
+            f'    <span style="color:#64748B; margin-left:6px;">{ch["count"]} tx</span>'
+            '  </div>'
+            '  <div style="font-variant-numeric:tabular-nums;">'
+            f'    <strong style="color:#0F172A;">KES {ch["amount"]:,.0f}</strong>'
+            f'    <span style="color:#64748B; margin-left:8px;">{ch["pct"]:.1f}%</span>'
+            '  </div>'
+            '</div>'
+        )
+    return (
+        '<div class="mix-bar">' + "".join(segments) + "</div>"
+        + "<div>" + "".join(rows) + "</div>"
     )
