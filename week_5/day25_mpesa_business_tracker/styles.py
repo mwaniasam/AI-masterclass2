@@ -38,30 +38,36 @@ FINTECH_CSS = """
   .stApp {
     background-color: #F8FAFC;
     color: #0F172A;
+    overflow-x: hidden;
   }
 
   .block-container {
     padding-top: 1.4rem;
     padding-bottom: 3rem;
-    padding-left: 2.2rem;
-    padding-right: 2.2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
     max-width: 1360px;
   }
 
-  /* Hide default Streamlit prototype chrome */
+  /* Hide default Streamlit prototype chrome while preserving mobile nav toggle */
   #MainMenu, footer, .stAppDeployButton, [data-testid="stDeployButton"] {
     display: none !important;
   }
   header[data-testid="stHeader"] {
     background: transparent;
-    height: 2.2rem;
+    height: 2.5rem;
   }
 
   /* Left Navigation Rail */
   section[data-testid="stSidebar"] {
     background-color: #FFFFFF;
     border-right: 1px solid #E2E8F0;
-    width: 268px !important;
+  }
+  @media (min-width: 769px) {
+    section[data-testid="stSidebar"] {
+      min-width: 244px !important;
+      max-width: 264px !important;
+    }
   }
   section[data-testid="stSidebar"] > div:first-child {
     padding-top: 1.1rem;
@@ -97,9 +103,18 @@ FINTECH_CSS = """
     color: #065F46;
     font-weight: 600;
   }
-  /* Hide raw radio circle indicators in sidebar nav */
-  section[data-testid="stSidebar"] div[role="radiogroup"] > label > div:first-child {
+  /* Hide raw radio circle indicators across all Streamlit DOM versions */
+  section[data-testid="stSidebar"] div[role="radiogroup"] label > div:first-child,
+  section[data-testid="stSidebar"] [data-baseweb="radio"] > div:first-child {
     display: none !important;
+    width: 0 !important;
+    margin: 0 !important;
+  }
+  section[data-testid="stSidebar"] div[role="radiogroup"] input[type="radio"] {
+    position: absolute !important;
+    opacity: 0 !important;
+    width: 0 !important;
+    height: 0 !important;
   }
 
   .nav-section-label {
@@ -241,10 +256,12 @@ FINTECH_CSS = """
     background: #FFFFFF;
     border: 1px solid #E2E8F0;
     border-radius: 12px;
-    padding: 16px 18px 14px 18px;
+    padding: 14px 16px 13px 16px;
     box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px -1px rgba(15, 23, 42, 0.03);
     transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
     height: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -258,34 +275,38 @@ FINTECH_CSS = """
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 8px;
+    gap: 8px;
+    margin-bottom: 6px;
   }
   .kpi-label {
     font-size: 12px;
     font-weight: 600;
     color: #64748B;
     letter-spacing: 0.01em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .kpi-body-row {
     display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
   }
   .kpi-value {
     font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-    font-size: 21px;
+    font-size: clamp(1.1rem, 1.55vw, 1.32rem);
     font-weight: 700;
     letter-spacing: -0.025em;
     color: #0F172A;
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
     line-height: 1.15;
-    margin-bottom: 8px;
   }
   .kpi-spark {
     flex-shrink: 0;
-    margin-bottom: 2px;
+    display: flex;
+    align-items: center;
   }
   .kpi-delta {
     display: inline-flex;
@@ -296,7 +317,9 @@ FINTECH_CSS = """
     border-radius: 999px;
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
-    width: fit-content;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .delta-pos {
     background: #ECFDF5;
@@ -574,10 +597,73 @@ FINTECH_CSS = """
     border: 1px solid #E2E8F0;
     background-color: #FFFFFF;
     color: #0F172A;
+    white-space: nowrap;
   }
   .stDownloadButton > button:hover {
     border-color: #059669;
     color: #059669;
+  }
+
+  /* Compact laptop & preview widths */
+  @media (max-width: 1180px) {
+    .block-container {
+      padding-left: 1.25rem;
+      padding-right: 1.25rem;
+    }
+    .kpi-value {
+      font-size: 19px;
+    }
+    div[data-testid="stPopover"] > button {
+      font-size: 12px !important;
+      padding: 0.4rem 0.65rem !important;
+    }
+  }
+
+  /* Mobile phone layout (<= 768px) */
+  @media (max-width: 768px) {
+    .block-container {
+      padding-top: 2.6rem !important;
+      padding-left: 0.9rem !important;
+      padding-right: 0.9rem !important;
+      padding-bottom: 2rem !important;
+    }
+    .page-header {
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      gap: 8px;
+    }
+    .page-title {
+      font-size: 20px;
+    }
+    .header-pill {
+      font-size: 11px;
+      padding: 4px 9px;
+    }
+    .kpi-card {
+      padding: 13px 14px;
+      margin-bottom: 6px;
+    }
+    .kpi-value {
+      font-size: 21px;
+    }
+    .health-strip {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      padding: 10px 13px;
+      margin: 10px 0 12px 0;
+    }
+    div[data-testid="stVerticalBlockBorderWrapper"] {
+      padding: 14px 14px !important;
+    }
+    .action-item {
+      flex-direction: column;
+      gap: 8px;
+    }
+    .mix-row {
+      flex-wrap: wrap;
+      gap: 4px;
+    }
   }
 </style>
 """
@@ -596,14 +682,14 @@ def merchant_brand_html(name: str, till_meta: str, initials: str = "SF") -> str:
     )
 
 
-def svg_sparkline(values: Iterable[float], color: str = "#059669", width: int = 62, height: int = 26) -> str:
+def svg_sparkline(values: Iterable[float], color: str = "#059669", width: int = 52, height: int = 20) -> str:
     """Generate an inline crisp SVG micro-sparkline with gradient area fill."""
     vals = [float(v) for v in values]
     if len(vals) < 2:
         vals = [0.0, 0.0]
     vmin, vmax = min(vals), max(vals)
     span = vmax - vmin if vmax != vmin else 1.0
-    pad_y = 3.0
+    pad_y = 2.5
     usable_h = height - 2 * pad_y
     n = len(vals)
 
@@ -626,7 +712,7 @@ def svg_sparkline(values: Iterable[float], color: str = "#059669", width: int = 
         f'    </linearGradient>'
         f'  </defs>'
         f'  <polygon points="{area_pts}" fill="url(#{grad_id})"/>'
-        f'  <polyline points="{line_pts}" stroke="{color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+        f'  <polyline points="{line_pts}" stroke="{color}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'
         f'</svg>'
     )
 
@@ -642,13 +728,10 @@ def kpi_card_html(
     spark_block = f'<div class="kpi-spark">{sparkline_html}</div>' if sparkline_html else ""
     return (
         f'<div class="kpi-card">'
-        f'  <div class="kpi-top-row"><span class="kpi-label">{html.escape(label)}</span></div>'
+        f'  <div class="kpi-top-row"><span class="kpi-label">{html.escape(label)}</span>{spark_block}</div>'
         f'  <div class="kpi-body-row">'
-        f'    <div>'
-        f'      <div class="kpi-value">{html.escape(value)}</div>'
-        f'      <span class="kpi-delta {html.escape(delta_class)}">{html.escape(delta_text)}</span>'
-        f'    </div>'
-        f'    {spark_block}'
+        f'    <div class="kpi-value">{html.escape(value)}</div>'
+        f'    <span class="kpi-delta {html.escape(delta_class)}">{html.escape(delta_text)}</span>'
         f'  </div>'
         f'</div>'
     )

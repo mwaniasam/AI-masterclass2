@@ -136,7 +136,7 @@ AI-masterclass2/
     |   |-- reports/                                 # Self-contained dated HTML reports
     |   |-- generate_weekly_report.py
     |   \-- notes.md
-    \-- day25_mpesa_business_tracker/                # Tagged week5-v1.4
+    \-- day25_mpesa_business_tracker/                # Tagged week5-v1.5
         |-- .streamlit/                              # Light Editorial Fintech theme config
         |-- data/                                    # mpesa_business_statement.csv
         |-- analytics.py
@@ -213,5 +213,5 @@ Interactive Streamlit dashboards and executive reporting projects. Full details 
 | 22 | [Teacher Attendance Portal](week_5/day22_teacher_attendance_portal/) | CSV upload, class/date filters, cached loader, dual charts, CSV export; verified across 2 teacher files | `streamlit run week_5/day22_teacher_attendance_portal/app.py` |
 | 23 | [NGO Nutrition Storytelling](week_5/day23_ngo_nutrition_storytelling/) | 3 plain-language donor charts across 180 enrollees: Kajiado leads (3.71 kg), attendance ($r = 0.797$), 6–23 mo cohort | `python3 week_5/day23_ngo_nutrition_storytelling/nutrition_storytelling.py` |
 | 24 | [Automated NGO Weekly Reports](week_5/day24_automated_ngo_reports/) | Self-contained dated HTML (`report_YYYY-MM-DD.html`) with 3 base64 PNGs + Monday 07:00 scheduler | `python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py` |
-| 25 | [M-Pesa Business Tracker](week_5/day25_mpesa_business_tracker/) | Light Editorial SaaS workbench (`week5-v1.4`, [Live App](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/)): `562` tx, Net `+KES 572,064`, Gross Inflows `KES 1,961,232`, Float `KES 717,064`, Fees `KES 8,411` | `streamlit run week_5/day25_mpesa_business_tracker/app.py` |
+| 25 | [M-Pesa Business Tracker](week_5/day25_mpesa_business_tracker/) | Light Editorial SaaS workbench (`week5-v1.5`, [Live App](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/)): `562` tx, Net `+KES 572,064`, Gross Inflows `KES 1,961,232`, Float `KES 717,064`, Fees `KES 8,411` | `streamlit run week_5/day25_mpesa_business_tracker/app.py` |
 

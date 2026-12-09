@@ -82,7 +82,7 @@ def main() -> None:
     st.set_page_config(
         page_title="M-Pesa Business Tracker",
         layout="wide",
-        initial_sidebar_state="expanded",
+        initial_sidebar_state="auto",
     )
     st.markdown(FINTECH_CSS, unsafe_allow_html=True)
 
@@ -132,7 +132,7 @@ def main() -> None:
         elif not demo_mode and uploaded is None:
             st.markdown(
                 '<div class="page-header"><div><div class="page-breadcrumb">M-Pesa Business Tracker</div>'
-                '<h1 class="page-title">Connect Your M-Pesa Statement</h1></div></div>',
+                '<div class="page-title">Connect Your M-Pesa Statement</div></div></div>',
                 unsafe_allow_html=True,
             )
             st.info("Upload an M-Pesa CSV/Excel statement in the left sidebar, or enable Demo Mode to explore the 90-day Kenyan SME dataset.")
@@ -159,19 +159,19 @@ def main() -> None:
     # =========================================================================
     # TOP WORKSPACE HEADER & COMPACT HORIZONTAL FILTER RIBBON
     # =========================================================================
-    preset_col, chan_col, cat_col, export_col = st.columns([3.4, 1.35, 1.35, 1.15])
+    preset_col, chan_col, cat_col, export_col = st.columns([2.55, 1.3, 1.4, 1.1])
 
     with preset_col:
         period_choice = st.segmented_control(
             "Period",
-            ["All 90d", "Last 30d", "Last 14d", "Custom"],
-            default="All 90d",
+            ["90d", "30d", "14d", "Custom"],
+            default="90d",
             label_visibility="collapsed",
         )
-        if period_choice == "Last 30d":
+        if period_choice == "30d":
             start_date = max(min_date, max_date - timedelta(days=29))
             end_date = max_date
-        elif period_choice == "Last 14d":
+        elif period_choice == "14d":
             start_date = max(min_date, max_date - timedelta(days=13))
             end_date = max_date
         elif period_choice == "Custom":
@@ -191,7 +191,7 @@ def main() -> None:
 
     with chan_col:
         sel_types_state = st.session_state.get("filter_types", all_types)
-        chan_label = "Channels (All)" if len(sel_types_state) == len(all_types) else f"Channels ({len(sel_types_state)}/{len(all_types)})"
+        chan_label = "Channels" if len(sel_types_state) == len(all_types) else f"Channels ({len(sel_types_state)})"
         with st.popover(chan_label, width="stretch"):
             selected_types = st.multiselect(
                 "Transaction Type",
@@ -202,7 +202,7 @@ def main() -> None:
 
     with cat_col:
         sel_cats_state = st.session_state.get("filter_categories", all_categories)
-        cat_label = "Categories (All)" if len(sel_cats_state) == len(all_categories) else f"Categories ({len(sel_cats_state)}/{len(all_categories)})"
+        cat_label = "Categories" if len(sel_cats_state) == len(all_categories) else f"Categories ({len(sel_cats_state)})"
         with st.popover(cat_label, width="stretch"):
             selected_categories = st.multiselect(
                 "Category",
@@ -231,7 +231,7 @@ def main() -> None:
         if kpis is not None:
             xlsx_bytes = export_excel_workbook(filtered, anomalies_df, kpis)
             st.download_button(
-                label="Export Excel",
+                label="Export",
                 data=xlsx_bytes,
                 file_name=f"mpesa_reconciliation_{start_date}_{end_date}.xlsx",
                 mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
@@ -244,7 +244,7 @@ def main() -> None:
         <div class="page-header">
           <div>
             <div class="page-breadcrumb">M-Pesa Business Tracker &nbsp;/&nbsp; {html.escape(active_page)}</div>
-            <h1 class="page-title">{html.escape(active_page)}</h1>
+            <div class="page-title">{html.escape(active_page)}</div>
           </div>
           <div class="header-right-pills">
             <span class="header-pill">{html.escape(source_label)}</span>
@@ -323,12 +323,11 @@ def main() -> None:
         left_main, right_side = st.columns([2.05, 1.0])
         with left_main:
             with st.container(border=True):
-                h_col, ctrl1, ctrl2 = st.columns([1.85, 1.3, 0.95])
-                with h_col:
-                    st.markdown(
-                        panel_header("Cash Flow Trajectory", "Cumulative liquidity or period inflow vs. outflow pace"),
-                        unsafe_allow_html=True,
-                    )
+                st.markdown(
+                    panel_header("Cash Flow Trajectory", "Cumulative liquidity or period inflow vs. outflow pace"),
+                    unsafe_allow_html=True,
+                )
+                ctrl1, ctrl2 = st.columns([1.45, 1.0])
                 with ctrl1:
                     chart_mode = st.segmented_control(
                         "View",

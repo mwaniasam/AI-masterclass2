@@ -3,7 +3,7 @@
 A commercial-grade, Light Editorial Fintech Streamlit SaaS workbench built for Kenyan SMEs (`Savannah Fresh Mart · Till 847291` 90-day demo dataset plus resilient CSV/Excel upload for live Safaricom statements).
 
 - **Live Deployment:** [https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/)
-- **Release Tag:** `week5-v1.4`
+- **Release Tag:** `week5-v1.5`
 
 ---
 
