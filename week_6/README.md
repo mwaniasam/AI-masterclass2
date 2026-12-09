@@ -9,14 +9,24 @@ Applied business data cleaning and analytics workflows from Week 6 (Track B: Dat
 ```text
 week_6/
 |-- README.md
-\-- day26_messy_business_data/
+|-- day26_messy_business_data/
+|   |-- data/
+|   |   |-- messy_orders_cp1252.csv
+|   |   |-- cleaned_orders.csv
+|   |   \-- cleaning_audit_report.csv
+|   |-- charts/
+|   |   \-- cleaning_impact_summary.png
+|   |-- cleaning_pipeline.py
+|   |-- notes.md
+|   \-- README.md
+\-- day27_business_kpis_and_metrics/
     |-- data/
-    |   |-- messy_orders_cp1252.csv
-    |   |-- cleaned_orders.csv
-    |   \-- cleaning_audit_report.csv
+    |   |-- retail_outlet_orders.csv
+    |   \-- kpi_summary_table.csv
     |-- charts/
-    |   \-- cleaning_impact_summary.png
-    |-- cleaning_pipeline.py
+    |   \-- kpi_scorecard_dashboard.png
+    |-- kpi_summary.py
+    |-- kpi_executive_summary.html
     |-- notes.md
     \-- README.md
 ```
@@ -29,6 +39,16 @@ Ingests a `cp1252`-encoded SME export (`40` rows) with mixed date formats, curre
 
 ```bash
 python3 week_6/day26_messy_business_data/cleaning_pipeline.py
+```
+
+---
+
+## Day 27: Business KPIs and Metrics (Multi-Outlet Executive Scorecard)
+
+Computes Monthly Revenue (`KES 791,780`, `+17.5% MoM`), Revenue Growth Rate (`17.5%`, `-3.3 pp`), cohort Customer Churn Rate (`10.9%`, `+3.7 pp`), and Average Order Value (`KES 3,599`, `+4.1%`) across `590` `Sep–Nov 2026` orders, emitting a green/red `Styler.map()` HTML scorecard (`kpi_executive_summary.html`) and a 300 DPI outlet-driver chart.
+
+```bash
+python3 week_6/day27_business_kpis_and_metrics/kpi_summary.py
 ```
 
 ---

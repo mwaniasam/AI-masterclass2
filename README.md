@@ -148,10 +148,17 @@ AI-masterclass2/
         \-- styles.py
 |-- week_6/
 |   |-- README.md
-|   \-- day26_messy_business_data/
-|       |-- data/                                    # messy_orders_cp1252.csv, cleaned_orders.csv, cleaning_audit_report.csv
-|       |-- charts/                                  # cleaning_impact_summary.png
-|       |-- cleaning_pipeline.py
+|   |-- day26_messy_business_data/
+|   |   |-- data/                                    # messy_orders_cp1252.csv, cleaned_orders.csv, cleaning_audit_report.csv
+|   |   |-- charts/                                  # cleaning_impact_summary.png
+|   |   |-- cleaning_pipeline.py
+|   |   |-- notes.md
+|   |   \-- README.md
+|   \-- day27_business_kpis_and_metrics/
+|       |-- data/                                    # retail_outlet_orders.csv, kpi_summary_table.csv
+|       |-- charts/                                  # kpi_scorecard_dashboard.png
+|       |-- kpi_summary.py
+|       |-- kpi_executive_summary.html
 |       |-- notes.md
 |       \-- README.md
 ```
@@ -232,3 +239,4 @@ Applied data cleaning, KPI definitions, cohort/retention analysis, Excel automat
 | Day | Project | Key Result | Run Command |
 |:---:|:---|:---|:---|
 | 26 | [Messy Business Data](week_6/day26_messy_business_data/) | `cp1252` pipeline cleans `40` raw rows -> `34` valid (`KES 1,392,650.50`), quarantines `4` invalid & `2` duplicates, consolidates `25` county variants -> `7` | `python3 week_6/day26_messy_business_data/cleaning_pipeline.py` |
+| 27 | [Business KPIs and Metrics](week_6/day27_business_kpis_and_metrics/) | Multi-outlet `Sep–Nov` scorecard (`590` orders): Revenue `KES 791,780` (`+17.5%`), Growth `17.5%` (`-3.3 pp`), Churn `10.9%` (`+3.7 pp`), AOV `KES 3,599` (`+4.1%`) | `python3 week_6/day27_business_kpis_and_metrics/kpi_summary.py` |
