@@ -129,12 +129,17 @@ AI-masterclass2/
     |   |-- charts/                                  # 3 plain-language donor charts
     |   |-- nutrition_storytelling.py
     |   \-- notes.md
-    \-- day24_automated_ngo_reports/
-        |-- data/                                    # ngo_nutrition_outcomes.csv
-        |-- charts/                                  # 3 embedded PNG charts
-        |-- reports/                                 # Self-contained dated HTML reports
-        |-- generate_weekly_report.py
-        \-- notes.md
+    |-- day24_automated_ngo_reports/
+    |   |-- data/                                    # ngo_nutrition_outcomes.csv
+    |   |-- charts/                                  # 3 embedded PNG charts
+    |   |-- reports/                                 # Self-contained dated HTML reports
+    |   |-- generate_weekly_report.py
+    |   \-- notes.md
+    \-- day25_mpesa_business_tracker/                # Tagged week5-v1.0
+        |-- data/                                    # mpesa_business_statement.csv
+        |-- app.py
+        |-- notes.md
+        \-- README.md
 ```
 
 ---
@@ -202,4 +207,5 @@ Interactive Streamlit dashboards and executive reporting projects. Full details 
 | 22 | [Teacher Attendance Portal](week_5/day22_teacher_attendance_portal/) | CSV upload, class/date filters, cached loader, dual charts, CSV export; verified across 2 teacher files | `streamlit run week_5/day22_teacher_attendance_portal/app.py` |
 | 23 | [NGO Nutrition Storytelling](week_5/day23_ngo_nutrition_storytelling/) | 3 plain-language donor charts across 180 enrollees: Kajiado leads (3.71 kg), attendance ($r = 0.797$), 6–23 mo cohort | `python3 week_5/day23_ngo_nutrition_storytelling/nutrition_storytelling.py` |
 | 24 | [Automated NGO Weekly Reports](week_5/day24_automated_ngo_reports/) | Self-contained dated HTML (`report_YYYY-MM-DD.html`) with 3 base64 PNGs + Monday 07:00 scheduler | `python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py` |
+| 25 | [M-Pesa Business Tracker](week_5/day25_mpesa_business_tracker/) | 12-week Till/Paybill dashboard (`week5-v1.0`): Paid In KES 1,517,610, Net +KES 503,252, CSV upload & export | `streamlit run week_5/day25_mpesa_business_tracker/app.py` |
 

@@ -30,18 +30,24 @@ week_5/
 |   |   \-- finding3_age_group_outcomes.png
 |   |-- nutrition_storytelling.py
 |   \-- notes.md
-\-- day24_automated_ngo_reports/
+|-- day24_automated_ngo_reports/
+|   |-- data/
+|   |   \-- ngo_nutrition_outcomes.csv
+|   |-- charts/
+|   |   |-- county_weight_gain.png
+|   |   |-- attendance_vs_gain.png
+|   |   \-- age_group_weight_gain.png
+|   |-- reports/
+|   |   |-- report_2026-12-07.html
+|   |   \-- report_2026-12-08.html
+|   |-- generate_weekly_report.py
+|   \-- notes.md
+\-- day25_mpesa_business_tracker/
     |-- data/
-    |   \-- ngo_nutrition_outcomes.csv
-    |-- charts/
-    |   |-- county_weight_gain.png
-    |   |-- attendance_vs_gain.png
-    |   \-- age_group_weight_gain.png
-    |-- reports/
-    |   |-- report_2026-12-07.html
-    |   \-- report_2026-12-08.html
-    |-- generate_weekly_report.py
-    \-- notes.md
+    |   \-- mpesa_business_statement.csv
+    |-- app.py
+    |-- notes.md
+    \-- README.md
 ```
 
 ---
@@ -93,6 +99,18 @@ Generates three PNG charts, embeds them as base64 data URIs inside self-containe
 ```bash
 python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py
 python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py --schedule
+```
+
+---
+
+## Day 25: Project — M-Pesa Business Tracker
+
+Interactive M-Pesa Till/Paybill cash-flow dashboard (`week5-v1.0`) built over 12 weeks (`301` rows, `294` completed, `7` failed excluded) with CSV upload, transaction type & cash-flow filters, 3 interactive charts, and statement export. Full project report and Streamlit Cloud deployment guide are in [`day25_mpesa_business_tracker/README.md`](day25_mpesa_business_tracker/README.md).
+
+- **Verified Totals**: Paid In **KES 1,517,610**, Withdrawn **KES 1,014,358**, Net Cash Flow **+KES 503,252**, Avg Inflow Ticket **KES 6,271** (`Paybill Settlement` top channel at KES 898,153).
+
+```bash
+streamlit run week_5/day25_mpesa_business_tracker/app.py
 ```
 
 ---
