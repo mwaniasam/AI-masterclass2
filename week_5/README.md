@@ -105,7 +105,7 @@ python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py --schedule
 
 ## Day 25: Project — M-Pesa Business Tracker
 
-Interactive M-Pesa Till/Paybill cash-flow dashboard (`week5-v1.0`) built over 12 weeks (`301` rows, `294` completed, `7` failed excluded) with CSV upload, transaction type & cash-flow filters, 3 interactive charts, and statement export. Full project report and Streamlit Cloud deployment guide are in [`day25_mpesa_business_tracker/README.md`](day25_mpesa_business_tracker/README.md).
+Interactive M-Pesa Till/Paybill cash-flow dashboard (`week5-v1.0`) built over 12 weeks (`301` rows, `294` completed, `7` failed excluded) with one-click time presets (`Last 7 Days`, `Last 30 Days`, `Full Period`, `Custom`), top-bar CSV upload popover, interactive Plotly charts (7-day rolling cash flow, channel mix, weekly net retention), and bookkeeper statement export. Full project report is in [`day25_mpesa_business_tracker/README.md`](day25_mpesa_business_tracker/README.md) and live at [https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/).
 
 - **Verified Totals**: Paid In **KES 1,517,610**, Withdrawn **KES 1,014,358**, Net Cash Flow **+KES 503,252**, Avg Inflow Ticket **KES 6,271** (`Paybill Settlement` top channel at KES 898,153).
 

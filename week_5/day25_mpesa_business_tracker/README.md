@@ -8,7 +8,7 @@ An interactive Streamlit dashboard built on a 12-week Kenyan M-Pesa Till/Paybill
 
 - **Project Title:** M-Pesa Business Tracker — Savannah Fresh Mart
 - **Summary:** Tracks daily M-Pesa inflows, supplier/utility withdrawals, top transaction channels, and weekly net cash flow with sidebar filters for transaction type, cash flow direction, and date window, plus drag-and-drop CSV upload for live client statements.
-- **Live Dashboard URL:** *Pending Streamlit Community Cloud deployment (see deployment steps below)*
+- **Live Dashboard URL:** [https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/)
 - **GitHub Folder:** [`week_5/day25_mpesa_business_tracker/`](./)
 - **Release Tag:** `week5-v1.0`
 

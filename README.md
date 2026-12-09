@@ -26,6 +26,7 @@ Projects, scripts, datasets, and written exercises from Phase II of the AI Maste
 AI-masterclass2/
 |-- .env.example                                     # Template for Week 1 API keys
 |-- .gitignore                                       # Ignores .env, caches, venvs, and local scratch files
+|-- .streamlit/config.toml                           # Light emerald fintech theme for Streamlit apps
 |-- requirements.txt                                 # Python dependencies for all scripts
 |-- README.md                                        # Repository guide
 |
@@ -207,5 +208,5 @@ Interactive Streamlit dashboards and executive reporting projects. Full details 
 | 22 | [Teacher Attendance Portal](week_5/day22_teacher_attendance_portal/) | CSV upload, class/date filters, cached loader, dual charts, CSV export; verified across 2 teacher files | `streamlit run week_5/day22_teacher_attendance_portal/app.py` |
 | 23 | [NGO Nutrition Storytelling](week_5/day23_ngo_nutrition_storytelling/) | 3 plain-language donor charts across 180 enrollees: Kajiado leads (3.71 kg), attendance ($r = 0.797$), 6–23 mo cohort | `python3 week_5/day23_ngo_nutrition_storytelling/nutrition_storytelling.py` |
 | 24 | [Automated NGO Weekly Reports](week_5/day24_automated_ngo_reports/) | Self-contained dated HTML (`report_YYYY-MM-DD.html`) with 3 base64 PNGs + Monday 07:00 scheduler | `python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py` |
-| 25 | [M-Pesa Business Tracker](week_5/day25_mpesa_business_tracker/) | 12-week Till/Paybill dashboard (`week5-v1.0`): Paid In KES 1,517,610, Net +KES 503,252, CSV upload & export | `streamlit run week_5/day25_mpesa_business_tracker/app.py` |
+| 25 | [M-Pesa Business Tracker](week_5/day25_mpesa_business_tracker/) | 12-week Till/Paybill fintech dashboard (`week5-v1.1`, [Live App](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/)): Paid In KES 1,517,610, Net +KES 503,252 | `streamlit run week_5/day25_mpesa_business_tracker/app.py` |
 
