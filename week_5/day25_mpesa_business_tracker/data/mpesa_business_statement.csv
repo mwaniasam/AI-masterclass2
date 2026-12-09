@@ -1,330 +1,563 @@
-Receipt No.,Completion Time,Details,Transaction Type,Transaction Status,Paid In,Withdrawn,Balance
-UI1001K9M,2026-09-01 09:37:23,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4240.0,0.0,129240.0
-UI1002K9M,2026-09-01 10:58:53,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4420.0,0.0,133660.0
-UI1003K9M,2026-09-01 15:08:33,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,31490.0,102170.0
-UI1004K9M,2026-09-02 13:10:38,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,14050.0,88120.0
-UI1005K9M,2026-09-02 14:30:10,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4640.0,0.0,92760.0
-UI1006K9M,2026-09-02 19:30:02,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,22970.0,0.0,115730.0
-UI1007K9M,2026-09-03 11:49:47,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2980.0,0.0,118710.0
-UI1008K9M,2026-09-03 15:49:33,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3980.0,0.0,122690.0
-UI1009K9M,2026-09-03 17:58:04,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,1630.0,0.0,124320.0
-UI1010K9M,2026-09-03 18:58:20,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4770.0,0.0,129090.0
-UI1011K9M,2026-09-04 08:27:40,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2270.0,0.0,131360.0
-UI1012K9M,2026-09-04 09:19:02,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4900.0,0.0,136260.0
-UI1013K9M,2026-09-04 09:19:15,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3770.0,0.0,140030.0
-UI1014K9M,2026-09-04 10:08:38,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,3320.0,0.0,143350.0
-UI1015K9M,2026-09-04 17:22:16,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,7270.0,0.0,150620.0
-UI1016K9M,2026-09-05 11:03:57,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,3400.0,0.0,154020.0
-UI1017K9M,2026-09-05 11:26:24,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,7430.0,0.0,161450.0
-UI1018K9M,2026-09-05 13:09:59,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,27920.0,0.0,189370.0
-UI1019K9M,2026-09-05 13:31:14,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,32900.0,0.0,222270.0
-UI1020K9M,2026-09-05 16:12:50,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1780.0,0.0,224050.0
-UI1021K9M,2026-09-06 10:00:20,KPLC / Nairobi Water / Shop Rent Paybill (Utility & Rent Paybill),Utility & Rent Paybill,Completed,0.0,2740.0,221310.0
-UI1022K9M,2026-09-06 12:30:20,KPLC / Nairobi Water / Shop Rent Paybill (Utility & Rent Paybill),Utility & Rent Paybill,Completed,0.0,2700.0,218610.0
-UI1023K9M,2026-09-06 19:38:31,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,8600.0,210010.0
-UI1024K9M,2026-09-07 08:55:54,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2610.0,0.0,212620.0
-UI1025K9M,2026-09-07 15:57:10,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,4970.0,0.0,217590.0
-UI1026K9M,2026-09-07 16:54:38,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,29510.0,188080.0
-UI1027K9M,2026-09-08 10:44:10,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1030.0,0.0,189110.0
-UI1028K9M,2026-09-08 12:36:48,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1960.0,0.0,191070.0
-UI1029K9M,2026-09-08 17:30:45,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,950.0,0.0,192020.0
-UI1030K9M,2026-09-08 18:57:27,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3500.0,0.0,195520.0
-UI1031K9M,2026-09-09 09:31:25,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,25170.0,170350.0
-UI1032K9M,2026-09-09 12:25:12,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,27160.0,143190.0
-UI1033K9M,2026-09-09 12:28:01,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,3500.0,0.0,146690.0
-UI1034K9M,2026-09-09 17:30:43,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3490.0,0.0,150180.0
-UI1035K9M,2026-09-10 08:01:12,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1200.0,0.0,151380.0
-UI1036K9M,2026-09-10 13:44:18,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2540.0,0.0,153920.0
-UI1037K9M,2026-09-10 15:40:30,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1890.0,0.0,155810.0
-UI1038K9M,2026-09-10 19:54:40,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,21630.0,0.0,177440.0
-UI1039K9M,2026-09-11 08:43:16,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Failed,4990.0,0.0,177440.0
-UI1040K9M,2026-09-11 10:40:09,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4930.0,0.0,182370.0
-UI1041K9M,2026-09-11 11:19:02,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1140.0,0.0,183510.0
-UI1042K9M,2026-09-11 14:25:58,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1870.0,0.0,185380.0
-UI1043K9M,2026-09-11 19:07:10,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,19140.0,0.0,204520.0
-UI1044K9M,2026-09-12 11:46:58,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,4670.0,0.0,209190.0
-UI1045K9M,2026-09-12 12:33:20,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4360.0,0.0,213550.0
-UI1046K9M,2026-09-12 12:46:51,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,37620.0,175930.0
-UI1047K9M,2026-09-12 14:39:01,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,42490.0,133440.0
-UI1048K9M,2026-09-12 17:33:44,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,8460.0,0.0,141900.0
-UI1049K9M,2026-09-13 14:39:25,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4590.0,0.0,146490.0
-UI1050K9M,2026-09-13 17:21:32,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4630.0,0.0,151120.0
-UI1051K9M,2026-09-13 19:34:34,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1950.0,0.0,153070.0
-UI1052K9M,2026-09-13 19:54:56,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4310.0,0.0,157380.0
-UI1053K9M,2026-09-14 11:02:44,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,700.0,0.0,158080.0
-UI1054K9M,2026-09-14 14:05:14,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,21710.0,136370.0
-UI1055K9M,2026-09-14 18:32:49,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2700.0,0.0,139070.0
-UI1056K9M,2026-09-14 18:57:07,KPLC / Nairobi Water / Shop Rent Paybill (Utility & Rent Paybill),Utility & Rent Paybill,Completed,0.0,7380.0,131690.0
-UI1057K9M,2026-09-15 09:08:24,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3430.0,0.0,135120.0
-UI1058K9M,2026-09-15 12:26:38,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,950.0,0.0,136070.0
-UI1059K9M,2026-09-15 14:26:50,KPLC / Nairobi Water / Shop Rent Paybill (Utility & Rent Paybill),Utility & Rent Paybill,Completed,0.0,7820.0,128250.0
-UI1060K9M,2026-09-16 11:18:02,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,20090.0,0.0,148340.0
-UI1061K9M,2026-09-16 12:10:05,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4910.0,0.0,153250.0
-UI1062K9M,2026-09-16 13:04:36,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,900.0,0.0,154150.0
-UI1063K9M,2026-09-16 16:03:47,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,25950.0,0.0,180100.0
-UI1064K9M,2026-09-17 08:32:18,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1890.0,0.0,181990.0
-UI1065K9M,2026-09-17 10:58:42,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,20980.0,0.0,202970.0
-UI1066K9M,2026-09-17 19:36:29,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,17130.0,185840.0
-UI1067K9M,2026-09-18 10:03:31,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2070.0,0.0,187910.0
-UI1068K9M,2026-09-18 12:57:11,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,22080.0,165830.0
-UI1069K9M,2026-09-18 14:53:30,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4750.0,0.0,170580.0
-UI1070K9M,2026-09-18 18:36:40,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,6770.0,0.0,177350.0
-UI1071K9M,2026-09-18 19:02:48,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2570.0,0.0,179920.0
-UI1072K9M,2026-09-19 11:01:50,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,14600.0,165320.0
-UI1073K9M,2026-09-19 16:21:19,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,7310.0,0.0,172630.0
-UI1074K9M,2026-09-19 17:02:56,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1590.0,0.0,174220.0
-UI1075K9M,2026-09-19 17:52:10,KPLC / Nairobi Water / Shop Rent Paybill (Utility & Rent Paybill),Utility & Rent Paybill,Completed,0.0,5570.0,168650.0
-UI1076K9M,2026-09-19 18:19:03,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4370.0,0.0,173020.0
-UI1077K9M,2026-09-20 12:23:39,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4370.0,0.0,177390.0
-UI1078K9M,2026-09-20 13:03:06,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,14540.0,162850.0
-UI1079K9M,2026-09-20 18:13:04,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4140.0,0.0,166990.0
-UI1080K9M,2026-09-21 10:15:23,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Failed,2200.0,0.0,166990.0
-UI1081K9M,2026-09-21 10:29:44,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2980.0,0.0,169970.0
-UI1082K9M,2026-09-21 12:24:33,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,3180.0,0.0,173150.0
-UI1083K9M,2026-09-22 14:51:47,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2050.0,0.0,175200.0
-UI1084K9M,2026-09-22 16:06:29,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,4480.0,0.0,179680.0
-UI1085K9M,2026-09-22 18:01:26,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1050.0,0.0,180730.0
-UI1086K9M,2026-09-22 19:34:15,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,19690.0,161040.0
-UI1087K9M,2026-09-23 08:14:31,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,6330.0,0.0,167370.0
-UI1088K9M,2026-09-23 12:41:26,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,17810.0,149560.0
-UI1089K9M,2026-09-23 19:43:24,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3820.0,0.0,153380.0
-UI1090K9M,2026-09-24 08:17:31,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,5670.0,0.0,159050.0
-UI1091K9M,2026-09-24 18:42:25,KPLC / Nairobi Water / Shop Rent Paybill (Utility & Rent Paybill),Utility & Rent Paybill,Completed,0.0,12100.0,146950.0
-UI1092K9M,2026-09-24 19:30:02,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2910.0,0.0,149860.0
-UI1093K9M,2026-09-25 11:33:49,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,35330.0,0.0,185190.0
-UI1094K9M,2026-09-25 14:56:43,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5460.0,0.0,190650.0
-UI1095K9M,2026-09-25 18:16:14,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,24060.0,0.0,214710.0
-UI1096K9M,2026-09-25 18:22:59,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5160.0,0.0,219870.0
-UI1097K9M,2026-09-25 18:44:55,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4400.0,0.0,224270.0
-UI1098K9M,2026-09-26 12:05:30,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,27970.0,196300.0
-UI1099K9M,2026-09-26 16:12:18,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5750.0,0.0,202050.0
-UI1100K9M,2026-09-26 16:39:16,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2350.0,0.0,204400.0
-UI1101K9M,2026-09-26 18:08:21,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3280.0,0.0,207680.0
-UI1102K9M,2026-09-26 18:59:58,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5610.0,0.0,213290.0
-UI1103K9M,2026-09-27 08:07:59,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,16420.0,196870.0
-UI1104K9M,2026-09-27 08:34:44,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,880.0,0.0,197750.0
-UI1105K9M,2026-09-27 18:17:14,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,4550.0,0.0,202300.0
-UI1106K9M,2026-09-27 19:39:48,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,26840.0,0.0,229140.0
-UI1107K9M,2026-09-28 08:36:44,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,27890.0,0.0,257030.0
-UI1108K9M,2026-09-28 11:14:03,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1070.0,0.0,258100.0
-UI1109K9M,2026-09-28 16:29:12,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,28550.0,0.0,286650.0
-UI1110K9M,2026-09-28 16:56:26,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,21400.0,265250.0
-UI1111K9M,2026-09-29 11:03:02,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,810.0,0.0,266060.0
-UI1112K9M,2026-09-29 13:28:11,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3590.0,0.0,269650.0
-UI1113K9M,2026-09-29 19:11:54,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,24430.0,0.0,294080.0
-UI1114K9M,2026-09-30 08:52:42,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,850.0,0.0,294930.0
-UI1115K9M,2026-09-30 15:11:35,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4110.0,0.0,299040.0
-UI1116K9M,2026-09-30 17:29:16,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,5380.0,0.0,304420.0
-UI1117K9M,2026-10-01 08:20:59,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1190.0,0.0,305610.0
-UI1118K9M,2026-10-01 10:31:07,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,20990.0,284620.0
-UI1119K9M,2026-10-01 14:40:06,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,1300.0,0.0,285920.0
-UI1120K9M,2026-10-01 19:15:50,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3970.0,0.0,289890.0
-UI1121K9M,2026-10-02 15:13:26,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,5950.0,0.0,295840.0
-UI1122K9M,2026-10-02 16:00:54,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,6120.0,0.0,301960.0
-UI1123K9M,2026-10-02 16:49:01,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1610.0,0.0,303570.0
-UI1124K9M,2026-10-02 18:38:20,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,16600.0,286970.0
-UI1125K9M,2026-10-02 19:06:41,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2020.0,0.0,288990.0
-UI1126K9M,2026-10-02 19:47:54,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4940.0,0.0,293930.0
-UI1127K9M,2026-10-03 12:18:08,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5480.0,0.0,299410.0
-UI1128K9M,2026-10-03 12:42:49,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,5910.0,0.0,305320.0
-UI1129K9M,2026-10-03 17:14:50,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4300.0,0.0,309620.0
-UI1130K9M,2026-10-03 18:33:02,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1410.0,0.0,311030.0
-UI1131K9M,2026-10-03 19:06:09,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,16130.0,0.0,327160.0
-UI1132K9M,2026-10-04 13:14:37,KPLC / Nairobi Water / Shop Rent Paybill (Utility & Rent Paybill),Utility & Rent Paybill,Completed,0.0,11450.0,315710.0
-UI1133K9M,2026-10-04 16:31:22,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3970.0,0.0,319680.0
-UI1134K9M,2026-10-04 18:50:09,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3020.0,0.0,322700.0
-UI1135K9M,2026-10-05 10:08:49,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3800.0,0.0,326500.0
-UI1136K9M,2026-10-05 16:24:51,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,30800.0,295700.0
-UI1137K9M,2026-10-05 18:14:10,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,26840.0,0.0,322540.0
-UI1138K9M,2026-10-06 08:30:57,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2840.0,0.0,325380.0
-UI1139K9M,2026-10-06 13:33:18,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2620.0,0.0,328000.0
-UI1140K9M,2026-10-06 17:57:46,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,18180.0,0.0,346180.0
-UI1141K9M,2026-10-06 18:51:40,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,31970.0,314210.0
-UI1142K9M,2026-10-07 11:20:39,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,24770.0,289440.0
-UI1143K9M,2026-10-07 12:25:09,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1920.0,0.0,291360.0
-UI1144K9M,2026-10-07 13:29:50,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Failed,1990.0,0.0,291360.0
-UI1145K9M,2026-10-07 16:07:30,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4680.0,0.0,296040.0
-UI1146K9M,2026-10-08 09:31:15,KPLC / Nairobi Water / Shop Rent Paybill (Utility & Rent Paybill),Utility & Rent Paybill,Completed,0.0,9780.0,286260.0
-UI1147K9M,2026-10-08 10:42:11,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,620.0,0.0,286880.0
-UI1148K9M,2026-10-08 13:05:58,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1870.0,0.0,288750.0
-UI1149K9M,2026-10-08 13:35:02,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Failed,2420.0,0.0,288750.0
-UI1150K9M,2026-10-09 09:34:48,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,6010.0,0.0,294760.0
-UI1151K9M,2026-10-09 12:02:36,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2790.0,0.0,297550.0
-UI1152K9M,2026-10-09 13:00:12,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,23530.0,274020.0
-UI1153K9M,2026-10-09 15:23:29,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3040.0,0.0,277060.0
-UI1154K9M,2026-10-09 19:08:28,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Failed,5320.0,0.0,277060.0
-UI1155K9M,2026-10-10 09:53:09,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2730.0,0.0,279790.0
-UI1156K9M,2026-10-10 11:50:17,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,31260.0,0.0,311050.0
-UI1157K9M,2026-10-10 12:10:45,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,31140.0,0.0,342190.0
-UI1158K9M,2026-10-10 16:40:56,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,7670.0,0.0,349860.0
-UI1159K9M,2026-10-10 18:14:28,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,22040.0,327820.0
-UI1160K9M,2026-10-11 10:19:06,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4520.0,0.0,332340.0
-UI1161K9M,2026-10-11 18:01:08,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2850.0,0.0,335190.0
-UI1162K9M,2026-10-11 18:33:33,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4680.0,0.0,339870.0
-UI1163K9M,2026-10-12 09:49:37,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,41890.0,297980.0
-UI1164K9M,2026-10-12 15:27:37,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,26600.0,271380.0
-UI1165K9M,2026-10-12 15:51:47,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2260.0,0.0,273640.0
-UI1166K9M,2026-10-12 17:26:06,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1510.0,0.0,275150.0
-UI1167K9M,2026-10-13 12:24:33,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,880.0,0.0,276030.0
-UI1168K9M,2026-10-13 13:35:40,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1220.0,0.0,277250.0
-UI1169K9M,2026-10-13 14:21:11,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,30530.0,246720.0
-UI1170K9M,2026-10-14 09:57:26,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1630.0,0.0,248350.0
-UI1171K9M,2026-10-14 18:06:27,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4290.0,0.0,252640.0
-UI1172K9M,2026-10-14 19:11:41,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,30560.0,0.0,283200.0
-UI1173K9M,2026-10-14 19:26:48,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1940.0,0.0,285140.0
-UI1174K9M,2026-10-15 10:41:14,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,28270.0,0.0,313410.0
-UI1175K9M,2026-10-15 13:54:46,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4900.0,0.0,318310.0
-UI1176K9M,2026-10-15 17:12:02,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4790.0,0.0,323100.0
-UI1177K9M,2026-10-16 09:04:09,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2970.0,0.0,326070.0
-UI1178K9M,2026-10-16 09:44:05,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1290.0,0.0,327360.0
-UI1179K9M,2026-10-16 12:28:35,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1640.0,0.0,329000.0
-UI1180K9M,2026-10-16 13:18:40,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,8160.0,0.0,337160.0
-UI1181K9M,2026-10-16 17:42:42,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2240.0,0.0,339400.0
-UI1182K9M,2026-10-17 08:32:21,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2480.0,0.0,341880.0
-UI1183K9M,2026-10-17 09:04:26,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,7010.0,0.0,348890.0
-UI1184K9M,2026-10-17 15:04:45,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,3700.0,0.0,352590.0
-UI1185K9M,2026-10-17 15:54:55,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5750.0,0.0,358340.0
-UI1186K9M,2026-10-17 16:35:27,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,24800.0,333540.0
-UI1187K9M,2026-10-18 10:20:15,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,7210.0,0.0,340750.0
-UI1188K9M,2026-10-18 12:10:19,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1110.0,0.0,341860.0
-UI1189K9M,2026-10-18 15:14:41,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,16300.0,325560.0
-UI1190K9M,2026-10-19 09:37:16,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4030.0,0.0,329590.0
-UI1191K9M,2026-10-19 10:44:26,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,21680.0,0.0,351270.0
-UI1192K9M,2026-10-19 19:15:37,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,4610.0,0.0,355880.0
-UI1193K9M,2026-10-20 08:03:39,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4980.0,0.0,360860.0
-UI1194K9M,2026-10-20 13:04:49,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,21150.0,0.0,382010.0
-UI1195K9M,2026-10-20 17:01:00,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5530.0,0.0,387540.0
-UI1196K9M,2026-10-20 19:31:59,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,4530.0,0.0,392070.0
-UI1197K9M,2026-10-21 13:13:26,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1910.0,0.0,393980.0
-UI1198K9M,2026-10-21 16:34:47,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5560.0,0.0,399540.0
-UI1199K9M,2026-10-21 16:51:48,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,22870.0,376670.0
-UI1200K9M,2026-10-21 18:05:13,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1220.0,0.0,377890.0
-UI1201K9M,2026-10-22 09:12:21,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,1190.0,0.0,379080.0
-UI1202K9M,2026-10-22 14:44:20,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,21080.0,358000.0
-UI1203K9M,2026-10-22 14:59:13,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4720.0,0.0,362720.0
-UI1204K9M,2026-10-22 18:44:52,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1830.0,0.0,364550.0
-UI1205K9M,2026-10-23 08:37:13,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,12350.0,352200.0
-UI1206K9M,2026-10-23 10:16:15,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,5730.0,0.0,357930.0
-UI1207K9M,2026-10-23 11:32:54,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,2640.0,0.0,360570.0
-UI1208K9M,2026-10-23 16:07:35,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2890.0,0.0,363460.0
-UI1209K9M,2026-10-23 18:50:23,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,33890.0,329570.0
-UI1210K9M,2026-10-24 11:27:40,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1000.0,0.0,330570.0
-UI1211K9M,2026-10-24 11:32:39,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,12270.0,318300.0
-UI1212K9M,2026-10-24 11:36:51,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,6630.0,0.0,324930.0
-UI1213K9M,2026-10-24 17:01:24,KPLC / Nairobi Water / Shop Rent Paybill (Utility & Rent Paybill),Utility & Rent Paybill,Completed,0.0,8280.0,316650.0
-UI1214K9M,2026-10-24 17:07:43,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5000.0,0.0,321650.0
-UI1215K9M,2026-10-25 12:27:30,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3010.0,0.0,324660.0
-UI1216K9M,2026-10-25 15:18:46,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1960.0,0.0,326620.0
-UI1217K9M,2026-10-25 16:02:12,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5330.0,0.0,331950.0
-UI1218K9M,2026-10-26 17:08:50,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1240.0,0.0,333190.0
-UI1219K9M,2026-10-26 18:19:24,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2700.0,0.0,335890.0
-UI1220K9M,2026-10-26 19:20:21,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,6840.0,0.0,342730.0
-UI1221K9M,2026-10-27 09:11:33,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,940.0,0.0,343670.0
-UI1222K9M,2026-10-27 11:24:41,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3760.0,0.0,347430.0
-UI1223K9M,2026-10-27 12:56:15,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Failed,0.0,26750.0,347430.0
-UI1224K9M,2026-10-27 12:58:14,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4750.0,0.0,352180.0
-UI1225K9M,2026-10-28 11:14:10,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3670.0,0.0,355850.0
-UI1226K9M,2026-10-28 14:32:52,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4880.0,0.0,360730.0
-UI1227K9M,2026-10-28 18:03:48,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,3360.0,0.0,364090.0
-UI1228K9M,2026-10-29 14:50:20,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,33060.0,0.0,397150.0
-UI1229K9M,2026-10-29 16:00:41,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,730.0,0.0,397880.0
-UI1230K9M,2026-10-29 19:01:22,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,6490.0,0.0,404370.0
-UI1231K9M,2026-10-30 10:37:50,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4760.0,0.0,409130.0
-UI1232K9M,2026-10-30 13:29:15,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,37980.0,0.0,447110.0
-UI1233K9M,2026-10-30 14:18:02,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5440.0,0.0,452550.0
-UI1234K9M,2026-10-30 16:30:31,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Failed,5160.0,0.0,452550.0
-UI1235K9M,2026-10-30 19:24:10,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4090.0,0.0,456640.0
-UI1236K9M,2026-10-31 09:09:07,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,4890.0,0.0,461530.0
-UI1237K9M,2026-10-31 09:16:03,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,31350.0,430180.0
-UI1238K9M,2026-10-31 16:10:36,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5910.0,0.0,436090.0
-UI1239K9M,2026-10-31 17:19:45,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,6300.0,0.0,442390.0
-UI1240K9M,2026-10-31 18:17:08,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4680.0,0.0,447070.0
-UI1241K9M,2026-11-01 10:52:24,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2770.0,0.0,449840.0
-UI1242K9M,2026-11-01 18:16:14,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2620.0,0.0,452460.0
-UI1243K9M,2026-11-01 19:42:45,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3730.0,0.0,456190.0
-UI1244K9M,2026-11-02 11:25:14,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3130.0,0.0,459320.0
-UI1245K9M,2026-11-02 19:03:36,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1400.0,0.0,460720.0
-UI1246K9M,2026-11-02 19:48:28,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3220.0,0.0,463940.0
-UI1247K9M,2026-11-03 09:17:18,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,920.0,0.0,464860.0
-UI1248K9M,2026-11-03 12:37:07,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,2360.0,0.0,467220.0
-UI1249K9M,2026-11-03 16:38:37,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5560.0,0.0,472780.0
-UI1250K9M,2026-11-04 08:02:24,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2510.0,0.0,475290.0
-UI1251K9M,2026-11-04 11:57:01,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Failed,3970.0,0.0,475290.0
-UI1252K9M,2026-11-04 15:02:29,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1500.0,0.0,476790.0
-UI1253K9M,2026-11-05 09:20:59,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,5880.0,0.0,482670.0
-UI1254K9M,2026-11-05 10:15:58,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,42140.0,440530.0
-UI1255K9M,2026-11-05 13:17:26,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4440.0,0.0,444970.0
-UI1256K9M,2026-11-06 09:24:42,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,9040.0,0.0,454010.0
-UI1257K9M,2026-11-06 09:34:48,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,4430.0,0.0,458440.0
-UI1258K9M,2026-11-06 11:05:21,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1160.0,0.0,459600.0
-UI1259K9M,2026-11-06 14:32:02,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,26680.0,432920.0
-UI1260K9M,2026-11-06 19:58:31,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5300.0,0.0,438220.0
-UI1261K9M,2026-11-07 09:14:03,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4730.0,0.0,442950.0
-UI1262K9M,2026-11-07 12:05:52,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3900.0,0.0,446850.0
-UI1263K9M,2026-11-07 13:35:56,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1310.0,0.0,448160.0
-UI1264K9M,2026-11-07 16:10:55,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,31140.0,0.0,479300.0
-UI1265K9M,2026-11-07 18:47:20,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,25990.0,453310.0
-UI1266K9M,2026-11-07 19:34:40,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,830.0,0.0,454140.0
-UI1267K9M,2026-11-08 08:29:07,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4930.0,0.0,459070.0
-UI1268K9M,2026-11-08 17:06:27,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5670.0,0.0,464740.0
-UI1269K9M,2026-11-08 18:00:31,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,19250.0,445490.0
-UI1270K9M,2026-11-09 13:57:30,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,2350.0,0.0,447840.0
-UI1271K9M,2026-11-09 14:04:57,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2030.0,0.0,449870.0
-UI1272K9M,2026-11-09 16:01:47,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,14150.0,0.0,464020.0
-UI1273K9M,2026-11-09 17:54:17,Business Bank Settlement Transfer (Bank Float Sweep),Bank Float Sweep,Completed,0.0,27680.0,436340.0
-UI1274K9M,2026-11-10 09:00:03,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,15850.0,420490.0
-UI1275K9M,2026-11-10 15:39:45,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2810.0,0.0,423300.0
-UI1276K9M,2026-11-10 17:55:25,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1160.0,0.0,424460.0
-UI1277K9M,2026-11-11 09:22:43,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,12130.0,0.0,436590.0
-UI1278K9M,2026-11-11 11:03:08,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5540.0,0.0,442130.0
-UI1279K9M,2026-11-11 18:21:59,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,4750.0,0.0,446880.0
-UI1280K9M,2026-11-12 08:40:02,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4690.0,0.0,451570.0
-UI1281K9M,2026-11-12 09:12:09,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,13090.0,438480.0
-UI1282K9M,2026-11-12 18:57:29,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,30790.0,407690.0
-UI1283K9M,2026-11-13 08:14:34,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3310.0,0.0,411000.0
-UI1284K9M,2026-11-13 09:59:20,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1850.0,0.0,412850.0
-UI1285K9M,2026-11-13 10:50:07,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,6510.0,0.0,419360.0
-UI1286K9M,2026-11-13 15:49:40,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Failed,1180.0,0.0,419360.0
-UI1287K9M,2026-11-13 19:25:37,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,6810.0,0.0,426170.0
-UI1288K9M,2026-11-14 11:10:59,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5160.0,0.0,431330.0
-UI1289K9M,2026-11-14 12:03:52,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1990.0,0.0,433320.0
-UI1290K9M,2026-11-14 16:42:43,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,22100.0,411220.0
-UI1291K9M,2026-11-14 18:12:49,KPLC / Nairobi Water / Shop Rent Paybill (Utility & Rent Paybill),Utility & Rent Paybill,Completed,0.0,11690.0,399530.0
-UI1292K9M,2026-11-14 18:49:40,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,6970.0,0.0,406500.0
-UI1293K9M,2026-11-14 19:07:00,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,19660.0,0.0,426160.0
-UI1294K9M,2026-11-15 08:05:10,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4510.0,0.0,430670.0
-UI1295K9M,2026-11-15 14:07:03,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,3750.0,0.0,434420.0
-UI1296K9M,2026-11-15 19:00:57,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,33790.0,0.0,468210.0
-UI1297K9M,2026-11-16 10:58:03,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4630.0,0.0,472840.0
-UI1298K9M,2026-11-16 13:38:07,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,6580.0,466260.0
-UI1299K9M,2026-11-16 17:36:37,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,18660.0,447600.0
-UI1300K9M,2026-11-16 17:55:15,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5540.0,0.0,453140.0
-UI1301K9M,2026-11-17 08:12:53,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,2050.0,0.0,455190.0
-UI1302K9M,2026-11-17 14:13:31,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,5670.0,0.0,460860.0
-UI1303K9M,2026-11-17 16:13:53,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4420.0,0.0,465280.0
-UI1304K9M,2026-11-17 18:58:42,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,3490.0,0.0,468770.0
-UI1305K9M,2026-11-18 11:06:41,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,15750.0,0.0,484520.0
-UI1306K9M,2026-11-18 13:26:31,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,11020.0,0.0,495540.0
-UI1307K9M,2026-11-18 17:39:31,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,25990.0,469550.0
-UI1308K9M,2026-11-19 12:45:45,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,5940.0,0.0,475490.0
-UI1309K9M,2026-11-19 17:50:15,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5160.0,0.0,480650.0
-UI1310K9M,2026-11-19 19:19:01,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4730.0,0.0,485380.0
-UI1311K9M,2026-11-20 09:50:53,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3000.0,0.0,488380.0
-UI1312K9M,2026-11-20 11:58:51,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4480.0,0.0,492860.0
-UI1313K9M,2026-11-20 13:27:09,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Failed,2910.0,0.0,492860.0
-UI1314K9M,2026-11-20 14:51:44,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,6350.0,0.0,499210.0
-UI1315K9M,2026-11-20 19:46:08,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,16580.0,0.0,515790.0
-UI1316K9M,2026-11-21 10:55:58,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,6610.0,0.0,522400.0
-UI1317K9M,2026-11-21 14:21:02,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,23240.0,499160.0
-UI1318K9M,2026-11-21 15:00:41,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3510.0,0.0,502670.0
-UI1319K9M,2026-11-21 16:15:35,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,1910.0,0.0,504580.0
-UI1320K9M,2026-11-21 18:24:16,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,4870.0,0.0,509450.0
-UI1321K9M,2026-11-22 11:02:53,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5990.0,0.0,515440.0
-UI1322K9M,2026-11-22 12:24:28,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,2440.0,0.0,517880.0
-UI1323K9M,2026-11-22 13:25:31,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,1460.0,0.0,519340.0
-UI1324K9M,2026-11-23 11:39:53,Customer Direct Transfer - Delivery Order (Customer Transfer (C2B)),Customer Transfer (C2B),Completed,5170.0,0.0,524510.0
-UI1325K9M,2026-11-23 16:23:58,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,5990.0,0.0,530500.0
-UI1326K9M,2026-11-23 18:22:12,Wholesale Stock Payment to Distributor (B2B Supplier Payout),B2B Supplier Payout,Completed,0.0,18170.0,512330.0
-UI1327K9M,2026-11-24 08:43:57,Paybill Invoice Settlement - Corporate Order (Paybill Settlement),Paybill Settlement,Completed,34470.0,0.0,546800.0
-UI1328K9M,2026-11-24 16:09:11,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,830.0,0.0,547630.0
-UI1329K9M,2026-11-24 17:12:18,Customer Till Payment - Groceries & Staples (Buy Goods (Till)),Buy Goods (Till),Completed,3930.0,0.0,551560.0
+Receipt No.,Completion Time,Details,Transaction Status,Paid In,Withdrawn,Fee,Balance,Transaction Type,Category,Counterparty,Date,Hour,Weekday,Net Cash Flow
+SJL4S2UWAK,2026-09-02 07:25:27,Buy Goods (Till) received from 254720***678 - Faith Muthoni,Completed,2255.23,0.0,0.0,147255.23,Buy Goods (Till),Customer Revenue,254720***678 - Faith Muthoni,2026-09-02,7,Wednesday,2255.23
+SLMASNZYTC,2026-09-02 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,145755.23,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-09-02,8,Wednesday,-1500.0
+SJKNM4MCR3,2026-09-02 11:09:16,Buy Goods (Till) received from 254718***002 - Walk-in #1002,Completed,2614.4,0.0,0.0,148369.63,Buy Goods (Till),Customer Revenue,254718***002 - Walk-in #1002,2026-09-02,11,Wednesday,2614.4
+SJLKVYSWPX,2026-09-02 12:39:00,Paybill to Pembe Flour Mills Wholesale,Completed,0.0,10718.19,100.0,137551.44,Paybill,Inventory/Suppliers,Pembe Flour Mills Wholesale,2026-09-02,12,Wednesday,-10818.19
+SJKLAHP4VZ,2026-09-02 15:10:21,Buy Goods (Till) received from 254720***678 - Faith Muthoni,Completed,2909.49,0.0,0.0,140460.93,Buy Goods (Till),Customer Revenue,254720***678 - Faith Muthoni,2026-09-02,15,Wednesday,2909.49
+SLMJ3YJY52,2026-09-02 15:58:36,Paybill received from 254776***001 - Walk-in #1001,Completed,7494.43,0.0,0.0,147955.36,Paybill,Customer Revenue,254776***001 - Walk-in #1001,2026-09-02,15,Wednesday,7494.43
+SJLEAFY9NJ,2026-09-02 17:43:10,Paybill received from 254722***309 - Brian Otieno,Completed,16852.62,0.0,0.0,164807.98,Paybill,Customer Revenue,254722***309 - Brian Otieno,2026-09-02,17,Wednesday,16852.62
+SLMC7KDKY5,2026-09-03 10:15:00,Paybill Rent to Kasarani Arcade Management,Completed,0.0,48000.0,108.0,116699.98,Paybill,Rent,Kasarani Arcade Management,2026-09-03,10,Thursday,-48108.0
+SJK9AX2Z72,2026-09-03 16:25:13,Paybill received from 254765***004 - Walk-in #1004,Completed,11147.73,0.0,0.0,127847.71,Paybill,Customer Revenue,254765***004 - Walk-in #1004,2026-09-03,16,Thursday,11147.73
+SJLM6RMNJN,2026-09-03 16:31:36,Buy Goods (Till) received from 254780***003 - Walk-in #1003,Failed,1813.24,0.0,0.0,127847.71,Buy Goods (Till),Customer Revenue,254780***003 - Walk-in #1003,2026-09-03,16,Thursday,1813.24
+SJKUVGBTKN,2026-09-03 17:33:00,Paybill received from 254733***192 - Daniel Kiprop,Completed,6952.36,0.0,0.0,134800.07,Paybill,Customer Revenue,254733***192 - Daniel Kiprop,2026-09-03,17,Thursday,6952.36
+SLMLCD8UFB,2026-09-04 10:40:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,800.0,29.0,133971.07,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-09-04,10,Friday,-829.0
+SJL6U7DUD3,2026-09-04 11:01:00,Paybill to Bidco Distributors Paybill 512400,Completed,0.0,16198.46,105.0,117667.61,Paybill,Inventory/Suppliers,Bidco Distributors Paybill 512400,2026-09-04,11,Friday,-16303.46
+SLMQ6T7Y47,2026-09-04 11:43:29,Buy Goods (Till) received from 254749***006 - Walk-in #1006,Completed,492.1,0.0,0.0,118159.71,Buy Goods (Till),Customer Revenue,254749***006 - Walk-in #1006,2026-09-04,11,Friday,492.1
+SJKC4GCWTN,2026-09-04 11:59:42,Buy Goods (Till) received from 254774***007 - Walk-in #1007,Completed,1765.54,0.0,0.0,119925.25,Buy Goods (Till),Customer Revenue,254774***007 - Walk-in #1007,2026-09-04,11,Friday,1765.54
+SJLKG79QQ4,2026-09-04 14:28:56,Buy Goods (Till) received from 254747***005 - Walk-in #1005,Completed,2131.42,0.0,0.0,122056.67,Buy Goods (Till),Customer Revenue,254747***005 - Walk-in #1005,2026-09-04,14,Friday,2131.42
+SJKJA28VGW,2026-09-04 15:02:22,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,2418.74,0.0,0.0,124475.41,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-09-04,15,Friday,2418.74
+SLMJ4MDGA5,2026-09-04 16:31:57,Direct Send Money received from 254736***008 - Walk-in #1008,Completed,5005.65,0.0,0.0,129481.06,Direct Send Money,Customer Revenue,254736***008 - Walk-in #1008,2026-09-04,16,Friday,5005.65
+SJLFT9CG4V,2026-09-05 08:17:36,Pochi la Biashara received from 254794***011 - Walk-in #1011,Completed,1676.85,0.0,0.0,131157.91,Pochi la Biashara,Customer Revenue,254794***011 - Walk-in #1011,2026-09-05,8,Saturday,1676.85
+SLMBN529HG,2026-09-05 09:21:00,Paybill received from 254718***443 - Peter Njoroge,Completed,12755.39,0.0,0.0,143913.3,Paybill,Customer Revenue,254718***443 - Peter Njoroge,2026-09-05,9,Saturday,12755.39
+SJKXQ3VCCG,2026-09-05 11:19:33,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,441.86,0.0,0.0,144355.16,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-09-05,11,Saturday,441.86
+SJL6ZH4BMX,2026-09-05 15:04:39,Paybill received from 254798***010 - Walk-in #1010,Completed,9566.6,0.0,0.0,153921.76,Paybill,Customer Revenue,254798***010 - Walk-in #1010,2026-09-05,15,Saturday,9566.6
+SJKECW3SKG,2026-09-05 16:13:28,Paybill received from 254722***309 - Brian Otieno,Completed,14648.61,0.0,0.0,168570.37,Paybill,Customer Revenue,254722***309 - Brian Otieno,2026-09-05,16,Saturday,14648.61
+SLM83RXLXE,2026-09-05 17:33:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,167041.37,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-09-05,17,Saturday,-1529.0
+SJLNPC8DFY,2026-09-05 17:36:18,Buy Goods (Till) received from 254791***009 - Walk-in #1009,Completed,3103.17,0.0,0.0,170144.54,Buy Goods (Till),Customer Revenue,254791***009 - Walk-in #1009,2026-09-05,17,Saturday,3103.17
+SLMCGUCN83,2026-09-06 09:19:27,Pochi la Biashara received from 254724***915 - Esther Akinyi,Completed,1615.57,0.0,0.0,171760.11,Pochi la Biashara,Customer Revenue,254724***915 - Esther Akinyi,2026-09-06,9,Sunday,1615.57
+SJKFMRL3VC,2026-09-06 13:59:39,Direct Send Money received from 254790***206 - Samuel Kamau,Completed,2421.2,0.0,0.0,174181.31,Direct Send Money,Customer Revenue,254790***206 - Samuel Kamau,2026-09-06,13,Sunday,2421.2
+SJLTTHUDC8,2026-09-06 14:43:00,Paybill to Bidco Distributors Paybill 512400,Completed,0.0,28450.13,108.0,145623.18,Paybill,Inventory/Suppliers,Bidco Distributors Paybill 512400,2026-09-06,14,Sunday,-28558.13
+SJKTCRDD7K,2026-09-06 15:41:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2000.0,29.0,143594.18,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-09-06,15,Sunday,-2029.0
+SLMN2G95L2,2026-09-06 18:55:41,Pochi la Biashara received from 254715***012 - Walk-in #1012,Completed,1673.38,0.0,0.0,145267.56,Pochi la Biashara,Customer Revenue,254715***012 - Walk-in #1012,2026-09-06,18,Sunday,1673.38
+SJLS6WR3CV,2026-09-07 10:47:39,Paybill received from 254790***206 - Samuel Kamau,Completed,5987.39,0.0,0.0,151254.95,Paybill,Customer Revenue,254790***206 - Samuel Kamau,2026-09-07,10,Monday,5987.39
+SLMQ4LBCB9,2026-09-07 11:12:37,Buy Goods (Till) received from 254718***014 - Walk-in #1014,Completed,1440.67,0.0,0.0,152695.62,Buy Goods (Till),Customer Revenue,254718***014 - Walk-in #1014,2026-09-07,11,Monday,1440.67
+SJKV8E2BJK,2026-09-07 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,3149.74,53.0,149492.88,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-09-07,11,Monday,-3202.74
+SJLMBDUKRY,2026-09-07 12:08:06,Buy Goods (Till) received from 254731***013 - Walk-in #1013,Completed,698.71,0.0,0.0,150191.59,Buy Goods (Till),Customer Revenue,254731***013 - Walk-in #1013,2026-09-07,12,Monday,698.71
+SJKHUHJQGD,2026-09-07 14:16:14,Paybill received from 254701***514 - Mercy Wanjiku,Completed,7737.06,0.0,0.0,157928.65,Paybill,Customer Revenue,254701***514 - Mercy Wanjiku,2026-09-07,14,Monday,7737.06
+SLMJ8ECRZ6,2026-09-08 10:04:18,Buy Goods (Till) received from 254782***016 - Walk-in #1016,Completed,2902.89,0.0,0.0,160831.54,Buy Goods (Till),Customer Revenue,254782***016 - Walk-in #1016,2026-09-08,10,Tuesday,2902.89
+SJLM7CZMBA,2026-09-08 11:27:34,Direct Send Money received from 254759***015 - Walk-in #1015,Completed,4659.42,0.0,0.0,165490.96,Direct Send Money,Customer Revenue,254759***015 - Walk-in #1015,2026-09-08,11,Tuesday,4659.42
+SLMGDXZ8ST,2026-09-08 15:08:00,Paybill to Bidco Distributors Paybill 512400,Completed,0.0,15698.32,105.0,149687.64,Paybill,Inventory/Suppliers,Bidco Distributors Paybill 512400,2026-09-08,15,Tuesday,-15803.32
+SJKF3BNQ2B,2026-09-08 18:02:34,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,1201.79,0.0,0.0,150889.43,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-09-08,18,Tuesday,1201.79
+SJL5UFYHPD,2026-09-09 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,149389.43,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-09-09,8,Wednesday,-1500.0
+SJK85B3D87,2026-09-09 10:51:17,Buy Goods (Till) received from 254774***017 - Walk-in #1017,Completed,1045.36,0.0,0.0,150434.79,Buy Goods (Till),Customer Revenue,254774***017 - Walk-in #1017,2026-09-09,10,Wednesday,1045.36
+SLMLMYC77A,2026-09-09 12:05:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1200.0,29.0,149205.79,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-09-09,12,Wednesday,-1229.0
+SJLYEZG56G,2026-09-09 13:09:44,Paybill received from 254718***443 - Peter Njoroge,Completed,19330.2,0.0,0.0,168535.99,Paybill,Customer Revenue,254718***443 - Peter Njoroge,2026-09-09,13,Wednesday,19330.2
+SLMNRNX9E7,2026-09-09 16:39:27,Pochi la Biashara received from 254790***206 - Samuel Kamau,Completed,850.49,0.0,0.0,169386.48,Pochi la Biashara,Customer Revenue,254790***206 - Samuel Kamau,2026-09-09,16,Wednesday,850.49
+SJKQU29CHE,2026-09-09 16:41:04,Paybill received from 254718***443 - Peter Njoroge,Failed,12762.75,0.0,0.0,169386.48,Paybill,Customer Revenue,254718***443 - Peter Njoroge,2026-09-09,16,Wednesday,12762.75
+SJLWFBMT8R,2026-09-09 17:12:52,Buy Goods (Till) received from 254731***018 - Walk-in #1018,Completed,1812.52,0.0,0.0,171199.0,Buy Goods (Till),Customer Revenue,254731***018 - Walk-in #1018,2026-09-09,17,Wednesday,1812.52
+SJKE6CJZU7,2026-09-10 12:26:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,10558.58,100.0,160540.42,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-09-10,12,Thursday,-10658.58
+SLMG3H75RX,2026-09-10 14:10:00,Fuliza M-Pesa Auto Repayment,Completed,0.0,7474.63,0.0,153065.79,Paybill,Fuliza/Loans,Fuliza M-Pesa Auto Repayment,2026-09-10,14,Thursday,-7474.63
+SJL7HP9AQU,2026-09-10 14:34:18,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,3123.21,0.0,0.0,156189.0,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-09-10,14,Thursday,3123.21
+SLMTAQCEK4,2026-09-10 14:38:29,Buy Goods (Till) received from 254790***206 - Samuel Kamau,Completed,1963.62,0.0,0.0,158152.62,Buy Goods (Till),Customer Revenue,254790***206 - Samuel Kamau,2026-09-10,14,Thursday,1963.62
+SJKC2ZUHFQ,2026-09-10 15:55:31,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,5429.74,0.0,0.0,163582.36,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-09-10,15,Thursday,5429.74
+SJLCQY7YF3,2026-09-10 17:16:27,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,2945.32,0.0,0.0,166527.68,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-09-10,17,Thursday,2945.32
+SJKZ7UK4UU,2026-09-11 09:29:21,Paybill received from 254712***841 - Amina Hassan,Completed,3976.76,0.0,0.0,170504.44,Paybill,Customer Revenue,254712***841 - Amina Hassan,2026-09-11,9,Friday,3976.76
+SLMC2354RN,2026-09-11 10:30:59,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,2980.73,0.0,0.0,173485.17,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-09-11,10,Friday,2980.73
+SJLDURNPZ4,2026-09-11 13:38:12,Pochi la Biashara received from 254711***021 - Walk-in #1021,Completed,336.56,0.0,0.0,173821.73,Pochi la Biashara,Customer Revenue,254711***021 - Walk-in #1021,2026-09-11,13,Friday,336.56
+SLMSLHHVW8,2026-09-11 14:56:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1200.0,29.0,172592.73,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-09-11,14,Friday,-1229.0
+SJKVAKVES8,2026-09-11 16:54:02,Direct Send Money received from 254741***019 - Walk-in #1019,Completed,3279.42,0.0,0.0,175872.15,Direct Send Money,Customer Revenue,254741***019 - Walk-in #1019,2026-09-11,16,Friday,3279.42
+SJLGP942UQ,2026-09-11 18:30:59,Pochi la Biashara received from 254718***443 - Peter Njoroge,Completed,356.02,0.0,0.0,176228.17,Pochi la Biashara,Customer Revenue,254718***443 - Peter Njoroge,2026-09-11,18,Friday,356.02
+SJKX8C88ZT,2026-09-11 19:51:30,Buy Goods (Till) received from 254736***020 - Walk-in #1020,Completed,1034.67,0.0,0.0,177262.84,Buy Goods (Till),Customer Revenue,254736***020 - Walk-in #1020,2026-09-11,19,Friday,1034.67
+SLMTVVCB89,2026-09-12 07:44:43,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,3358.55,0.0,0.0,180621.39,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-09-12,7,Saturday,3358.55
+SJLZ9DF9GP,2026-09-12 09:07:05,Pochi la Biashara received from 254736***026 - Walk-in #1026,Completed,1857.17,0.0,0.0,182478.56,Pochi la Biashara,Customer Revenue,254736***026 - Walk-in #1026,2026-09-12,9,Saturday,1857.17
+SLMQUYM2FC,2026-09-12 09:15:07,Paybill received from 254793***025 - Walk-in #1025,Completed,6396.84,0.0,0.0,188875.4,Paybill,Customer Revenue,254793***025 - Walk-in #1025,2026-09-12,9,Saturday,6396.84
+SJKFP9LDRQ,2026-09-12 11:46:19,Buy Goods (Till) received from 254791***024 - Walk-in #1024,Completed,2141.14,0.0,0.0,191016.54,Buy Goods (Till),Customer Revenue,254791***024 - Walk-in #1024,2026-09-12,11,Saturday,2141.14
+SJLWWC83TZ,2026-09-12 12:54:27,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,1976.69,0.0,0.0,192993.23,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-09-12,12,Saturday,1976.69
+SJK62WZA3H,2026-09-12 14:31:00,Paybill to Pembe Flour Mills Wholesale,Completed,0.0,19760.58,105.0,173127.65,Paybill,Inventory/Suppliers,Pembe Flour Mills Wholesale,2026-09-12,14,Saturday,-19865.58
+SLMG6MJBYT,2026-09-12 15:28:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,800.0,29.0,172298.65,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-09-12,15,Saturday,-829.0
+SJLVC5WMHR,2026-09-12 16:24:53,Buy Goods (Till) received from 254725***022 - Walk-in #1022,Completed,3593.2,0.0,0.0,175891.85,Buy Goods (Till),Customer Revenue,254725***022 - Walk-in #1022,2026-09-12,16,Saturday,3593.2
+SLMWS6WBRD,2026-09-12 17:48:44,Direct Send Money received from 254772***023 - Walk-in #1023,Completed,2596.07,0.0,0.0,178487.92,Direct Send Money,Customer Revenue,254772***023 - Walk-in #1023,2026-09-12,17,Saturday,2596.07
+SJKDHAZGMM,2026-09-12 17:50:38,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,2023.14,0.0,0.0,180511.06,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-09-12,17,Saturday,2023.14
+SJL5PDL86F,2026-09-13 12:40:50,Buy Goods (Till) received from 254783***027 - Walk-in #1027,Completed,3793.6,0.0,0.0,184304.66,Buy Goods (Till),Customer Revenue,254783***027 - Walk-in #1027,2026-09-13,12,Sunday,3793.6
+SJKT969NS9,2026-09-13 14:44:34,Buy Goods (Till) received from 254727***029 - Walk-in #1029,Completed,855.41,0.0,0.0,185160.07,Buy Goods (Till),Customer Revenue,254727***029 - Walk-in #1029,2026-09-13,14,Sunday,855.41
+SLMMGU7TEC,2026-09-13 16:08:04,Buy Goods (Till) received from 254701***514 - Mercy Wanjiku,Completed,1459.9,0.0,0.0,186619.97,Buy Goods (Till),Customer Revenue,254701***514 - Mercy Wanjiku,2026-09-13,16,Sunday,1459.9
+SJLBX3PCJ2,2026-09-13 16:24:18,Direct Send Money received from 254718***443 - Peter Njoroge,Completed,5707.33,0.0,0.0,192327.3,Direct Send Money,Customer Revenue,254718***443 - Peter Njoroge,2026-09-13,16,Sunday,5707.33
+SLM4XPKWXQ,2026-09-13 17:26:54,Buy Goods (Till) received from 254731***028 - Walk-in #1028,Completed,2270.78,0.0,0.0,194598.08,Buy Goods (Till),Customer Revenue,254731***028 - Walk-in #1028,2026-09-13,17,Sunday,2270.78
+SJKMCU5JMV,2026-09-14 09:10:00,Paybill to Bidco Distributors Paybill 512400,Completed,0.0,20156.12,108.0,174333.96,Paybill,Inventory/Suppliers,Bidco Distributors Paybill 512400,2026-09-14,9,Monday,-20264.12
+SJL6HJB4AQ,2026-09-14 09:29:14,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,2487.79,0.0,0.0,176821.75,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-09-14,9,Monday,2487.79
+SJKLYXKCP4,2026-09-14 10:52:22,Buy Goods (Till) received from 254744***030 - Walk-in #1030,Completed,3909.72,0.0,0.0,180731.47,Buy Goods (Till),Customer Revenue,254744***030 - Walk-in #1030,2026-09-14,10,Monday,3909.72
+SLMDDZEL23,2026-09-14 11:18:30,Paybill received from 254733***192 - Daniel Kiprop,Completed,16892.08,0.0,0.0,197623.55,Paybill,Customer Revenue,254733***192 - Daniel Kiprop,2026-09-14,11,Monday,16892.08
+SJL8FKWAMD,2026-09-14 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,2992.79,53.0,194577.76,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-09-14,11,Monday,-3045.79
+SLMJPVR9KD,2026-09-14 14:11:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,193048.76,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-09-14,14,Monday,-1529.0
+SJKFGBFZD6,2026-09-14 18:46:34,Pochi la Biashara received from 254733***192 - Daniel Kiprop,Completed,3434.72,0.0,0.0,196483.48,Pochi la Biashara,Customer Revenue,254733***192 - Daniel Kiprop,2026-09-14,18,Monday,3434.72
+SJL6B4V4XN,2026-09-15 08:32:03,Paybill received from 254724***915 - Esther Akinyi,Completed,3241.64,0.0,0.0,199725.12,Paybill,Customer Revenue,254724***915 - Esther Akinyi,2026-09-15,8,Tuesday,3241.64
+SJKM6VZCN4,2026-09-15 15:17:42,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,1970.38,0.0,0.0,201695.5,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-09-15,15,Tuesday,1970.38
+SLMJRKVB2Q,2026-09-15 15:54:22,Paybill received from 254722***032 - Walk-in #1032,Completed,13237.77,0.0,0.0,214933.27,Paybill,Customer Revenue,254722***032 - Walk-in #1032,2026-09-15,15,Tuesday,13237.77
+SJLSUS4RPZ,2026-09-15 17:33:00,Staff Salary to Grace Wanjiru - Cashier,Completed,0.0,14500.0,100.0,200333.27,Direct Send Money,Staff/Wages,Grace Wanjiru - Cashier,2026-09-15,17,Tuesday,-14600.0
+SLMEXJWGDR,2026-09-15 17:39:00,Staff Salary to Kevin Omondi - Rider,Completed,0.0,11000.0,100.0,189233.27,Direct Send Money,Staff/Wages,Kevin Omondi - Rider,2026-09-15,17,Tuesday,-11100.0
+SJK7S2UMRC,2026-09-15 18:14:32,Buy Goods (Till) received from 254763***031 - Walk-in #1031,Completed,1693.91,0.0,0.0,190927.18,Buy Goods (Till),Customer Revenue,254763***031 - Walk-in #1031,2026-09-15,18,Tuesday,1693.91
+SJL92XY5FW,2026-09-16 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,189427.18,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-09-16,8,Wednesday,-1500.0
+SJKVKK4E78,2026-09-16 09:55:00,Paybill to Pembe Flour Mills Wholesale,Completed,0.0,21994.67,108.0,167324.51,Paybill,Inventory/Suppliers,Pembe Flour Mills Wholesale,2026-09-16,9,Wednesday,-22102.67
+SLM78AXHUK,2026-09-16 14:01:57,Paybill received from 254712***841 - Amina Hassan,Completed,9329.36,0.0,0.0,176653.87,Paybill,Customer Revenue,254712***841 - Amina Hassan,2026-09-16,14,Wednesday,9329.36
+SJLKY95HXR,2026-09-16 15:17:48,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,736.36,0.0,0.0,177390.23,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-09-16,15,Wednesday,736.36
+SLMLEPYSG5,2026-09-16 17:07:54,Paybill received from 254733***192 - Daniel Kiprop,Completed,16671.19,0.0,0.0,194061.42,Paybill,Customer Revenue,254733***192 - Daniel Kiprop,2026-09-16,17,Wednesday,16671.19
+SJK5W842VY,2026-09-17 09:04:01,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,4284.87,0.0,0.0,198346.29,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-09-17,9,Thursday,4284.87
+SJLAG23DD2,2026-09-17 11:12:29,Direct Send Money received from 254721***035 - Walk-in #1035,Completed,1673.54,0.0,0.0,200019.83,Direct Send Money,Customer Revenue,254721***035 - Walk-in #1035,2026-09-17,11,Thursday,1673.54
+SJK46KUWFA,2026-09-17 11:39:24,Buy Goods (Till) received from 254759***033 - Walk-in #1033,Completed,3397.93,0.0,0.0,203417.76,Buy Goods (Till),Customer Revenue,254759***033 - Walk-in #1033,2026-09-17,11,Thursday,3397.93
+SLM7FHNAXS,2026-09-17 13:28:45,Buy Goods (Till) received from 254735***034 - Walk-in #1034,Completed,1139.51,0.0,0.0,204557.27,Buy Goods (Till),Customer Revenue,254735***034 - Walk-in #1034,2026-09-17,13,Thursday,1139.51
+SJL6UWKLCC,2026-09-17 15:02:36,Direct Send Money received from 254711***774 - Grace Chebet,Completed,3516.36,0.0,0.0,208073.63,Direct Send Money,Customer Revenue,254711***774 - Grace Chebet,2026-09-17,15,Thursday,3516.36
+SLMB4NKEJL,2026-09-17 15:50:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,206544.63,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-09-17,15,Thursday,-1529.0
+SJKEY4ADVK,2026-09-18 07:25:09,Buy Goods (Till) received from 254745***036 - Walk-in #1036,Completed,1051.3,0.0,0.0,207595.93,Buy Goods (Till),Customer Revenue,254745***036 - Walk-in #1036,2026-09-18,7,Friday,1051.3
+SJLDUACVV2,2026-09-18 09:03:57,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,893.35,0.0,0.0,208489.28,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-09-18,9,Friday,893.35
+SJKFFBKHHC,2026-09-18 12:03:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2000.0,29.0,206460.28,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-09-18,12,Friday,-2029.0
+SLMCBVUELK,2026-09-18 14:15:00,Paybill to Bidco Distributors Paybill 512400,Completed,0.0,29615.69,108.0,176736.59,Paybill,Inventory/Suppliers,Bidco Distributors Paybill 512400,2026-09-18,14,Friday,-29723.69
+SJLZJZPJBL,2026-09-18 15:50:32,Pochi la Biashara received from 254757***038 - Walk-in #1038,Completed,2196.16,0.0,0.0,178932.75,Pochi la Biashara,Customer Revenue,254757***038 - Walk-in #1038,2026-09-18,15,Friday,2196.16
+SLM7V3BXEY,2026-09-18 16:37:34,Buy Goods (Till) received from 254733***192 - Daniel Kiprop,Completed,4915.56,0.0,0.0,183848.31,Buy Goods (Till),Customer Revenue,254733***192 - Daniel Kiprop,2026-09-18,16,Friday,4915.56
+SJKSQ37ZEJ,2026-09-18 17:01:31,Buy Goods (Till) received from 254733***192 - Daniel Kiprop,Completed,3947.75,0.0,0.0,187796.06,Buy Goods (Till),Customer Revenue,254733***192 - Daniel Kiprop,2026-09-18,17,Friday,3947.75
+SJLEQ3TQD4,2026-09-18 17:53:05,Buy Goods (Till) received from 254701***514 - Mercy Wanjiku,Completed,2266.68,0.0,0.0,190062.74,Buy Goods (Till),Customer Revenue,254701***514 - Mercy Wanjiku,2026-09-18,17,Friday,2266.68
+SJKQQTPHCB,2026-09-18 17:53:19,Pochi la Biashara received from 254792***037 - Walk-in #1037,Completed,853.26,0.0,0.0,190916.0,Pochi la Biashara,Customer Revenue,254792***037 - Walk-in #1037,2026-09-18,17,Friday,853.26
+SLMZCM44EE,2026-09-19 11:38:56,Pochi la Biashara received from 254779***043 - Walk-in #1043,Failed,2567.78,0.0,0.0,190916.0,Pochi la Biashara,Customer Revenue,254779***043 - Walk-in #1043,2026-09-19,11,Saturday,2567.78
+SJLLKEMMMH,2026-09-19 12:05:06,Buy Goods (Till) received from 254729***039 - Walk-in #1039,Completed,2206.62,0.0,0.0,193122.62,Buy Goods (Till),Customer Revenue,254729***039 - Walk-in #1039,2026-09-19,12,Saturday,2206.62
+SLMALLGHNH,2026-09-19 14:54:15,Paybill received from 254741***042 - Walk-in #1042,Completed,15552.11,0.0,0.0,208674.73,Paybill,Customer Revenue,254741***042 - Walk-in #1042,2026-09-19,14,Saturday,15552.11
+SJKBVW599Q,2026-09-19 15:54:32,Buy Goods (Till) received from 254783***041 - Walk-in #1041,Completed,3872.68,0.0,0.0,212547.41,Buy Goods (Till),Customer Revenue,254783***041 - Walk-in #1041,2026-09-19,15,Saturday,3872.68
+SJLPNKZ8P7,2026-09-19 16:10:06,Paybill received from 254722***309 - Brian Otieno,Completed,15038.72,0.0,0.0,227586.13,Paybill,Customer Revenue,254722***309 - Brian Otieno,2026-09-19,16,Saturday,15038.72
+SJKJNZPEWE,2026-09-19 19:24:17,Paybill received from 254729***040 - Walk-in #1040,Completed,8852.65,0.0,0.0,236438.78,Paybill,Customer Revenue,254729***040 - Walk-in #1040,2026-09-19,19,Saturday,8852.65
+SLM7SY5ZAK,2026-09-20 10:17:20,Paybill received from 254713***045 - Walk-in #1045,Completed,3403.27,0.0,0.0,239842.05,Paybill,Customer Revenue,254713***045 - Walk-in #1045,2026-09-20,10,Sunday,3403.27
+SJLLUJ3NH9,2026-09-20 10:52:30,Paybill received from 254763***047 - Walk-in #1047,Completed,5258.02,0.0,0.0,245100.07,Paybill,Customer Revenue,254763***047 - Walk-in #1047,2026-09-20,10,Sunday,5258.02
+SLMXAJNFF2,2026-09-20 12:44:00,Paybill to Pembe Flour Mills Wholesale,Completed,0.0,14248.96,100.0,230751.11,Paybill,Inventory/Suppliers,Pembe Flour Mills Wholesale,2026-09-20,12,Sunday,-14348.96
+SJKDPMZ9N9,2026-09-20 12:52:58,Paybill received from 254785***046 - Walk-in #1046,Completed,10314.34,0.0,0.0,241065.45,Paybill,Customer Revenue,254785***046 - Walk-in #1046,2026-09-20,12,Sunday,10314.34
+SJL2LR7W5X,2026-09-20 17:34:06,Buy Goods (Till) received from 254778***044 - Walk-in #1044,Completed,2402.37,0.0,0.0,243467.82,Buy Goods (Till),Customer Revenue,254778***044 - Walk-in #1044,2026-09-20,17,Sunday,2402.37
+SJKBCTKW9P,2026-09-21 10:31:33,Paybill received from 254790***206 - Samuel Kamau,Completed,5132.21,0.0,0.0,248600.03,Paybill,Customer Revenue,254790***206 - Samuel Kamau,2026-09-21,10,Monday,5132.21
+SLMBTGZUT9,2026-09-21 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,3259.9,53.0,245287.13,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-09-21,11,Monday,-3312.9
+SJLA3TSY2C,2026-09-21 15:31:35,Buy Goods (Till) received from 254701***514 - Mercy Wanjiku,Completed,565.8,0.0,0.0,245852.93,Buy Goods (Till),Customer Revenue,254701***514 - Mercy Wanjiku,2026-09-21,15,Monday,565.8
+SLM39NNT46,2026-09-21 15:58:03,Direct Send Money received from 254769***048 - Walk-in #1048,Completed,5508.62,0.0,0.0,251361.55,Direct Send Money,Customer Revenue,254769***048 - Walk-in #1048,2026-09-21,15,Monday,5508.62
+SJK6WMTRMD,2026-09-22 09:35:34,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,1859.92,0.0,0.0,253221.47,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-09-22,9,Tuesday,1859.92
+SJLXB26E73,2026-09-22 12:08:16,Buy Goods (Till) received from 254792***049 - Walk-in #1049,Completed,3269.47,0.0,0.0,256490.94,Buy Goods (Till),Customer Revenue,254792***049 - Walk-in #1049,2026-09-22,12,Tuesday,3269.47
+SJK62QBZSJ,2026-09-22 13:50:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,10860.19,100.0,245530.75,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-09-22,13,Tuesday,-10960.19
+SLM8AX23TR,2026-09-22 14:10:00,Fuliza M-Pesa Auto Repayment,Completed,0.0,7126.15,0.0,238404.6,Paybill,Fuliza/Loans,Fuliza M-Pesa Auto Repayment,2026-09-22,14,Tuesday,-7126.15
+SJL7KAHSHN,2026-09-22 15:19:58,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,3004.05,0.0,0.0,241408.65,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-09-22,15,Tuesday,3004.05
+SLMKGRACLX,2026-09-23 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,239908.65,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-09-23,8,Wednesday,-1500.0
+SJKQNB3SCA,2026-09-23 10:22:35,Paybill received from 254793***050 - Walk-in #1050,Completed,13422.42,0.0,0.0,253331.07,Paybill,Customer Revenue,254793***050 - Walk-in #1050,2026-09-23,10,Wednesday,13422.42
+SJL5FSP5X7,2026-09-23 11:42:03,Pochi la Biashara received from 254778***051 - Walk-in #1051,Completed,1334.1,0.0,0.0,254665.17,Pochi la Biashara,Customer Revenue,254778***051 - Walk-in #1051,2026-09-23,11,Wednesday,1334.1
+SJK78WMJX3,2026-09-23 15:05:48,Paybill received from 254711***774 - Grace Chebet,Completed,11960.4,0.0,0.0,266625.57,Paybill,Customer Revenue,254711***774 - Grace Chebet,2026-09-23,15,Wednesday,11960.4
+SLMVTXLZC2,2026-09-23 15:16:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,800.0,29.0,265796.57,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-09-23,15,Wednesday,-829.0
+SJL334TGA4,2026-09-23 16:49:22,Buy Goods (Till) received from 254773***052 - Walk-in #1052,Completed,4098.29,0.0,0.0,269894.86,Buy Goods (Till),Customer Revenue,254773***052 - Walk-in #1052,2026-09-23,16,Wednesday,4098.29
+SLMTMQ9ENM,2026-09-24 08:30:13,Paybill received from 254773***054 - Walk-in #1054,Completed,13258.18,0.0,0.0,283153.04,Paybill,Customer Revenue,254773***054 - Walk-in #1054,2026-09-24,8,Thursday,13258.18
+SJK7VDT79G,2026-09-24 09:23:04,Direct Send Money received from 254783***055 - Walk-in #1055,Completed,2956.57,0.0,0.0,286109.61,Direct Send Money,Customer Revenue,254783***055 - Walk-in #1055,2026-09-24,9,Thursday,2956.57
+SJLFG6KRVV,2026-09-24 10:42:26,Pochi la Biashara received from 254733***192 - Daniel Kiprop,Completed,1085.32,0.0,0.0,287194.93,Pochi la Biashara,Customer Revenue,254733***192 - Daniel Kiprop,2026-09-24,10,Thursday,1085.32
+SJKZ343M32,2026-09-24 16:14:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,11809.46,100.0,275285.47,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-09-24,16,Thursday,-11909.46
+SLMREU2JX9,2026-09-24 17:04:36,Direct Send Money received from 254755***053 - Walk-in #1053,Completed,4284.91,0.0,0.0,279570.38,Direct Send Money,Customer Revenue,254755***053 - Walk-in #1053,2026-09-24,17,Thursday,4284.91
+SJLEUSFLKV,2026-09-25 07:34:27,Buy Goods (Till) received from 254733***192 - Daniel Kiprop,Completed,878.18,0.0,0.0,280448.56,Buy Goods (Till),Customer Revenue,254733***192 - Daniel Kiprop,2026-09-25,7,Friday,878.18
+SLMX247BND,2026-09-25 10:47:29,Pochi la Biashara received from 254755***059 - Walk-in #1059,Completed,2204.09,0.0,0.0,282652.65,Pochi la Biashara,Customer Revenue,254755***059 - Walk-in #1059,2026-09-25,10,Friday,2204.09
+SJKMP3ZKNW,2026-09-25 11:50:59,Pochi la Biashara received from 254725***058 - Walk-in #1058,Completed,1216.07,0.0,0.0,283868.72,Pochi la Biashara,Customer Revenue,254725***058 - Walk-in #1058,2026-09-25,11,Friday,1216.07
+SJLNFBUKU8,2026-09-25 18:09:53,Paybill received from 254768***056 - Walk-in #1056,Completed,6344.66,0.0,0.0,290213.38,Paybill,Customer Revenue,254768***056 - Walk-in #1056,2026-09-25,18,Friday,6344.66
+SJKM9F8R46,2026-09-25 19:31:50,Buy Goods (Till) received from 254712***057 - Walk-in #1057,Completed,4091.59,0.0,0.0,294304.97,Buy Goods (Till),Customer Revenue,254712***057 - Walk-in #1057,2026-09-25,19,Friday,4091.59
+SLMZK5T7XR,2026-09-26 11:56:10,Buy Goods (Till) received from 254732***061 - Walk-in #1061,Completed,2380.03,0.0,0.0,296685.0,Buy Goods (Till),Customer Revenue,254732***061 - Walk-in #1061,2026-09-26,11,Saturday,2380.03
+SJLGWK6ZGW,2026-09-26 11:57:00,Paybill to Kamau Wholesale Stock,Completed,0.0,14851.19,100.0,281733.81,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-09-26,11,Saturday,-14951.19
+SLM3B9ATDP,2026-09-26 12:36:17,Pochi la Biashara received from 254776***060 - Walk-in #1060,Completed,1573.75,0.0,0.0,283307.56,Pochi la Biashara,Customer Revenue,254776***060 - Walk-in #1060,2026-09-26,12,Saturday,1573.75
+SJK3FJ2FEB,2026-09-26 12:40:04,Direct Send Money received from 254711***774 - Grace Chebet,Completed,661.6,0.0,0.0,283969.16,Direct Send Money,Customer Revenue,254711***774 - Grace Chebet,2026-09-26,12,Saturday,661.6
+SJL2C7Z35Y,2026-09-26 12:41:36,Direct Send Money received from 254720***678 - Faith Muthoni,Completed,4462.49,0.0,0.0,288431.65,Direct Send Money,Customer Revenue,254720***678 - Faith Muthoni,2026-09-26,12,Saturday,4462.49
+SJKATF795U,2026-09-26 13:55:56,Paybill received from 254779***062 - Walk-in #1062,Completed,3439.19,0.0,0.0,291870.84,Paybill,Customer Revenue,254779***062 - Walk-in #1062,2026-09-26,13,Saturday,3439.19
+SLML5CXXE3,2026-09-26 16:55:42,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,2834.72,0.0,0.0,294705.56,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-09-26,16,Saturday,2834.72
+SJLUFBYH9D,2026-09-26 17:32:38,Direct Send Money received from 254723***063 - Walk-in #1063,Completed,4849.74,0.0,0.0,299555.3,Direct Send Money,Customer Revenue,254723***063 - Walk-in #1063,2026-09-26,17,Saturday,4849.74
+SLMTABBP3A,2026-09-27 11:15:15,Buy Goods (Till) received from 254774***065 - Walk-in #1065,Completed,2402.87,0.0,0.0,301958.17,Buy Goods (Till),Customer Revenue,254774***065 - Walk-in #1065,2026-09-27,11,Sunday,2402.87
+SJK5DGHAB4,2026-09-27 12:05:17,Paybill received from 254769***064 - Walk-in #1064,Completed,13759.0,0.0,0.0,315717.17,Paybill,Customer Revenue,254769***064 - Walk-in #1064,2026-09-27,12,Sunday,13759.0
+SJL8QHAZDF,2026-09-27 14:31:04,Paybill received from 254724***915 - Esther Akinyi,Completed,4624.06,0.0,0.0,320341.23,Paybill,Customer Revenue,254724***915 - Esther Akinyi,2026-09-27,14,Sunday,4624.06
+SJKMV6TGXJ,2026-09-28 10:37:04,Buy Goods (Till) received from 254750***066 - Walk-in #1066,Completed,3863.16,0.0,0.0,324204.39,Buy Goods (Till),Customer Revenue,254750***066 - Walk-in #1066,2026-09-28,10,Monday,3863.16
+SLMKERR8MM,2026-09-28 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,3862.49,57.0,320284.9,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-09-28,11,Monday,-3919.49
+SJLKHK3WB9,2026-09-28 13:51:00,Paybill to Pembe Flour Mills Wholesale,Completed,0.0,16628.39,105.0,303551.51,Paybill,Inventory/Suppliers,Pembe Flour Mills Wholesale,2026-09-28,13,Monday,-16733.39
+SLMJGJCERX,2026-09-28 14:07:25,Paybill received from 254711***774 - Grace Chebet,Completed,13000.4,0.0,0.0,316551.91,Paybill,Customer Revenue,254711***774 - Grace Chebet,2026-09-28,14,Monday,13000.4
+SJKVDXH9Q4,2026-09-28 16:50:07,Direct Send Money received from 254789***067 - Walk-in #1067,Completed,3968.06,0.0,0.0,320519.97,Direct Send Money,Customer Revenue,254789***067 - Walk-in #1067,2026-09-28,16,Monday,3968.06
+SJLXGX4GUU,2026-09-28 17:03:12,Paybill received from 254790***206 - Samuel Kamau,Completed,7216.87,0.0,0.0,327736.84,Paybill,Customer Revenue,254790***206 - Samuel Kamau,2026-09-28,17,Monday,7216.87
+SJKV9H3CQ4,2026-09-28 17:24:00,Staff Salary to Kevin Omondi - Rider,Completed,0.0,11000.0,100.0,316636.84,Direct Send Money,Staff/Wages,Kevin Omondi - Rider,2026-09-28,17,Monday,-11100.0
+SLMQVTYPP4,2026-09-28 17:34:00,Staff Salary to Grace Wanjiru - Cashier,Completed,0.0,14500.0,100.0,302036.84,Direct Send Money,Staff/Wages,Grace Wanjiru - Cashier,2026-09-28,17,Monday,-14600.0
+SJLE9ES6TX,2026-09-28 18:36:30,Buy Goods (Till) received from 254756***068 - Walk-in #1068,Completed,2667.05,0.0,0.0,304703.89,Buy Goods (Till),Customer Revenue,254756***068 - Walk-in #1068,2026-09-28,18,Monday,2667.05
+SLM72Q2GLZ,2026-09-29 10:23:51,Pochi la Biashara received from 254735***070 - Walk-in #1070,Completed,2217.64,0.0,0.0,306921.53,Pochi la Biashara,Customer Revenue,254735***070 - Walk-in #1070,2026-09-29,10,Tuesday,2217.64
+SJKHSCX8DJ,2026-09-29 12:14:11,Buy Goods (Till) received from 254798***071 - Walk-in #1071,Completed,3969.06,0.0,0.0,310890.59,Buy Goods (Till),Customer Revenue,254798***071 - Walk-in #1071,2026-09-29,12,Tuesday,3969.06
+SJL8X9W4D9,2026-09-29 13:33:13,Direct Send Money received from 254715***069 - Walk-in #1069,Completed,4864.9,0.0,0.0,315755.49,Direct Send Money,Customer Revenue,254715***069 - Walk-in #1069,2026-09-29,13,Tuesday,4864.9
+SJKRC7F4KJ,2026-09-29 16:22:50,Paybill received from 254720***678 - Faith Muthoni,Completed,13393.34,0.0,0.0,329148.83,Paybill,Customer Revenue,254720***678 - Faith Muthoni,2026-09-29,16,Tuesday,13393.34
+SLMQUFTDYQ,2026-09-29 18:47:09,Paybill received from 254712***841 - Amina Hassan,Completed,10702.01,0.0,0.0,339850.84,Paybill,Customer Revenue,254712***841 - Amina Hassan,2026-09-29,18,Tuesday,10702.01
+SJLYLFZTAN,2026-09-30 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,338350.84,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-09-30,8,Wednesday,-1500.0
+SLM4JRAN6F,2026-09-30 11:35:50,Direct Send Money received from 254733***192 - Daniel Kiprop,Completed,1822.22,0.0,0.0,340173.06,Direct Send Money,Customer Revenue,254733***192 - Daniel Kiprop,2026-09-30,11,Wednesday,1822.22
+SJKSFD9MR8,2026-09-30 12:47:12,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,317.53,0.0,0.0,340490.59,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-09-30,12,Wednesday,317.53
+SJLTDW49VY,2026-09-30 15:35:57,Buy Goods (Till) received from 254788***073 - Walk-in #1073,Completed,2158.65,0.0,0.0,342649.24,Buy Goods (Till),Customer Revenue,254788***073 - Walk-in #1073,2026-09-30,15,Wednesday,2158.65
+SJKYQAW47H,2026-09-30 16:00:37,Buy Goods (Till) received from 254781***072 - Walk-in #1072,Completed,1283.64,0.0,0.0,343932.88,Buy Goods (Till),Customer Revenue,254781***072 - Walk-in #1072,2026-09-30,16,Wednesday,1283.64
+SLMVR4AHZ2,2026-09-30 16:38:00,Paybill to Kamau Wholesale Stock,Completed,0.0,13425.21,100.0,330407.67,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-09-30,16,Wednesday,-13525.21
+SJLN6XRPF9,2026-09-30 16:39:11,Pochi la Biashara received from 254701***514 - Mercy Wanjiku,Completed,1188.39,0.0,0.0,331596.06,Pochi la Biashara,Customer Revenue,254701***514 - Mercy Wanjiku,2026-09-30,16,Wednesday,1188.39
+SLMQC8JSE2,2026-10-01 08:27:45,Paybill received from 254727***074 - Walk-in #1074,Completed,9187.82,0.0,0.0,340783.88,Paybill,Customer Revenue,254727***074 - Walk-in #1074,2026-10-01,8,Thursday,9187.82
+SJK2L4BXFA,2026-10-01 11:45:22,Paybill received from 254738***077 - Walk-in #1077,Completed,10582.46,0.0,0.0,351366.34,Paybill,Customer Revenue,254738***077 - Walk-in #1077,2026-10-01,11,Thursday,10582.46
+SJLCF3R2YE,2026-10-01 11:58:59,Paybill received from 254743***076 - Walk-in #1076,Completed,12825.82,0.0,0.0,364192.16,Paybill,Customer Revenue,254743***076 - Walk-in #1076,2026-10-01,11,Thursday,12825.82
+SJKF844Z53,2026-10-01 12:36:50,Buy Goods (Till) received from 254749***075 - Walk-in #1075,Completed,2079.84,0.0,0.0,366272.0,Buy Goods (Till),Customer Revenue,254749***075 - Walk-in #1075,2026-10-01,12,Thursday,2079.84
+SLMS2SPWAT,2026-10-01 16:06:22,Pochi la Biashara received from 254722***309 - Brian Otieno,Completed,592.1,0.0,0.0,366864.1,Pochi la Biashara,Customer Revenue,254722***309 - Brian Otieno,2026-10-01,16,Thursday,592.1
+SJLVTTD7CP,2026-10-02 07:36:45,Buy Goods (Till) received from 254722***309 - Brian Otieno,Completed,3894.91,0.0,0.0,370759.01,Buy Goods (Till),Customer Revenue,254722***309 - Brian Otieno,2026-10-02,7,Friday,3894.91
+SLMSUF8Z3U,2026-10-02 11:48:43,Paybill received from 254733***192 - Daniel Kiprop,Completed,10440.57,0.0,0.0,381199.58,Paybill,Customer Revenue,254733***192 - Daniel Kiprop,2026-10-02,11,Friday,10440.57
+SJKJP822G7,2026-10-02 14:30:00,Paybill to Pembe Flour Mills Wholesale,Completed,0.0,17829.79,105.0,363264.79,Paybill,Inventory/Suppliers,Pembe Flour Mills Wholesale,2026-10-02,14,Friday,-17934.79
+SJL4PZ7R8Y,2026-10-02 15:46:26,Buy Goods (Till) received from 254763***078 - Walk-in #1078,Completed,2437.63,0.0,0.0,365702.42,Buy Goods (Till),Customer Revenue,254763***078 - Walk-in #1078,2026-10-02,15,Friday,2437.63
+SJK72895BV,2026-10-02 17:27:12,Buy Goods (Till) received from 254790***206 - Samuel Kamau,Completed,2500.1,0.0,0.0,368202.52,Buy Goods (Till),Customer Revenue,254790***206 - Samuel Kamau,2026-10-02,17,Friday,2500.1
+SLMJ64BKY2,2026-10-02 17:36:53,Pochi la Biashara received from 254776***079 - Walk-in #1079,Completed,2001.35,0.0,0.0,370203.87,Pochi la Biashara,Customer Revenue,254776***079 - Walk-in #1079,2026-10-02,17,Friday,2001.35
+SJL8PT2HXS,2026-10-03 10:15:00,Paybill Rent to Kasarani Arcade Management,Completed,0.0,48000.0,108.0,322095.87,Paybill,Rent,Kasarani Arcade Management,2026-10-03,10,Saturday,-48108.0
+SLMVE56QQN,2026-10-03 11:04:20,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,4660.43,0.0,0.0,326756.3,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-10-03,11,Saturday,4660.43
+SJKY7EWRCP,2026-10-03 11:34:40,Buy Goods (Till) received from 254772***082 - Walk-in #1082,Completed,1180.98,0.0,0.0,327937.28,Buy Goods (Till),Customer Revenue,254772***082 - Walk-in #1082,2026-10-03,11,Saturday,1180.98
+SJLX7JUKXV,2026-10-03 12:31:22,Buy Goods (Till) received from 254746***080 - Walk-in #1080,Completed,4077.89,0.0,0.0,332015.17,Buy Goods (Till),Customer Revenue,254746***080 - Walk-in #1080,2026-10-03,12,Saturday,4077.89
+SJKPWLVG2Y,2026-10-03 12:36:26,Buy Goods (Till) received from 254701***514 - Mercy Wanjiku,Completed,2904.34,0.0,0.0,334919.51,Buy Goods (Till),Customer Revenue,254701***514 - Mercy Wanjiku,2026-10-03,12,Saturday,2904.34
+SLMGG9HVA8,2026-10-03 15:08:40,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,2793.32,0.0,0.0,337712.83,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-10-03,15,Saturday,2793.32
+SJLYVPMQAN,2026-10-03 16:09:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2200.0,29.0,335483.83,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-03,16,Saturday,-2229.0
+SLM5PJ856K,2026-10-03 16:35:29,Pochi la Biashara received from 254724***915 - Esther Akinyi,Completed,2091.93,0.0,0.0,337575.76,Pochi la Biashara,Customer Revenue,254724***915 - Esther Akinyi,2026-10-03,16,Saturday,2091.93
+SJKGYKLY3D,2026-10-03 16:51:04,Paybill received from 254742***081 - Walk-in #1081,Completed,15563.66,0.0,0.0,353139.42,Paybill,Customer Revenue,254742***081 - Walk-in #1081,2026-10-03,16,Saturday,15563.66
+SJLLCFTCNQ,2026-10-03 18:21:19,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,1327.26,0.0,0.0,354466.68,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-10-03,18,Saturday,1327.26
+SJKGQGFL8U,2026-10-04 09:32:38,Direct Send Money received from 254790***206 - Samuel Kamau,Completed,2175.24,0.0,0.0,356641.92,Direct Send Money,Customer Revenue,254790***206 - Samuel Kamau,2026-10-04,9,Sunday,2175.24
+SLMBBVRJEU,2026-10-04 10:06:27,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,2268.1,0.0,0.0,358910.02,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-10-04,10,Sunday,2268.1
+SJLN6JQV52,2026-10-04 13:58:25,Direct Send Money received from 254722***309 - Brian Otieno,Completed,3002.05,0.0,0.0,361912.07,Direct Send Money,Customer Revenue,254722***309 - Brian Otieno,2026-10-04,13,Sunday,3002.05
+SLMUN4NTKG,2026-10-04 14:18:00,Paybill to Pembe Flour Mills Wholesale,Completed,0.0,12251.09,100.0,349560.98,Paybill,Inventory/Suppliers,Pembe Flour Mills Wholesale,2026-10-04,14,Sunday,-12351.09
+SJK4AM63UJ,2026-10-04 16:55:27,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,3655.94,0.0,0.0,353216.92,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-10-04,16,Sunday,3655.94
+SJLBZRZFL2,2026-10-04 16:56:49,Buy Goods (Till) received from 254765***083 - Walk-in #1083,Completed,4345.78,0.0,0.0,357562.7,Buy Goods (Till),Customer Revenue,254765***083 - Walk-in #1083,2026-10-04,16,Sunday,4345.78
+SJKX2LNEDS,2026-10-05 09:56:56,Direct Send Money received from 254755***084 - Walk-in #1084,Completed,5722.35,0.0,0.0,363285.05,Direct Send Money,Customer Revenue,254755***084 - Walk-in #1084,2026-10-05,9,Monday,5722.35
+SLMX7JNVRZ,2026-10-05 10:40:15,Buy Goods (Till) received from 254732***086 - Walk-in #1086,Completed,3251.39,0.0,0.0,366536.44,Buy Goods (Till),Customer Revenue,254732***086 - Walk-in #1086,2026-10-05,10,Monday,3251.39
+SJL4VZ3T28,2026-10-05 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,2223.85,33.0,364279.59,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-10-05,11,Monday,-2256.85
+SLML7HT9BV,2026-10-05 14:05:29,Buy Goods (Till) received from 254773***087 - Walk-in #1087,Completed,977.38,0.0,0.0,365256.97,Buy Goods (Till),Customer Revenue,254773***087 - Walk-in #1087,2026-10-05,14,Monday,977.38
+SJK8MLHLQD,2026-10-05 15:54:57,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,5114.29,0.0,0.0,370371.26,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-10-05,15,Monday,5114.29
+SJLDH6GWPW,2026-10-05 16:18:21,Buy Goods (Till) received from 254775***085 - Walk-in #1085,Completed,3730.08,0.0,0.0,374101.34,Buy Goods (Till),Customer Revenue,254775***085 - Walk-in #1085,2026-10-05,16,Monday,3730.08
+SJKQLZX46Y,2026-10-05 23:18:00,Agent Withdrawal - Late Night Till Cashout,Completed,0.0,18000.0,185.0,355916.34,Withdrawal,Personal Drawings,Late Night Till Cashout,2026-10-05,23,Monday,-18185.0
+SLMV5LP29R,2026-10-06 08:38:59,Paybill received from 254724***915 - Esther Akinyi,Completed,3262.19,0.0,0.0,359178.53,Paybill,Customer Revenue,254724***915 - Esther Akinyi,2026-10-06,8,Tuesday,3262.19
+SJLNFZMS9G,2026-10-06 10:24:28,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,4190.22,0.0,0.0,363368.75,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-10-06,10,Tuesday,4190.22
+SLMRP832J4,2026-10-06 10:39:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,11137.23,100.0,352131.52,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-10-06,10,Tuesday,-11237.23
+SJKUBFEAZG,2026-10-06 11:43:09,Pochi la Biashara received from 254733***192 - Daniel Kiprop,Completed,2217.77,0.0,0.0,354349.29,Pochi la Biashara,Customer Revenue,254733***192 - Daniel Kiprop,2026-10-06,11,Tuesday,2217.77
+SJLPQH67CG,2026-10-06 15:39:00,Paybill received from 254757***088 - Walk-in #1088,Completed,14835.38,0.0,0.0,369184.67,Paybill,Customer Revenue,254757***088 - Walk-in #1088,2026-10-06,15,Tuesday,14835.38
+SJKEZFRYNT,2026-10-07 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,367684.67,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-10-07,8,Wednesday,-1500.0
+SLMBN394GQ,2026-10-07 09:07:26,Buy Goods (Till) received from 254768***089 - Walk-in #1089,Completed,2730.54,0.0,0.0,370415.21,Buy Goods (Till),Customer Revenue,254768***089 - Walk-in #1089,2026-10-07,9,Wednesday,2730.54
+SJLL4HWJR6,2026-10-07 12:41:42,Pochi la Biashara received from 254784***091 - Walk-in #1091,Completed,2363.93,0.0,0.0,372779.14,Pochi la Biashara,Customer Revenue,254784***091 - Walk-in #1091,2026-10-07,12,Wednesday,2363.93
+SLM9LXM3X5,2026-10-07 14:18:19,Buy Goods (Till) received from 254756***090 - Walk-in #1090,Completed,954.86,0.0,0.0,373734.0,Buy Goods (Till),Customer Revenue,254756***090 - Walk-in #1090,2026-10-07,14,Wednesday,954.86
+SJK3P6WRXF,2026-10-07 14:44:45,Direct Send Money received from 254728***530 - Kevin Mwangi,Completed,1340.65,0.0,0.0,375074.65,Direct Send Money,Customer Revenue,254728***530 - Kevin Mwangi,2026-10-07,14,Wednesday,1340.65
+SJL68E3NLG,2026-10-07 17:33:08,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,3673.76,0.0,0.0,378748.41,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-10-07,17,Wednesday,3673.76
+SJKSZXLQEZ,2026-10-08 07:06:44,Buy Goods (Till) received from 254727***093 - Walk-in #1093,Completed,2162.1,0.0,0.0,380910.51,Buy Goods (Till),Customer Revenue,254727***093 - Walk-in #1093,2026-10-08,7,Thursday,2162.1
+SLMEDJ5VQY,2026-10-08 11:50:33,Buy Goods (Till) received from 254716***092 - Walk-in #1092,Completed,388.31,0.0,0.0,381298.82,Buy Goods (Till),Customer Revenue,254716***092 - Walk-in #1092,2026-10-08,11,Thursday,388.31
+SJLH9K2B9W,2026-10-08 13:09:00,Paybill to Pembe Flour Mills Wholesale,Completed,0.0,19938.44,105.0,361255.38,Paybill,Inventory/Suppliers,Pembe Flour Mills Wholesale,2026-10-08,13,Thursday,-20043.44
+SLMT2872MA,2026-10-08 14:09:03,Buy Goods (Till) received from 254775***094 - Walk-in #1094,Completed,1586.94,0.0,0.0,362842.32,Buy Goods (Till),Customer Revenue,254775***094 - Walk-in #1094,2026-10-08,14,Thursday,1586.94
+SJKNC8Z5QG,2026-10-08 17:09:11,Pochi la Biashara received from 254711***774 - Grace Chebet,Completed,1106.39,0.0,0.0,363948.71,Pochi la Biashara,Customer Revenue,254711***774 - Grace Chebet,2026-10-08,17,Thursday,1106.39
+SJLFNDUXFE,2026-10-09 09:41:49,Buy Goods (Till) received from 254712***095 - Walk-in #1095,Completed,1774.43,0.0,0.0,365723.14,Buy Goods (Till),Customer Revenue,254712***095 - Walk-in #1095,2026-10-09,9,Friday,1774.43
+SJK37YCC7R,2026-10-09 11:22:12,Buy Goods (Till) received from 254701***514 - Mercy Wanjiku,Completed,4008.74,0.0,0.0,369731.88,Buy Goods (Till),Customer Revenue,254701***514 - Mercy Wanjiku,2026-10-09,11,Friday,4008.74
+SLMV8CT95Z,2026-10-09 11:26:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,368202.88,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-09,11,Friday,-1529.0
+SJLQJJYNJU,2026-10-09 15:43:12,Pochi la Biashara received from 254780***096 - Walk-in #1096,Completed,2074.83,0.0,0.0,370277.71,Pochi la Biashara,Customer Revenue,254780***096 - Walk-in #1096,2026-10-09,15,Friday,2074.83
+SLMTJ77ZDM,2026-10-09 15:56:41,Buy Goods (Till) received from 254757***097 - Walk-in #1097,Completed,1326.89,0.0,0.0,371604.6,Buy Goods (Till),Customer Revenue,254757***097 - Walk-in #1097,2026-10-09,15,Friday,1326.89
+SJKHPKZZF5,2026-10-09 16:29:56,Buy Goods (Till) received from 254733***192 - Daniel Kiprop,Completed,3333.85,0.0,0.0,374938.45,Buy Goods (Till),Customer Revenue,254733***192 - Daniel Kiprop,2026-10-09,16,Friday,3333.85
+SJLS2D5FAC,2026-10-09 17:45:56,Paybill received from 254790***206 - Samuel Kamau,Completed,5098.33,0.0,0.0,380036.78,Paybill,Customer Revenue,254790***206 - Samuel Kamau,2026-10-09,17,Friday,5098.33
+SJKYT2PRV5,2026-10-10 09:49:13,Paybill received from 254724***915 - Esther Akinyi,Completed,7562.78,0.0,0.0,387599.56,Paybill,Customer Revenue,254724***915 - Esther Akinyi,2026-10-10,9,Saturday,7562.78
+SLM5E2UCJ9,2026-10-10 10:27:08,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,4982.09,0.0,0.0,392581.65,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-10-10,10,Saturday,4982.09
+SJLRVXRP8N,2026-10-10 11:41:32,Direct Send Money received from 254733***100 - Walk-in #1100,Completed,1386.62,0.0,0.0,393968.27,Direct Send Money,Customer Revenue,254733***100 - Walk-in #1100,2026-10-10,11,Saturday,1386.62
+SLMHDGJ36B,2026-10-10 11:52:00,Paybill to Kamau Wholesale Stock,Completed,0.0,6776.64,78.0,387113.63,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-10-10,11,Saturday,-6854.64
+SJKTV5UFRF,2026-10-10 12:19:46,Paybill received from 254770***101 - Walk-in #1101,Completed,12671.5,0.0,0.0,399785.13,Paybill,Customer Revenue,254770***101 - Walk-in #1101,2026-10-10,12,Saturday,12671.5
+SJLTZ2NWG8,2026-10-10 14:10:00,Fuliza M-Pesa Auto Repayment,Completed,0.0,5615.97,0.0,394169.16,Paybill,Fuliza/Loans,Fuliza M-Pesa Auto Repayment,2026-10-10,14,Saturday,-5615.97
+SJKY9L9B3F,2026-10-10 15:55:49,Pochi la Biashara received from 254753***098 - Walk-in #1098,Completed,1744.87,0.0,0.0,395914.03,Pochi la Biashara,Customer Revenue,254753***098 - Walk-in #1098,2026-10-10,15,Saturday,1744.87
+SLMWPTASH5,2026-10-10 16:23:41,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,3052.34,0.0,0.0,398966.37,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-10-10,16,Saturday,3052.34
+SJLQ3L9Z56,2026-10-10 16:37:58,Buy Goods (Till) received from 254766***099 - Walk-in #1099,Completed,2655.58,0.0,0.0,401621.95,Buy Goods (Till),Customer Revenue,254766***099 - Walk-in #1099,2026-10-10,16,Saturday,2655.58
+SLMQV6KGH2,2026-10-11 09:37:08,Pochi la Biashara received from 254790***206 - Samuel Kamau,Completed,654.39,0.0,0.0,402276.34,Pochi la Biashara,Customer Revenue,254790***206 - Samuel Kamau,2026-10-11,9,Sunday,654.39
+SJKCHSZSMN,2026-10-11 12:08:31,Paybill received from 254790***206 - Samuel Kamau,Completed,16560.07,0.0,0.0,418836.41,Paybill,Customer Revenue,254790***206 - Samuel Kamau,2026-10-11,12,Sunday,16560.07
+SJLWNRTT43,2026-10-11 12:56:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,417307.41,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-11,12,Sunday,-1529.0
+SJKKKCJSCG,2026-10-11 14:12:57,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,4054.71,0.0,0.0,421362.12,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-10-11,14,Sunday,4054.71
+SLMLE5UCM7,2026-10-11 15:21:50,Buy Goods (Till) received from 254736***102 - Walk-in #1102,Completed,3699.32,0.0,0.0,425061.44,Buy Goods (Till),Customer Revenue,254736***102 - Walk-in #1102,2026-10-11,15,Sunday,3699.32
+SJLR2BW77Z,2026-10-11 15:59:23,Buy Goods (Till) received from 254722***309 - Brian Otieno,Completed,4185.74,0.0,0.0,429247.18,Buy Goods (Till),Customer Revenue,254722***309 - Brian Otieno,2026-10-11,15,Sunday,4185.74
+SLMCTKEVKR,2026-10-12 08:59:15,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,1814.46,0.0,0.0,431061.64,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-10-12,8,Monday,1814.46
+SJKVM8PK49,2026-10-12 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,4178.44,57.0,426826.2,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-10-12,11,Monday,-4235.44
+SJLUZTXCGC,2026-10-12 16:20:00,Paybill to Kamau Wholesale Stock,Completed,0.0,9782.1,90.0,416954.1,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-10-12,16,Monday,-9872.1
+SJKAMVNNHU,2026-10-12 16:44:18,Paybill received from 254756***104 - Walk-in #1104,Completed,10795.56,0.0,0.0,427749.66,Paybill,Customer Revenue,254756***104 - Walk-in #1104,2026-10-12,16,Monday,10795.56
+SLMM6SH89K,2026-10-12 18:27:57,Buy Goods (Till) received from 254769***103 - Walk-in #1103,Completed,396.52,0.0,0.0,428146.18,Buy Goods (Till),Customer Revenue,254769***103 - Walk-in #1103,2026-10-12,18,Monday,396.52
+SJL3RYSVSW,2026-10-13 09:08:08,Direct Send Money received from 254718***443 - Peter Njoroge,Completed,7103.77,0.0,0.0,435249.95,Direct Send Money,Customer Revenue,254718***443 - Peter Njoroge,2026-10-13,9,Tuesday,7103.77
+SLM9A2AQFY,2026-10-13 11:14:30,Paybill received from 254723***105 - Walk-in #1105,Completed,13932.9,0.0,0.0,449182.85,Paybill,Customer Revenue,254723***105 - Walk-in #1105,2026-10-13,11,Tuesday,13932.9
+SJKU8LFVRE,2026-10-13 12:33:13,Paybill received from 254711***774 - Grace Chebet,Completed,10192.89,0.0,0.0,459375.74,Paybill,Customer Revenue,254711***774 - Grace Chebet,2026-10-13,12,Tuesday,10192.89
+SJLYVXZ8HN,2026-10-14 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,457875.74,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-10-14,8,Wednesday,-1500.0
+SJKP889D43,2026-10-14 09:53:13,Pochi la Biashara received from 254742***107 - Walk-in #1107,Completed,773.34,0.0,0.0,458649.08,Pochi la Biashara,Customer Revenue,254742***107 - Walk-in #1107,2026-10-14,9,Wednesday,773.34
+SLMPYZG8HR,2026-10-14 12:34:00,Paybill to Bidco Distributors Paybill 512400,Completed,0.0,17486.18,105.0,441057.9,Paybill,Inventory/Suppliers,Bidco Distributors Paybill 512400,2026-10-14,12,Wednesday,-17591.18
+SJL4TDV9BF,2026-10-14 14:30:38,Direct Send Money received from 254758***109 - Walk-in #1109,Completed,2198.86,0.0,0.0,443256.76,Direct Send Money,Customer Revenue,254758***109 - Walk-in #1109,2026-10-14,14,Wednesday,2198.86
+SLM6M3HZA2,2026-10-14 16:54:53,Paybill received from 254789***106 - Walk-in #1106,Completed,9856.08,0.0,0.0,453112.84,Paybill,Customer Revenue,254789***106 - Walk-in #1106,2026-10-14,16,Wednesday,9856.08
+SJK6BMQRQ5,2026-10-14 17:28:38,Buy Goods (Till) received from 254788***108 - Walk-in #1108,Completed,1893.96,0.0,0.0,455006.8,Buy Goods (Till),Customer Revenue,254788***108 - Walk-in #1108,2026-10-14,17,Wednesday,1893.96
+SJLNS236TW,2026-10-15 08:04:38,Direct Send Money received from 254745***111 - Walk-in #1111,Completed,2825.3,0.0,0.0,457832.1,Direct Send Money,Customer Revenue,254745***111 - Walk-in #1111,2026-10-15,8,Thursday,2825.3
+SJK8VMXNG5,2026-10-15 12:04:21,Paybill received from 254728***530 - Kevin Mwangi,Completed,8967.32,0.0,0.0,466799.42,Paybill,Customer Revenue,254728***530 - Kevin Mwangi,2026-10-15,12,Thursday,8967.32
+SLMSEXE3VV,2026-10-15 12:08:48,Buy Goods (Till) received from 254711***110 - Walk-in #1110,Completed,927.75,0.0,0.0,467727.17,Buy Goods (Till),Customer Revenue,254711***110 - Walk-in #1110,2026-10-15,12,Thursday,927.75
+SJLAKV583X,2026-10-15 17:23:00,Staff Salary to Kevin Omondi - Rider,Completed,0.0,11000.0,100.0,456627.17,Direct Send Money,Staff/Wages,Kevin Omondi - Rider,2026-10-15,17,Thursday,-11100.0
+SLM5BVVM3Y,2026-10-15 17:35:00,Staff Salary to Grace Wanjiru - Cashier,Completed,0.0,14500.0,100.0,442027.17,Direct Send Money,Staff/Wages,Grace Wanjiru - Cashier,2026-10-15,17,Thursday,-14600.0
+SJKJFB34YE,2026-10-16 12:20:19,Paybill received from 254729***112 - Walk-in #1112,Completed,5827.82,0.0,0.0,447854.99,Paybill,Customer Revenue,254729***112 - Walk-in #1112,2026-10-16,12,Friday,5827.82
+SJLFKF3T7L,2026-10-16 12:53:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2000.0,29.0,445825.99,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-16,12,Friday,-2029.0
+SJKL7L8QRB,2026-10-16 13:12:00,Paybill to Pembe Flour Mills Wholesale,Completed,0.0,14500.0,100.0,431225.99,Paybill,Inventory/Suppliers,Pembe Flour Mills Wholesale,2026-10-16,13,Friday,-14600.0
+SLMPKBQ3NB,2026-10-16 13:16:00,Paybill to Pembe Flour Mills Wholesale,Completed,0.0,14500.0,100.0,416625.99,Paybill,Inventory/Suppliers,Pembe Flour Mills Wholesale,2026-10-16,13,Friday,-14600.0
+SJLRZNP8JE,2026-10-16 15:37:53,Buy Goods (Till) received from 254785***115 - Walk-in #1115,Completed,3490.01,0.0,0.0,420116.0,Buy Goods (Till),Customer Revenue,254785***115 - Walk-in #1115,2026-10-16,15,Friday,3490.01
+SLM7GF6U6K,2026-10-16 16:17:00,Paybill to Kamau Wholesale Stock,Completed,0.0,17334.74,105.0,402676.26,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-10-16,16,Friday,-17439.74
+SJK5UQ5BVK,2026-10-16 16:53:39,Direct Send Money received from 254761***113 - Walk-in #1113,Completed,6002.53,0.0,0.0,408678.79,Direct Send Money,Customer Revenue,254761***113 - Walk-in #1113,2026-10-16,16,Friday,6002.53
+SJLP8EBWLX,2026-10-16 16:58:15,Paybill received from 254712***841 - Amina Hassan,Completed,7730.62,0.0,0.0,416409.41,Paybill,Customer Revenue,254712***841 - Amina Hassan,2026-10-16,16,Friday,7730.62
+SJK2M65YEY,2026-10-16 17:56:40,Direct Send Money received from 254728***530 - Kevin Mwangi,Completed,1812.6,0.0,0.0,418222.01,Direct Send Money,Customer Revenue,254728***530 - Kevin Mwangi,2026-10-16,17,Friday,1812.6
+SLMHFVPTKQ,2026-10-16 18:39:18,Pochi la Biashara received from 254725***114 - Walk-in #1114,Completed,1048.93,0.0,0.0,419270.94,Pochi la Biashara,Customer Revenue,254725***114 - Walk-in #1114,2026-10-16,18,Friday,1048.93
+SJLYHVZHQK,2026-10-17 09:27:22,Buy Goods (Till) received from 254780***118 - Walk-in #1118,Completed,2341.91,0.0,0.0,421612.85,Buy Goods (Till),Customer Revenue,254780***118 - Walk-in #1118,2026-10-17,9,Saturday,2341.91
+SLMSUCFYQQ,2026-10-17 09:31:35,Buy Goods (Till) received from 254701***514 - Mercy Wanjiku,Completed,1552.63,0.0,0.0,423165.48,Buy Goods (Till),Customer Revenue,254701***514 - Mercy Wanjiku,2026-10-17,9,Saturday,1552.63
+SJKB4V5KYJ,2026-10-17 10:52:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2200.0,29.0,420936.48,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-17,10,Saturday,-2229.0
+SJL82ENQDD,2026-10-17 12:01:13,Buy Goods (Till) received from 254717***119 - Walk-in #1119,Completed,2028.52,0.0,0.0,422965.0,Buy Goods (Till),Customer Revenue,254717***119 - Walk-in #1119,2026-10-17,12,Saturday,2028.52
+SJKMLEJ5TK,2026-10-17 13:13:35,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,2144.84,0.0,0.0,425109.84,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-10-17,13,Saturday,2144.84
+SLMH9SQ4V9,2026-10-17 14:55:01,Direct Send Money received from 254723***116 - Walk-in #1116,Completed,2238.22,0.0,0.0,427348.06,Direct Send Money,Customer Revenue,254723***116 - Walk-in #1116,2026-10-17,14,Saturday,2238.22
+SJLRZKFUUY,2026-10-17 16:21:21,Paybill received from 254778***120 - Walk-in #1120,Completed,3248.06,0.0,0.0,430596.12,Paybill,Customer Revenue,254778***120 - Walk-in #1120,2026-10-17,16,Saturday,3248.06
+SLMXPK6QPA,2026-10-17 17:04:37,Direct Send Money received from 254711***774 - Grace Chebet,Completed,5321.83,0.0,0.0,435917.95,Direct Send Money,Customer Revenue,254711***774 - Grace Chebet,2026-10-17,17,Saturday,5321.83
+SJKRWZ9WZ6,2026-10-17 17:24:49,Direct Send Money received from 254774***117 - Walk-in #1117,Completed,4131.67,0.0,0.0,440049.62,Direct Send Money,Customer Revenue,254774***117 - Walk-in #1117,2026-10-17,17,Saturday,4131.67
+SJLDM43FWH,2026-10-18 10:45:31,Buy Goods (Till) received from 254765***121 - Walk-in #1121,Completed,3188.04,0.0,0.0,443237.66,Buy Goods (Till),Customer Revenue,254765***121 - Walk-in #1121,2026-10-18,10,Sunday,3188.04
+SJKZB7XYNF,2026-10-18 11:43:38,Direct Send Money received from 254720***678 - Faith Muthoni,Completed,4405.91,0.0,0.0,447643.57,Direct Send Money,Customer Revenue,254720***678 - Faith Muthoni,2026-10-18,11,Sunday,4405.91
+SLMGBV55WA,2026-10-18 16:09:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,4806.2,57.0,442780.37,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-10-18,16,Sunday,-4863.2
+SJL5M7WBFR,2026-10-18 16:43:17,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,3937.54,0.0,0.0,446717.91,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-10-18,16,Sunday,3937.54
+SLM6ASALBL,2026-10-19 08:03:16,Direct Send Money received from 254745***122 - Walk-in #1122,Completed,4720.52,0.0,0.0,451438.43,Direct Send Money,Customer Revenue,254745***122 - Walk-in #1122,2026-10-19,8,Monday,4720.52
+SJKJMRY5HN,2026-10-19 09:58:28,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,2790.25,0.0,0.0,454228.68,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-10-19,9,Monday,2790.25
+SJLH9Z2E39,2026-10-19 11:16:10,Pochi la Biashara received from 254701***514 - Mercy Wanjiku,Completed,1624.24,0.0,0.0,455852.92,Pochi la Biashara,Customer Revenue,254701***514 - Mercy Wanjiku,2026-10-19,11,Monday,1624.24
+SJKFCF38RZ,2026-10-19 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,2695.19,53.0,453104.73,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-10-19,11,Monday,-2748.19
+SLMPNV84D7,2026-10-19 14:12:58,Paybill received from 254782***123 - Walk-in #1123,Completed,13927.01,0.0,0.0,467031.74,Paybill,Customer Revenue,254782***123 - Walk-in #1123,2026-10-19,14,Monday,13927.01
+SJLLK3KB69,2026-10-20 10:55:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,4824.96,57.0,462149.78,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-10-20,10,Tuesday,-4881.96
+SLMFGAWCE7,2026-10-20 11:27:54,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,2202.42,0.0,0.0,464352.2,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-10-20,11,Tuesday,2202.42
+SJKT3LAFRC,2026-10-20 16:05:52,Paybill received from 254711***124 - Walk-in #1124,Completed,17569.01,0.0,0.0,481921.21,Paybill,Customer Revenue,254711***124 - Walk-in #1124,2026-10-20,16,Tuesday,17569.01
+SJLKBU29MV,2026-10-20 17:40:00,Buy Goods (Till) received from 254789***125 - Walk-in #1125,Completed,3279.76,0.0,0.0,485200.97,Buy Goods (Till),Customer Revenue,254789***125 - Walk-in #1125,2026-10-20,17,Tuesday,3279.76
+SJKZ2RKGLV,2026-10-21 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,483700.97,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-10-21,8,Wednesday,-1500.0
+SLMLJMD28V,2026-10-21 08:59:25,Buy Goods (Till) received from 254720***678 - Faith Muthoni,Completed,711.03,0.0,0.0,484412.0,Buy Goods (Till),Customer Revenue,254720***678 - Faith Muthoni,2026-10-21,8,Wednesday,711.03
+SJLR27VAVM,2026-10-21 13:02:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2200.0,29.0,482183.0,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-21,13,Wednesday,-2229.0
+SLMHZZ5FN6,2026-10-21 17:06:01,Paybill received from 254768***126 - Walk-in #1126,Completed,11291.11,0.0,0.0,493474.11,Paybill,Customer Revenue,254768***126 - Walk-in #1126,2026-10-21,17,Wednesday,11291.11
+SJKNELBPKY,2026-10-21 18:13:39,Buy Goods (Till) received from 254784***127 - Walk-in #1127,Completed,1215.45,0.0,0.0,494689.56,Buy Goods (Till),Customer Revenue,254784***127 - Walk-in #1127,2026-10-21,18,Wednesday,1215.45
+SJLMCHAM4L,2026-10-22 09:39:35,Buy Goods (Till) received from 254784***129 - Walk-in #1129,Completed,4036.48,0.0,0.0,498726.04,Buy Goods (Till),Customer Revenue,254784***129 - Walk-in #1129,2026-10-22,9,Thursday,4036.48
+SJKTGCKK4P,2026-10-22 11:03:00,Paybill to Kamau Wholesale Stock,Completed,0.0,11370.32,100.0,487255.72,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-10-22,11,Thursday,-11470.32
+SLMBCQLMHW,2026-10-22 14:10:00,Fuliza M-Pesa Auto Repayment,Completed,0.0,5214.44,0.0,482041.28,Paybill,Fuliza/Loans,Fuliza M-Pesa Auto Repayment,2026-10-22,14,Thursday,-5214.44
+SJL8UU2KJE,2026-10-22 16:43:23,Pochi la Biashara received from 254733***192 - Daniel Kiprop,Completed,840.24,0.0,0.0,482881.52,Pochi la Biashara,Customer Revenue,254733***192 - Daniel Kiprop,2026-10-22,16,Thursday,840.24
+SLM95UDGNM,2026-10-22 17:22:27,Buy Goods (Till) received from 254748***128 - Walk-in #1128,Completed,754.07,0.0,0.0,483635.59,Buy Goods (Till),Customer Revenue,254748***128 - Walk-in #1128,2026-10-22,17,Thursday,754.07
+SJK5ZPN3UL,2026-10-22 17:50:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,482106.59,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-22,17,Thursday,-1529.0
+SJLN39VKCS,2026-10-22 18:01:20,Paybill received from 254701***514 - Mercy Wanjiku,Completed,6085.43,0.0,0.0,488192.02,Paybill,Customer Revenue,254701***514 - Mercy Wanjiku,2026-10-22,18,Thursday,6085.43
+SJKYQSMZMG,2026-10-23 08:38:23,Buy Goods (Till) received from 254711***131 - Walk-in #1131,Failed,3008.02,0.0,0.0,488192.02,Buy Goods (Till),Customer Revenue,254711***131 - Walk-in #1131,2026-10-23,8,Friday,3008.02
+SLM4MK8DRM,2026-10-23 09:41:39,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,5506.45,0.0,0.0,493698.47,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-10-23,9,Friday,5506.45
+SJLUFQE6R5,2026-10-23 10:15:05,Direct Send Money received from 254722***130 - Walk-in #1130,Completed,5311.6,0.0,0.0,499010.07,Direct Send Money,Customer Revenue,254722***130 - Walk-in #1130,2026-10-23,10,Friday,5311.6
+SLMSPZ96P9,2026-10-23 12:56:06,Buy Goods (Till) received from 254701***514 - Mercy Wanjiku,Completed,2038.38,0.0,0.0,501048.45,Buy Goods (Till),Customer Revenue,254701***514 - Mercy Wanjiku,2026-10-23,12,Friday,2038.38
+SJKKCM7VFZ,2026-10-23 13:13:23,Pochi la Biashara received from 254711***774 - Grace Chebet,Completed,2257.8,0.0,0.0,503306.25,Pochi la Biashara,Customer Revenue,254711***774 - Grace Chebet,2026-10-23,13,Friday,2257.8
+SJLFWPZ3AF,2026-10-23 13:27:29,Pochi la Biashara received from 254711***774 - Grace Chebet,Completed,1482.89,0.0,0.0,504789.14,Pochi la Biashara,Customer Revenue,254711***774 - Grace Chebet,2026-10-23,13,Friday,1482.89
+SJK428RD3N,2026-10-23 17:19:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,503260.14,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-23,17,Friday,-1529.0
+SLMG8R4E2L,2026-10-24 08:17:52,Paybill received from 254718***132 - Walk-in #1132,Completed,7459.64,0.0,0.0,510719.78,Paybill,Customer Revenue,254718***132 - Walk-in #1132,2026-10-24,8,Saturday,7459.64
+SJLQ5JNB5J,2026-10-24 12:13:00,Paybill to Kamau Wholesale Stock,Completed,0.0,9038.73,90.0,501591.05,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-10-24,12,Saturday,-9128.73
+SLMU8XP8DB,2026-10-24 14:16:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1200.0,29.0,500362.05,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-24,14,Saturday,-1229.0
+SJKKBS6XSF,2026-10-24 15:12:06,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,1600.89,0.0,0.0,501962.94,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-10-24,15,Saturday,1600.89
+SJL3CL8257,2026-10-24 15:40:52,Direct Send Money received from 254711***774 - Grace Chebet,Completed,5376.31,0.0,0.0,507339.25,Direct Send Money,Customer Revenue,254711***774 - Grace Chebet,2026-10-24,15,Saturday,5376.31
+SJKP5BSGSH,2026-10-24 16:29:13,Paybill received from 254789***133 - Walk-in #1133,Completed,5184.67,0.0,0.0,512523.92,Paybill,Customer Revenue,254789***133 - Walk-in #1133,2026-10-24,16,Saturday,5184.67
+SLMLVYM7S8,2026-10-24 16:57:12,Paybill received from 254724***915 - Esther Akinyi,Completed,11483.37,0.0,0.0,524007.29,Paybill,Customer Revenue,254724***915 - Esther Akinyi,2026-10-24,16,Saturday,11483.37
+SJLLQQNYYT,2026-10-25 09:46:11,Buy Goods (Till) received from 254766***134 - Walk-in #1134,Completed,1174.49,0.0,0.0,525181.78,Buy Goods (Till),Customer Revenue,254766***134 - Walk-in #1134,2026-10-25,9,Sunday,1174.49
+SLM6TAGPX6,2026-10-25 13:52:03,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,1101.21,0.0,0.0,526282.99,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-10-25,13,Sunday,1101.21
+SJK8YXQ568,2026-10-25 15:02:20,Buy Goods (Till) received from 254763***135 - Walk-in #1135,Completed,3785.94,0.0,0.0,530068.93,Buy Goods (Till),Customer Revenue,254763***135 - Walk-in #1135,2026-10-25,15,Sunday,3785.94
+SJLQX4E3GA,2026-10-25 15:14:01,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,4162.81,0.0,0.0,534231.74,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-10-25,15,Sunday,4162.81
+SJK58SBMAP,2026-10-25 17:00:58,Paybill received from 254728***136 - Walk-in #1136,Completed,7260.84,0.0,0.0,541492.58,Paybill,Customer Revenue,254728***136 - Walk-in #1136,2026-10-25,17,Sunday,7260.84
+SLM7NXUQG3,2026-10-26 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,4286.59,57.0,537148.99,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-10-26,11,Monday,-4343.59
+SJLX59983V,2026-10-26 12:42:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,6965.4,78.0,530105.59,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-10-26,12,Monday,-7043.4
+SLMYBQ6BUK,2026-10-26 16:18:10,Buy Goods (Till) received from 254718***138 - Walk-in #1138,Completed,1015.57,0.0,0.0,531121.16,Buy Goods (Till),Customer Revenue,254718***138 - Walk-in #1138,2026-10-26,16,Monday,1015.57
+SJKVKU8VU3,2026-10-26 16:20:14,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,5239.45,0.0,0.0,536360.61,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-10-26,16,Monday,5239.45
+SJL8T6VPPP,2026-10-26 16:37:24,Pochi la Biashara received from 254733***192 - Daniel Kiprop,Completed,4011.38,0.0,0.0,540371.99,Pochi la Biashara,Customer Revenue,254733***192 - Daniel Kiprop,2026-10-26,16,Monday,4011.38
+SJKEJQY7VA,2026-10-26 17:02:40,Pochi la Biashara received from 254733***192 - Daniel Kiprop,Completed,2175.06,0.0,0.0,542547.05,Pochi la Biashara,Customer Revenue,254733***192 - Daniel Kiprop,2026-10-26,17,Monday,2175.06
+SLMPW8D2GH,2026-10-26 17:43:56,Buy Goods (Till) received from 254718***137 - Walk-in #1137,Completed,1813.98,0.0,0.0,544361.03,Buy Goods (Till),Customer Revenue,254718***137 - Walk-in #1137,2026-10-26,17,Monday,1813.98
+SJLNSB84EV,2026-10-27 10:08:13,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,3616.71,0.0,0.0,547977.74,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-10-27,10,Tuesday,3616.71
+SLM2YRBZB4,2026-10-27 10:40:53,Direct Send Money received from 254777***139 - Walk-in #1139,Completed,2999.13,0.0,0.0,550976.87,Direct Send Money,Customer Revenue,254777***139 - Walk-in #1139,2026-10-27,10,Tuesday,2999.13
+SJKD8RRNE7,2026-10-27 14:37:14,Direct Send Money received from 254728***530 - Kevin Mwangi,Completed,2830.2,0.0,0.0,553807.07,Direct Send Money,Customer Revenue,254728***530 - Kevin Mwangi,2026-10-27,14,Tuesday,2830.2
+SJLS6AQWXB,2026-10-27 16:42:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2200.0,29.0,551578.07,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-27,16,Tuesday,-2229.0
+SJKCVJE4E2,2026-10-27 19:24:03,Buy Goods (Till) received from 254722***140 - Walk-in #1140,Completed,812.51,0.0,0.0,552390.58,Buy Goods (Till),Customer Revenue,254722***140 - Walk-in #1140,2026-10-27,19,Tuesday,812.51
+SLMSSVUJJ5,2026-10-28 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,550890.58,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-10-28,8,Wednesday,-1500.0
+SJLLR8MNPE,2026-10-28 09:26:37,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,4355.55,0.0,0.0,555246.13,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-10-28,9,Wednesday,4355.55
+SLMM7JEJMJ,2026-10-28 10:00:00,Paybill to Kamau Wholesale Stock,Completed,0.0,9725.66,90.0,545430.47,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-10-28,10,Wednesday,-9815.66
+SJK3YF3HNH,2026-10-28 11:39:37,Buy Goods (Till) received from 254738***141 - Walk-in #1141,Completed,4900.91,0.0,0.0,550331.38,Buy Goods (Till),Customer Revenue,254738***141 - Walk-in #1141,2026-10-28,11,Wednesday,4900.91
+SJL3HSEECT,2026-10-28 15:05:32,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,1182.46,0.0,0.0,551513.84,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-10-28,15,Wednesday,1182.46
+SJKMANZG4V,2026-10-28 17:24:00,Staff Salary to Kevin Omondi - Rider,Completed,0.0,11000.0,100.0,540413.84,Direct Send Money,Staff/Wages,Kevin Omondi - Rider,2026-10-28,17,Wednesday,-11100.0
+SLMZJ8T7K4,2026-10-28 17:29:00,Staff Salary to Grace Wanjiru - Cashier,Completed,0.0,14500.0,100.0,525813.84,Direct Send Money,Staff/Wages,Grace Wanjiru - Cashier,2026-10-28,17,Wednesday,-14600.0
+SJLG8KWXWR,2026-10-28 19:51:17,Buy Goods (Till) received from 254763***142 - Walk-in #1142,Completed,2876.87,0.0,0.0,528690.71,Buy Goods (Till),Customer Revenue,254763***142 - Walk-in #1142,2026-10-28,19,Wednesday,2876.87
+SLM8PCPSES,2026-10-29 10:06:32,Pochi la Biashara received from 254738***145 - Walk-in #1145,Completed,850.48,0.0,0.0,529541.19,Pochi la Biashara,Customer Revenue,254738***145 - Walk-in #1145,2026-10-29,10,Thursday,850.48
+SJKTVCV5W2,2026-10-29 10:54:47,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,1374.04,0.0,0.0,530915.23,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-10-29,10,Thursday,1374.04
+SJLCD668BY,2026-10-29 11:12:24,Buy Goods (Till) received from 254748***143 - Walk-in #1143,Completed,4302.19,0.0,0.0,535217.42,Buy Goods (Till),Customer Revenue,254748***143 - Walk-in #1143,2026-10-29,11,Thursday,4302.19
+SJKNR5QJSV,2026-10-29 11:24:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,533688.42,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-29,11,Thursday,-1529.0
+SLMC2UPP3N,2026-10-29 11:34:51,Buy Goods (Till) received from 254782***144 - Walk-in #1144,Completed,1630.52,0.0,0.0,535318.94,Buy Goods (Till),Customer Revenue,254782***144 - Walk-in #1144,2026-10-29,11,Thursday,1630.52
+SJLQC3UQ9R,2026-10-30 08:36:43,Buy Goods (Till) received from 254720***678 - Faith Muthoni,Completed,541.15,0.0,0.0,535860.09,Buy Goods (Till),Customer Revenue,254720***678 - Faith Muthoni,2026-10-30,8,Friday,541.15
+SLMAZM8NUG,2026-10-30 10:11:51,Buy Goods (Till) received from 254776***146 - Walk-in #1146,Completed,2847.56,0.0,0.0,538707.65,Buy Goods (Till),Customer Revenue,254776***146 - Walk-in #1146,2026-10-30,10,Friday,2847.56
+SJKN8TVKUA,2026-10-30 11:29:13,Pochi la Biashara received from 254720***678 - Faith Muthoni,Completed,1366.65,0.0,0.0,540074.3,Pochi la Biashara,Customer Revenue,254720***678 - Faith Muthoni,2026-10-30,11,Friday,1366.65
+SJL3N4EYTC,2026-10-30 13:02:04,Buy Goods (Till) received from 254713***148 - Walk-in #1148,Completed,990.02,0.0,0.0,541064.32,Buy Goods (Till),Customer Revenue,254713***148 - Walk-in #1148,2026-10-30,13,Friday,990.02
+SJKKCQGW2X,2026-10-30 14:25:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,4874.35,57.0,536132.97,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-10-30,14,Friday,-4931.35
+SLMFLJEMGC,2026-10-30 17:00:44,Pochi la Biashara received from 254701***514 - Mercy Wanjiku,Completed,2031.93,0.0,0.0,538164.9,Pochi la Biashara,Customer Revenue,254701***514 - Mercy Wanjiku,2026-10-30,17,Friday,2031.93
+SJL33U6SZ7,2026-10-30 17:26:46,Paybill received from 254701***514 - Mercy Wanjiku,Completed,12821.59,0.0,0.0,550986.49,Paybill,Customer Revenue,254701***514 - Mercy Wanjiku,2026-10-30,17,Friday,12821.59
+SLMLJGWEEF,2026-10-30 17:49:10,Buy Goods (Till) received from 254748***147 - Walk-in #1147,Completed,3136.54,0.0,0.0,554123.03,Buy Goods (Till),Customer Revenue,254748***147 - Walk-in #1147,2026-10-30,17,Friday,3136.54
+SJKBA982CH,2026-10-30 19:06:19,Paybill received from 254711***774 - Grace Chebet,Completed,3750.11,0.0,0.0,557873.14,Paybill,Customer Revenue,254711***774 - Grace Chebet,2026-10-30,19,Friday,3750.11
+SJLVFL7TJG,2026-10-31 09:54:30,Pochi la Biashara received from 254733***192 - Daniel Kiprop,Completed,405.81,0.0,0.0,558278.95,Pochi la Biashara,Customer Revenue,254733***192 - Daniel Kiprop,2026-10-31,9,Saturday,405.81
+SJKN6ADQPT,2026-10-31 12:05:09,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,5370.64,0.0,0.0,563649.59,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-10-31,12,Saturday,5370.64
+SLMSEKQ8YR,2026-10-31 12:55:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1200.0,29.0,562420.59,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-10-31,12,Saturday,-1229.0
+SJLN7ZHHVZ,2026-10-31 13:23:10,Buy Goods (Till) received from 254720***678 - Faith Muthoni,Completed,4126.48,0.0,0.0,566547.07,Buy Goods (Till),Customer Revenue,254720***678 - Faith Muthoni,2026-10-31,13,Saturday,4126.48
+SLMUKNHGHD,2026-10-31 16:06:39,Direct Send Money received from 254728***530 - Kevin Mwangi,Completed,8318.46,0.0,0.0,574865.53,Direct Send Money,Customer Revenue,254728***530 - Kevin Mwangi,2026-10-31,16,Saturday,8318.46
+SJK2Q665BT,2026-10-31 16:59:35,Pochi la Biashara received from 254724***915 - Esther Akinyi,Completed,2860.98,0.0,0.0,577726.51,Pochi la Biashara,Customer Revenue,254724***915 - Esther Akinyi,2026-10-31,16,Saturday,2860.98
+SJL9EELUTD,2026-11-01 10:45:12,Buy Goods (Till) received from 254779***149 - Walk-in #1149,Completed,3274.26,0.0,0.0,581000.77,Buy Goods (Till),Customer Revenue,254779***149 - Walk-in #1149,2026-11-01,10,Sunday,3274.26
+SJKXNQMH5X,2026-11-01 12:33:53,Paybill received from 254701***514 - Mercy Wanjiku,Completed,7492.76,0.0,0.0,588493.53,Paybill,Customer Revenue,254701***514 - Mercy Wanjiku,2026-11-01,12,Sunday,7492.76
+SLMX4PZGY2,2026-11-01 13:02:12,Buy Goods (Till) received from 254764***150 - Walk-in #1150,Completed,3774.56,0.0,0.0,592268.09,Buy Goods (Till),Customer Revenue,254764***150 - Walk-in #1150,2026-11-01,13,Sunday,3774.56
+SJL5F8E4SH,2026-11-01 15:34:00,Paybill to Kamau Wholesale Stock,Completed,0.0,15689.48,105.0,576473.61,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-11-01,15,Sunday,-15794.48
+SLMTVXDDPY,2026-11-01 18:12:58,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,1861.02,0.0,0.0,578334.63,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-11-01,18,Sunday,1861.02
+SJKLUVBSH2,2026-11-02 10:44:09,Direct Send Money received from 254728***152 - Walk-in #1152,Completed,5050.51,0.0,0.0,583385.14,Direct Send Money,Customer Revenue,254728***152 - Walk-in #1152,2026-11-02,10,Monday,5050.51
+SJL7FCPWGF,2026-11-02 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,3696.77,57.0,579631.37,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-11-02,11,Monday,-3753.77
+SJK5GNZ2DJ,2026-11-02 11:59:37,Buy Goods (Till) received from 254781***153 - Walk-in #1153,Completed,2180.21,0.0,0.0,581811.58,Buy Goods (Till),Customer Revenue,254781***153 - Walk-in #1153,2026-11-02,11,Monday,2180.21
+SLM95BTLN4,2026-11-02 12:06:41,Buy Goods (Till) received from 254722***309 - Brian Otieno,Completed,607.18,0.0,0.0,582418.76,Buy Goods (Till),Customer Revenue,254722***309 - Brian Otieno,2026-11-02,12,Monday,607.18
+SJLXSQVVVS,2026-11-02 15:30:00,Business Bank Sweep to KCB Merchant Account,Completed,0.0,115000.0,108.0,467310.76,Bank Sweep,Bank Sweep,KCB Merchant Account,2026-11-02,15,Monday,-115108.0
+SLMZM2SLPD,2026-11-02 15:53:15,Pochi la Biashara received from 254773***151 - Walk-in #1151,Completed,3155.87,0.0,0.0,470466.63,Pochi la Biashara,Customer Revenue,254773***151 - Walk-in #1151,2026-11-02,15,Monday,3155.87
+SJK64ZAH9Q,2026-11-02 18:08:02,Buy Goods (Till) received from 254733***192 - Daniel Kiprop,Completed,3703.96,0.0,0.0,474170.59,Buy Goods (Till),Customer Revenue,254733***192 - Daniel Kiprop,2026-11-02,18,Monday,3703.96
+SJLY8MA6UU,2026-11-03 10:15:00,Paybill Rent to Kasarani Arcade Management,Completed,0.0,48000.0,108.0,426062.59,Paybill,Rent,Kasarani Arcade Management,2026-11-03,10,Tuesday,-48108.0
+SJKBX64L2J,2026-11-03 10:44:02,Paybill received from 254722***309 - Brian Otieno,Completed,12813.13,0.0,0.0,438875.72,Paybill,Customer Revenue,254722***309 - Brian Otieno,2026-11-03,10,Tuesday,12813.13
+SLMVCVHY5L,2026-11-03 11:01:22,Buy Goods (Till) received from 254790***206 - Samuel Kamau,Completed,3231.38,0.0,0.0,442107.1,Buy Goods (Till),Customer Revenue,254790***206 - Samuel Kamau,2026-11-03,11,Tuesday,3231.38
+SJLVPGK6HM,2026-11-03 14:18:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,5017.59,78.0,437011.51,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-11-03,14,Tuesday,-5095.59
+SLMVJVTN5U,2026-11-03 14:58:20,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,751.4,0.0,0.0,437762.91,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-11-03,14,Tuesday,751.4
+SJKYJHXQ4K,2026-11-03 16:37:18,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,3325.75,0.0,0.0,441088.66,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-11-03,16,Tuesday,3325.75
+SJLDWL68RP,2026-11-04 07:05:15,Direct Send Money received from 254718***443 - Peter Njoroge,Completed,4850.92,0.0,0.0,445939.58,Direct Send Money,Customer Revenue,254718***443 - Peter Njoroge,2026-11-04,7,Wednesday,4850.92
+SJK7Z5Z7BQ,2026-11-04 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,444439.58,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-11-04,8,Wednesday,-1500.0
+SLMJLNPXLM,2026-11-04 12:07:03,Paybill received from 254794***154 - Walk-in #1154,Completed,8440.19,0.0,0.0,452879.77,Paybill,Customer Revenue,254794***154 - Walk-in #1154,2026-11-04,12,Wednesday,8440.19
+SJLB4E6ZUA,2026-11-04 12:48:16,Paybill received from 254701***514 - Mercy Wanjiku,Completed,3824.37,0.0,0.0,456704.14,Paybill,Customer Revenue,254701***514 - Mercy Wanjiku,2026-11-04,12,Wednesday,3824.37
+SLM4MR7W5X,2026-11-04 15:15:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2000.0,29.0,454675.14,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-04,15,Wednesday,-2029.0
+SJKG8BPXNX,2026-11-04 18:51:49,Pochi la Biashara received from 254722***309 - Brian Otieno,Completed,3028.39,0.0,0.0,457703.53,Pochi la Biashara,Customer Revenue,254722***309 - Brian Otieno,2026-11-04,18,Wednesday,3028.39
+SJL6UW6TDZ,2026-11-04 19:22:16,Buy Goods (Till) received from 254777***155 - Walk-in #1155,Completed,2532.22,0.0,0.0,460235.75,Buy Goods (Till),Customer Revenue,254777***155 - Walk-in #1155,2026-11-04,19,Wednesday,2532.22
+SJKRQRGMAW,2026-11-05 09:16:39,Paybill received from 254724***915 - Esther Akinyi,Completed,3567.87,0.0,0.0,463803.62,Paybill,Customer Revenue,254724***915 - Esther Akinyi,2026-11-05,9,Thursday,3567.87
+SLMY5UX2UB,2026-11-05 14:50:00,Paybill to Kamau Wholesale Stock,Completed,0.0,17925.38,105.0,445773.24,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-11-05,14,Thursday,-18030.38
+SJLPWSPNJ2,2026-11-05 15:34:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2000.0,29.0,443744.24,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-05,15,Thursday,-2029.0
+SLMQHH83CQ,2026-11-05 16:52:41,Buy Goods (Till) received from 254770***156 - Walk-in #1156,Completed,4114.28,0.0,0.0,447858.52,Buy Goods (Till),Customer Revenue,254770***156 - Walk-in #1156,2026-11-05,16,Thursday,4114.28
+SJK5DFUQ37,2026-11-05 17:23:03,Paybill received from 254723***157 - Walk-in #1157,Completed,18864.47,0.0,0.0,466722.99,Paybill,Customer Revenue,254723***157 - Walk-in #1157,2026-11-05,17,Thursday,18864.47
+SJLP5MW7QP,2026-11-06 07:46:42,Direct Send Money received from 254790***206 - Samuel Kamau,Completed,2706.26,0.0,0.0,469429.25,Direct Send Money,Customer Revenue,254790***206 - Samuel Kamau,2026-11-06,7,Friday,2706.26
+SJKW4BMR3A,2026-11-06 08:53:49,Buy Goods (Till) received from 254738***158 - Walk-in #1158,Completed,3132.94,0.0,0.0,472562.19,Buy Goods (Till),Customer Revenue,254738***158 - Walk-in #1158,2026-11-06,8,Friday,3132.94
+SLMNFFHN6B,2026-11-06 09:41:12,Pochi la Biashara received from 254724***915 - Esther Akinyi,Completed,794.58,0.0,0.0,473356.77,Pochi la Biashara,Customer Revenue,254724***915 - Esther Akinyi,2026-11-06,9,Friday,794.58
+SJLYFWXMJ6,2026-11-06 12:42:29,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,3102.8,0.0,0.0,476459.57,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-11-06,12,Friday,3102.8
+SLMRR6V8PS,2026-11-06 14:00:18,Buy Goods (Till) received from 254701***514 - Mercy Wanjiku,Completed,4351.97,0.0,0.0,480811.54,Buy Goods (Till),Customer Revenue,254701***514 - Mercy Wanjiku,2026-11-06,14,Friday,4351.97
+SJK2N343ZD,2026-11-06 14:36:19,Buy Goods (Till) received from 254733***192 - Daniel Kiprop,Completed,4331.9,0.0,0.0,485143.44,Buy Goods (Till),Customer Revenue,254733***192 - Daniel Kiprop,2026-11-06,14,Friday,4331.9
+SJL9JBMVUP,2026-11-07 08:15:47,Paybill received from 254766***163 - Walk-in #1163,Completed,4302.3,0.0,0.0,489445.74,Paybill,Customer Revenue,254766***163 - Walk-in #1163,2026-11-07,8,Saturday,4302.3
+SJKZPX2YSN,2026-11-07 09:17:28,Pochi la Biashara received from 254722***160 - Walk-in #1160,Completed,734.27,0.0,0.0,490180.01,Pochi la Biashara,Customer Revenue,254722***160 - Walk-in #1160,2026-11-07,9,Saturday,734.27
+SLM47P4YNY,2026-11-07 09:58:15,Buy Goods (Till) received from 254765***162 - Walk-in #1162,Completed,1833.53,0.0,0.0,492013.54,Buy Goods (Till),Customer Revenue,254765***162 - Walk-in #1162,2026-11-07,9,Saturday,1833.53
+SJLX7LPWFP,2026-11-07 12:20:10,Buy Goods (Till) received from 254791***159 - Walk-in #1159,Completed,3731.57,0.0,0.0,495745.11,Buy Goods (Till),Customer Revenue,254791***159 - Walk-in #1159,2026-11-07,12,Saturday,3731.57
+SLMQHVULS9,2026-11-07 14:07:00,Paybill to Kamau Wholesale Stock,Completed,0.0,17266.45,105.0,478373.66,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-11-07,14,Saturday,-17371.45
+SJKXQC6YPJ,2026-11-07 15:13:18,Pochi la Biashara received from 254728***161 - Walk-in #1161,Completed,2465.66,0.0,0.0,480839.32,Pochi la Biashara,Customer Revenue,254728***161 - Walk-in #1161,2026-11-07,15,Saturday,2465.66
+SJLJQ7GZH7,2026-11-07 17:50:51,Paybill received from 254718***443 - Peter Njoroge,Completed,11651.12,0.0,0.0,492490.44,Paybill,Customer Revenue,254718***443 - Peter Njoroge,2026-11-07,17,Saturday,11651.12
+SJKTMDX7CN,2026-11-08 10:12:03,Paybill received from 254712***841 - Amina Hassan,Completed,11590.04,0.0,0.0,504080.48,Paybill,Customer Revenue,254712***841 - Amina Hassan,2026-11-08,10,Sunday,11590.04
+SLMY2VCJTV,2026-11-08 11:33:06,Paybill received from 254790***206 - Samuel Kamau,Completed,7407.03,0.0,0.0,511487.51,Paybill,Customer Revenue,254790***206 - Samuel Kamau,2026-11-08,11,Sunday,7407.03
+SJLXDTSGP9,2026-11-08 17:24:38,Direct Send Money received from 254701***514 - Mercy Wanjiku,Completed,7132.86,0.0,0.0,518620.37,Direct Send Money,Customer Revenue,254701***514 - Mercy Wanjiku,2026-11-08,17,Sunday,7132.86
+SLMMD8Q4JP,2026-11-08 17:51:42,Buy Goods (Till) received from 254719***164 - Walk-in #1164,Completed,2236.36,0.0,0.0,520856.73,Buy Goods (Till),Customer Revenue,254719***164 - Walk-in #1164,2026-11-08,17,Sunday,2236.36
+SJKPEFA5KU,2026-11-08 18:13:16,Buy Goods (Till) received from 254798***165 - Walk-in #1165,Completed,1164.68,0.0,0.0,522021.41,Buy Goods (Till),Customer Revenue,254798***165 - Walk-in #1165,2026-11-08,18,Sunday,1164.68
+SJL2B6FQLN,2026-11-09 09:15:09,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,4871.98,0.0,0.0,526893.39,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-11-09,9,Monday,4871.98
+SJK39VYGFR,2026-11-09 10:15:45,Buy Goods (Till) received from 254701***514 - Mercy Wanjiku,Completed,1804.3,0.0,0.0,528697.69,Buy Goods (Till),Customer Revenue,254701***514 - Mercy Wanjiku,2026-11-09,10,Monday,1804.3
+SLMM94ZCV5,2026-11-09 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,3809.11,57.0,524831.58,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-11-09,11,Monday,-3866.11
+SJLMRX9XHN,2026-11-09 12:11:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,6959.97,78.0,517793.61,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-11-09,12,Monday,-7037.97
+SLMKV3TQSW,2026-11-09 12:33:47,Paybill received from 254737***166 - Walk-in #1166,Completed,15763.54,0.0,0.0,533557.15,Paybill,Customer Revenue,254737***166 - Walk-in #1166,2026-11-09,12,Monday,15763.54
+SJKJ7GKFKH,2026-11-09 16:04:17,Pochi la Biashara received from 254718***443 - Peter Njoroge,Completed,3669.7,0.0,0.0,537226.85,Pochi la Biashara,Customer Revenue,254718***443 - Peter Njoroge,2026-11-09,16,Monday,3669.7
+SJL73YKYMR,2026-11-09 16:28:42,Pochi la Biashara received from 254723***167 - Walk-in #1167,Completed,2529.97,0.0,0.0,539756.82,Pochi la Biashara,Customer Revenue,254723***167 - Walk-in #1167,2026-11-09,16,Monday,2529.97
+SJKTARCCPL,2026-11-09 17:40:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,538227.82,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-09,17,Monday,-1529.0
+SLM78A8ZHV,2026-11-10 11:28:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,536698.82,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-10,11,Tuesday,-1529.0
+SJLVWKG2FW,2026-11-10 14:10:00,Fuliza M-Pesa Auto Repayment,Completed,0.0,7475.34,0.0,529223.48,Paybill,Fuliza/Loans,Fuliza M-Pesa Auto Repayment,2026-11-10,14,Tuesday,-7475.34
+SLM4BPTVRS,2026-11-10 15:02:41,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,5654.46,0.0,0.0,534877.94,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-11-10,15,Tuesday,5654.46
+SJK5BP7XQK,2026-11-10 15:32:55,Pochi la Biashara received from 254758***168 - Walk-in #1168,Completed,653.84,0.0,0.0,535531.78,Pochi la Biashara,Customer Revenue,254758***168 - Walk-in #1168,2026-11-10,15,Tuesday,653.84
+SJL3DCC84U,2026-11-10 16:27:13,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,3970.33,0.0,0.0,539502.11,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-11-10,16,Tuesday,3970.33
+SJKBFAFRWV,2026-11-11 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,538002.11,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-11-11,8,Wednesday,-1500.0
+SLMJCKGK8D,2026-11-11 09:10:45,Pochi la Biashara received from 254723***170 - Walk-in #1170,Completed,1646.55,0.0,0.0,539648.66,Pochi la Biashara,Customer Revenue,254723***170 - Walk-in #1170,2026-11-11,9,Wednesday,1646.55
+SJLZNVDXWG,2026-11-11 10:43:03,Paybill received from 254785***169 - Walk-in #1169,Completed,7196.91,0.0,0.0,546845.57,Paybill,Customer Revenue,254785***169 - Walk-in #1169,2026-11-11,10,Wednesday,7196.91
+SLMEFNXKQR,2026-11-11 13:52:56,Buy Goods (Till) received from 254722***309 - Brian Otieno,Completed,1386.17,0.0,0.0,548231.74,Buy Goods (Till),Customer Revenue,254722***309 - Brian Otieno,2026-11-11,13,Wednesday,1386.17
+SJK6SMJ54A,2026-11-11 15:01:00,Paybill to Bidco Distributors Paybill 512400,Completed,0.0,21963.61,108.0,526160.13,Paybill,Inventory/Suppliers,Bidco Distributors Paybill 512400,2026-11-11,15,Wednesday,-22071.61
+SJLLPWWV5E,2026-11-11 18:40:40,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,565.72,0.0,0.0,526725.85,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-11-11,18,Wednesday,565.72
+SJKXQFPBVZ,2026-11-12 02:41:00,Agent Withdrawal - Early Morning ATM Cashout,Completed,0.0,12000.0,185.0,514540.85,Withdrawal,Personal Drawings,Early Morning ATM Cashout,2026-11-12,2,Thursday,-12185.0
+SLMV3995UN,2026-11-12 14:20:03,Buy Goods (Till) received from 254720***173 - Walk-in #1173,Completed,427.09,0.0,0.0,514967.94,Buy Goods (Till),Customer Revenue,254720***173 - Walk-in #1173,2026-11-12,14,Thursday,427.09
+SJLNBQLYPW,2026-11-12 16:24:25,Paybill received from 254768***175 - Walk-in #1175,Completed,4126.97,0.0,0.0,519094.91,Paybill,Customer Revenue,254768***175 - Walk-in #1175,2026-11-12,16,Thursday,4126.97
+SLMJTWU46D,2026-11-12 16:31:37,Paybill received from 254723***171 - Walk-in #1171,Completed,13208.46,0.0,0.0,532303.37,Paybill,Customer Revenue,254723***171 - Walk-in #1171,2026-11-12,16,Thursday,13208.46
+SJKQ65TFQ2,2026-11-12 16:36:30,Buy Goods (Till) received from 254783***172 - Walk-in #1172,Completed,1239.35,0.0,0.0,533542.72,Buy Goods (Till),Customer Revenue,254783***172 - Walk-in #1172,2026-11-12,16,Thursday,1239.35
+SJLZ2HT48Q,2026-11-12 17:46:14,Paybill received from 254766***174 - Walk-in #1174,Completed,18552.54,0.0,0.0,552095.26,Paybill,Customer Revenue,254766***174 - Walk-in #1174,2026-11-12,17,Thursday,18552.54
+SJK9YFHBH4,2026-11-13 08:19:50,Buy Goods (Till) received from 254742***176 - Walk-in #1176,Completed,1807.26,0.0,0.0,553902.52,Buy Goods (Till),Customer Revenue,254742***176 - Walk-in #1176,2026-11-13,8,Friday,1807.26
+SLMWMHS62Z,2026-11-13 09:30:00,Paybill to Pembe Flour Mills Wholesale,Completed,0.0,11278.05,100.0,542524.47,Paybill,Inventory/Suppliers,Pembe Flour Mills Wholesale,2026-11-13,9,Friday,-11378.05
+SJLWYJ24JR,2026-11-13 11:16:49,Pochi la Biashara received from 254790***206 - Samuel Kamau,Completed,423.15,0.0,0.0,542947.62,Pochi la Biashara,Customer Revenue,254790***206 - Samuel Kamau,2026-11-13,11,Friday,423.15
+SLMU92PEND,2026-11-13 11:59:03,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,2723.48,0.0,0.0,545671.1,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-11-13,11,Friday,2723.48
+SJKY4HS7T7,2026-11-13 13:33:43,Buy Goods (Till) received from 254722***309 - Brian Otieno,Completed,4986.13,0.0,0.0,550657.23,Buy Goods (Till),Customer Revenue,254722***309 - Brian Otieno,2026-11-13,13,Friday,4986.13
+SJL329L8VV,2026-11-13 13:48:05,Direct Send Money received from 254796***178 - Walk-in #1178,Completed,6095.25,0.0,0.0,556752.48,Direct Send Money,Customer Revenue,254796***178 - Walk-in #1178,2026-11-13,13,Friday,6095.25
+SJKU4HKVX7,2026-11-13 15:21:50,Direct Send Money received from 254711***774 - Grace Chebet,Completed,5656.08,0.0,0.0,562408.56,Direct Send Money,Customer Revenue,254711***774 - Grace Chebet,2026-11-13,15,Friday,5656.08
+SLMDFYXKNJ,2026-11-13 15:40:26,Pochi la Biashara received from 254701***514 - Mercy Wanjiku,Completed,673.64,0.0,0.0,563082.2,Pochi la Biashara,Customer Revenue,254701***514 - Mercy Wanjiku,2026-11-13,15,Friday,673.64
+SJLS6AW4SV,2026-11-13 16:52:52,Buy Goods (Till) received from 254717***177 - Walk-in #1177,Completed,5242.55,0.0,0.0,568324.75,Buy Goods (Till),Customer Revenue,254717***177 - Walk-in #1177,2026-11-13,16,Friday,5242.55
+SLMSNTD6UA,2026-11-14 10:56:05,Pochi la Biashara received from 254733***192 - Daniel Kiprop,Completed,1617.39,0.0,0.0,569942.14,Pochi la Biashara,Customer Revenue,254733***192 - Daniel Kiprop,2026-11-14,10,Saturday,1617.39
+SJKVVEJ9HU,2026-11-14 12:44:43,Direct Send Money received from 254790***206 - Samuel Kamau,Completed,3589.98,0.0,0.0,573532.12,Direct Send Money,Customer Revenue,254790***206 - Samuel Kamau,2026-11-14,12,Saturday,3589.98
+SJLBJNG92Y,2026-11-14 15:08:42,Buy Goods (Till) received from 254711***774 - Grace Chebet,Completed,1491.13,0.0,0.0,575023.25,Buy Goods (Till),Customer Revenue,254711***774 - Grace Chebet,2026-11-14,15,Saturday,1491.13
+SJK7SSLLLT,2026-11-14 15:17:28,Buy Goods (Till) received from 254792***179 - Walk-in #1179,Completed,3500.01,0.0,0.0,578523.26,Buy Goods (Till),Customer Revenue,254792***179 - Walk-in #1179,2026-11-14,15,Saturday,3500.01
+SLMJ2L8Y5U,2026-11-14 15:45:14,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,4102.53,0.0,0.0,582625.79,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-11-14,15,Saturday,4102.53
+SJLE6BNZJ4,2026-11-15 10:07:00,Paybill to Bidco Distributors Paybill 512400,Completed,0.0,27236.3,108.0,555281.49,Paybill,Inventory/Suppliers,Bidco Distributors Paybill 512400,2026-11-15,10,Sunday,-27344.3
+SLMXV87V5R,2026-11-15 13:57:13,Pochi la Biashara received from 254720***678 - Faith Muthoni,Failed,2440.59,0.0,0.0,555281.49,Pochi la Biashara,Customer Revenue,254720***678 - Faith Muthoni,2026-11-15,13,Sunday,2440.59
+SJK2XCL53Q,2026-11-15 16:24:39,Paybill received from 254720***678 - Faith Muthoni,Completed,7482.44,0.0,0.0,562763.93,Paybill,Customer Revenue,254720***678 - Faith Muthoni,2026-11-15,16,Sunday,7482.44
+SJL6E54UCZ,2026-11-15 16:25:49,Buy Goods (Till) received from 254774***181 - Walk-in #1181,Completed,980.22,0.0,0.0,563744.15,Buy Goods (Till),Customer Revenue,254774***181 - Walk-in #1181,2026-11-15,16,Sunday,980.22
+SJKQVQ9N79,2026-11-15 17:11:00,Staff Salary to Grace Wanjiru - Cashier,Completed,0.0,14500.0,100.0,549144.15,Direct Send Money,Staff/Wages,Grace Wanjiru - Cashier,2026-11-15,17,Sunday,-14600.0
+SLMTD6Q4UJ,2026-11-15 17:22:00,Staff Salary to Kevin Omondi - Rider,Completed,0.0,11000.0,100.0,538044.15,Direct Send Money,Staff/Wages,Kevin Omondi - Rider,2026-11-15,17,Sunday,-11100.0
+SJLU3WTUUZ,2026-11-15 17:27:53,Buy Goods (Till) received from 254796***180 - Walk-in #1180,Completed,736.07,0.0,0.0,538780.22,Buy Goods (Till),Customer Revenue,254796***180 - Walk-in #1180,2026-11-15,17,Sunday,736.07
+SLMQC7NDPV,2026-11-16 08:10:02,Direct Send Money received from 254712***841 - Amina Hassan,Completed,1723.2,0.0,0.0,540503.42,Direct Send Money,Customer Revenue,254712***841 - Amina Hassan,2026-11-16,8,Monday,1723.2
+SJKG4VVEQ7,2026-11-16 09:27:02,Buy Goods (Till) received from 254757***182 - Walk-in #1182,Completed,5265.45,0.0,0.0,545768.87,Buy Goods (Till),Customer Revenue,254757***182 - Walk-in #1182,2026-11-16,9,Monday,5265.45
+SJLKMRBAR8,2026-11-16 10:13:03,Direct Send Money received from 254701***514 - Mercy Wanjiku,Completed,2058.85,0.0,0.0,547827.72,Direct Send Money,Customer Revenue,254701***514 - Mercy Wanjiku,2026-11-16,10,Monday,2058.85
+SJK7LAPE5E,2026-11-16 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,4597.07,57.0,543173.65,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-11-16,11,Monday,-4654.07
+SLMQEGJ7PG,2026-11-16 17:36:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2200.0,29.0,540944.65,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-16,17,Monday,-2229.0
+SJL9EZNN37,2026-11-16 17:56:55,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,3769.51,0.0,0.0,544714.16,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-11-16,17,Monday,3769.51
+SLMJCKT82A,2026-11-17 11:36:44,Buy Goods (Till) received from 254733***192 - Daniel Kiprop,Completed,1325.15,0.0,0.0,546039.31,Buy Goods (Till),Customer Revenue,254733***192 - Daniel Kiprop,2026-11-17,11,Tuesday,1325.15
+SJKU9AGGQR,2026-11-17 12:25:12,Buy Goods (Till) received from 254701***514 - Mercy Wanjiku,Completed,952.49,0.0,0.0,546991.8,Buy Goods (Till),Customer Revenue,254701***514 - Mercy Wanjiku,2026-11-17,12,Tuesday,952.49
+SJL2EDTTQV,2026-11-17 14:19:02,Buy Goods (Till) received from 254766***183 - Walk-in #1183,Completed,3456.05,0.0,0.0,550447.85,Buy Goods (Till),Customer Revenue,254766***183 - Walk-in #1183,2026-11-17,14,Tuesday,3456.05
+SJKHWR7SGN,2026-11-17 16:37:00,Paybill to Kamau Wholesale Stock,Completed,0.0,14868.01,100.0,535479.84,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-11-17,16,Tuesday,-14968.01
+SLM4XFQM2M,2026-11-17 16:42:52,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,2715.63,0.0,0.0,538195.47,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-11-17,16,Tuesday,2715.63
+SJLPYPET68,2026-11-18 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,536695.47,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-11-18,8,Wednesday,-1500.0
+SLMZQ6GTKG,2026-11-18 08:59:20,Direct Send Money received from 254719***184 - Walk-in #1184,Completed,3202.18,0.0,0.0,539897.65,Direct Send Money,Customer Revenue,254719***184 - Walk-in #1184,2026-11-18,8,Wednesday,3202.18
+SJKZU6Z8LZ,2026-11-18 11:38:47,Pochi la Biashara received from 254743***186 - Walk-in #1186,Completed,2972.33,0.0,0.0,542869.98,Pochi la Biashara,Customer Revenue,254743***186 - Walk-in #1186,2026-11-18,11,Wednesday,2972.33
+SJL2WQBAS5,2026-11-18 12:24:42,Pochi la Biashara received from 254771***185 - Walk-in #1185,Completed,1184.85,0.0,0.0,544054.83,Pochi la Biashara,Customer Revenue,254771***185 - Walk-in #1185,2026-11-18,12,Wednesday,1184.85
+SJKHUKM37M,2026-11-18 13:10:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,542525.83,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-18,13,Wednesday,-1529.0
+SLM3C68VQC,2026-11-18 16:14:56,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,2102.95,0.0,0.0,544628.78,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-11-18,16,Wednesday,2102.95
+SJL9TG3JP3,2026-11-18 18:10:54,Direct Send Money received from 254733***192 - Daniel Kiprop,Completed,8478.97,0.0,0.0,553107.75,Direct Send Money,Customer Revenue,254733***192 - Daniel Kiprop,2026-11-18,18,Wednesday,8478.97
+SLMHFP9L2J,2026-11-19 10:47:00,Paybill to Bidco Distributors Paybill 512400,Completed,0.0,24218.42,108.0,528781.33,Paybill,Inventory/Suppliers,Bidco Distributors Paybill 512400,2026-11-19,10,Thursday,-24326.42
+SJKJZBH5FP,2026-11-19 11:38:29,Pochi la Biashara received from 254746***187 - Walk-in #1187,Completed,2077.29,0.0,0.0,530858.62,Pochi la Biashara,Customer Revenue,254746***187 - Walk-in #1187,2026-11-19,11,Thursday,2077.29
+SJLVUTGJGZ,2026-11-19 12:29:34,Buy Goods (Till) received from 254761***189 - Walk-in #1189,Completed,1183.53,0.0,0.0,532042.15,Buy Goods (Till),Customer Revenue,254761***189 - Walk-in #1189,2026-11-19,12,Thursday,1183.53
+SJKT8EG9QH,2026-11-19 13:16:56,Direct Send Money received from 254728***188 - Walk-in #1188,Completed,765.12,0.0,0.0,532807.27,Direct Send Money,Customer Revenue,254728***188 - Walk-in #1188,2026-11-19,13,Thursday,765.12
+SLMRTF9LJA,2026-11-19 15:23:56,Buy Goods (Till) received from 254720***678 - Faith Muthoni,Completed,1368.34,0.0,0.0,534175.61,Buy Goods (Till),Customer Revenue,254720***678 - Faith Muthoni,2026-11-19,15,Thursday,1368.34
+SJLSMKUQ37,2026-11-19 16:10:00,Paybill Bulk Stock Order to Bidco Distributors,Completed,0.0,98500.0,108.0,435567.61,Paybill,Inventory/Suppliers,Bidco Distributors,2026-11-19,16,Thursday,-98608.0
+SLMX8TE8BZ,2026-11-19 16:32:11,Buy Goods (Till) received from 254790***206 - Samuel Kamau,Completed,824.75,0.0,0.0,436392.36,Buy Goods (Till),Customer Revenue,254790***206 - Samuel Kamau,2026-11-19,16,Thursday,824.75
+SJKCBYWXQE,2026-11-20 08:55:37,Buy Goods (Till) received from 254766***192 - Walk-in #1192,Completed,2306.56,0.0,0.0,438698.92,Buy Goods (Till),Customer Revenue,254766***192 - Walk-in #1192,2026-11-20,8,Friday,2306.56
+SJL2MMR4PH,2026-11-20 10:07:01,Paybill received from 254736***190 - Walk-in #1190,Completed,20508.28,0.0,0.0,459207.2,Paybill,Customer Revenue,254736***190 - Walk-in #1190,2026-11-20,10,Friday,20508.28
+SJKGJZQ43U,2026-11-20 11:08:03,Paybill received from 254720***678 - Faith Muthoni,Completed,19121.2,0.0,0.0,478328.4,Paybill,Customer Revenue,254720***678 - Faith Muthoni,2026-11-20,11,Friday,19121.2
+SLMRA8MSXG,2026-11-20 11:51:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1500.0,29.0,476799.4,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-20,11,Friday,-1529.0
+SJLWJXHHG3,2026-11-20 12:37:25,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,1054.95,0.0,0.0,477854.35,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-11-20,12,Friday,1054.95
+SLMMJC657C,2026-11-20 16:56:36,Direct Send Money received from 254720***678 - Faith Muthoni,Completed,1723.02,0.0,0.0,479577.37,Direct Send Money,Customer Revenue,254720***678 - Faith Muthoni,2026-11-20,16,Friday,1723.02
+SJKVEUYJJ7,2026-11-20 17:43:28,Pochi la Biashara received from 254772***191 - Walk-in #1191,Completed,371.08,0.0,0.0,479948.45,Pochi la Biashara,Customer Revenue,254772***191 - Walk-in #1191,2026-11-20,17,Friday,371.08
+SJLY8F49Y7,2026-11-20 19:54:26,Paybill received from 254724***915 - Esther Akinyi,Completed,12332.29,0.0,0.0,492280.74,Paybill,Customer Revenue,254724***915 - Esther Akinyi,2026-11-20,19,Friday,12332.29
+SJKFTN9RKD,2026-11-21 10:49:25,Paybill received from 254728***530 - Kevin Mwangi,Completed,17499.89,0.0,0.0,509780.63,Paybill,Customer Revenue,254728***530 - Kevin Mwangi,2026-11-21,10,Saturday,17499.89
+SLMJHMLDSM,2026-11-21 11:08:20,Pochi la Biashara received from 254720***678 - Faith Muthoni,Completed,3036.21,0.0,0.0,512816.84,Pochi la Biashara,Customer Revenue,254720***678 - Faith Muthoni,2026-11-21,11,Saturday,3036.21
+SJLNMJNYWD,2026-11-21 11:45:00,Paybill to Bidco Distributors Paybill 512400,Completed,0.0,12128.93,100.0,500587.91,Paybill,Inventory/Suppliers,Bidco Distributors Paybill 512400,2026-11-21,11,Saturday,-12228.93
+SLMNZ9P7N7,2026-11-21 13:41:54,Buy Goods (Till) received from 254737***193 - Walk-in #1193,Completed,1435.15,0.0,0.0,502023.06,Buy Goods (Till),Customer Revenue,254737***193 - Walk-in #1193,2026-11-21,13,Saturday,1435.15
+SJK59TZLEK,2026-11-21 14:19:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2200.0,29.0,499794.06,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-21,14,Saturday,-2229.0
+SJL6BPCGLS,2026-11-21 17:31:56,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,3958.71,0.0,0.0,503752.77,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-11-21,17,Saturday,3958.71
+SJKBBSA2D7,2026-11-21 17:42:29,Pochi la Biashara received from 254718***443 - Peter Njoroge,Completed,4148.38,0.0,0.0,507901.15,Pochi la Biashara,Customer Revenue,254718***443 - Peter Njoroge,2026-11-21,17,Saturday,4148.38
+SLMF3QU2MV,2026-11-21 17:57:38,Paybill received from 254790***206 - Samuel Kamau,Completed,22116.33,0.0,0.0,530017.48,Paybill,Customer Revenue,254790***206 - Samuel Kamau,2026-11-21,17,Saturday,22116.33
+SJLXV5MH9S,2026-11-21 18:49:31,Paybill received from 254701***514 - Mercy Wanjiku,Completed,6015.8,0.0,0.0,536033.28,Paybill,Customer Revenue,254701***514 - Mercy Wanjiku,2026-11-21,18,Saturday,6015.8
+SLM3BDBZWQ,2026-11-21 18:56:23,Buy Goods (Till) received from 254792***194 - Walk-in #1194,Completed,1450.52,0.0,0.0,537483.8,Buy Goods (Till),Customer Revenue,254792***194 - Walk-in #1194,2026-11-21,18,Saturday,1450.52
+SJKCGW2ZNR,2026-11-22 10:27:55,Buy Goods (Till) received from 254756***196 - Walk-in #1196,Failed,3079.89,0.0,0.0,537483.8,Buy Goods (Till),Customer Revenue,254756***196 - Walk-in #1196,2026-11-22,10,Sunday,3079.89
+SJLRM6WESB,2026-11-22 10:38:10,Buy Goods (Till) received from 254730***195 - Walk-in #1195,Completed,3649.68,0.0,0.0,541133.48,Buy Goods (Till),Customer Revenue,254730***195 - Walk-in #1195,2026-11-22,10,Sunday,3649.68
+SJKV7EUZL5,2026-11-22 14:10:00,Fuliza M-Pesa Auto Repayment,Completed,0.0,5561.64,0.0,535571.84,Paybill,Fuliza/Loans,Fuliza M-Pesa Auto Repayment,2026-11-22,14,Sunday,-5561.64
+SLMHXLULH5,2026-11-22 16:08:48,Pochi la Biashara received from 254790***206 - Samuel Kamau,Completed,3506.67,0.0,0.0,539078.51,Pochi la Biashara,Customer Revenue,254790***206 - Samuel Kamau,2026-11-22,16,Sunday,3506.67
+SJLK5MQ4EL,2026-11-22 16:11:46,Paybill received from 254712***841 - Amina Hassan,Completed,17119.95,0.0,0.0,556198.46,Paybill,Customer Revenue,254712***841 - Amina Hassan,2026-11-22,16,Sunday,17119.95
+SLMERK8LG6,2026-11-22 17:43:31,Buy Goods (Till) received from 254733***192 - Daniel Kiprop,Completed,1903.24,0.0,0.0,558101.7,Buy Goods (Till),Customer Revenue,254733***192 - Daniel Kiprop,2026-11-22,17,Sunday,1903.24
+SJKHWQADRW,2026-11-23 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,3464.7,53.0,554584.0,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-11-23,11,Monday,-3517.7
+SJLFKX2FUM,2026-11-23 12:16:18,Buy Goods (Till) received from 254740***198 - Walk-in #1198,Completed,1807.25,0.0,0.0,556391.25,Buy Goods (Till),Customer Revenue,254740***198 - Walk-in #1198,2026-11-23,12,Monday,1807.25
+SJKFH6H8GQ,2026-11-23 13:36:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,10566.75,100.0,545724.5,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-11-23,13,Monday,-10666.75
+SLMSXX9QWA,2026-11-23 15:47:22,Pochi la Biashara received from 254783***199 - Walk-in #1199,Completed,1428.93,0.0,0.0,547153.43,Pochi la Biashara,Customer Revenue,254783***199 - Walk-in #1199,2026-11-23,15,Monday,1428.93
+SJLBW4HPWK,2026-11-23 15:55:01,Paybill received from 254754***197 - Walk-in #1197,Completed,7674.25,0.0,0.0,554827.68,Paybill,Customer Revenue,254754***197 - Walk-in #1197,2026-11-23,15,Monday,7674.25
+SLMXBRWPFA,2026-11-23 16:32:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1200.0,29.0,553598.68,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-23,16,Monday,-1229.0
+SJKYR3DR6C,2026-11-23 17:20:49,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,1535.1,0.0,0.0,555133.78,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-11-23,17,Monday,1535.1
+SJL58DT6GD,2026-11-24 09:05:31,Buy Goods (Till) received from 254728***530 - Kevin Mwangi,Completed,7133.15,0.0,0.0,562266.93,Buy Goods (Till),Customer Revenue,254728***530 - Kevin Mwangi,2026-11-24,9,Tuesday,7133.15
+SJKJDZY5Y9,2026-11-24 12:31:16,Buy Goods (Till) received from 254790***206 - Samuel Kamau,Completed,623.12,0.0,0.0,562890.05,Buy Goods (Till),Customer Revenue,254790***206 - Samuel Kamau,2026-11-24,12,Tuesday,623.12
+SLMDLFQSKN,2026-11-24 12:40:51,Buy Goods (Till) received from 254735***200 - Walk-in #1200,Completed,3812.28,0.0,0.0,566702.33,Buy Goods (Till),Customer Revenue,254735***200 - Walk-in #1200,2026-11-24,12,Tuesday,3812.28
+SJLBHR6Q8P,2026-11-24 13:06:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,1200.0,29.0,565473.33,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-24,13,Tuesday,-1229.0
+SLMDFUBVN6,2026-11-25 08:40:00,Safaricom Business Fibre & Airtime Bundle,Completed,0.0,1500.0,0.0,563973.33,Paybill,Airtime/Data,Safaricom Business Fibre & Airtime Bundle,2026-11-25,8,Wednesday,-1500.0
+SJKPR8WRAA,2026-11-25 09:03:37,Buy Goods (Till) received from 254786***202 - Walk-in #1202,Completed,3358.62,0.0,0.0,567331.95,Buy Goods (Till),Customer Revenue,254786***202 - Walk-in #1202,2026-11-25,9,Wednesday,3358.62
+SJLBG2CDYK,2026-11-25 09:26:00,Direct Send Money to Githurai Fresh Produce Supplier,Completed,0.0,9964.3,90.0,557277.65,Direct Send Money,Inventory/Suppliers,Githurai Fresh Produce Supplier,2026-11-25,9,Wednesday,-10054.3
+SJKBHE6BZN,2026-11-25 09:45:27,Buy Goods (Till) received from 254751***203 - Walk-in #1203,Completed,2553.91,0.0,0.0,559831.56,Buy Goods (Till),Customer Revenue,254751***203 - Walk-in #1203,2026-11-25,9,Wednesday,2553.91
+SLM9SNWF6F,2026-11-25 10:11:51,Paybill received from 254758***201 - Walk-in #1201,Completed,10054.49,0.0,0.0,569886.05,Paybill,Customer Revenue,254758***201 - Walk-in #1201,2026-11-25,10,Wednesday,10054.49
+SJLEV9ZTNB,2026-11-25 11:15:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2200.0,29.0,567657.05,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-25,11,Wednesday,-2229.0
+SLM7HLTQ4Z,2026-11-25 15:40:06,Buy Goods (Till) received from 254712***841 - Amina Hassan,Completed,6280.68,0.0,0.0,573937.73,Buy Goods (Till),Customer Revenue,254712***841 - Amina Hassan,2026-11-25,15,Wednesday,6280.68
+SJKC376ARE,2026-11-26 10:44:09,Paybill received from 254790***206 - Samuel Kamau,Completed,16857.46,0.0,0.0,590795.19,Paybill,Customer Revenue,254790***206 - Samuel Kamau,2026-11-26,10,Thursday,16857.46
+SJLYURL3WE,2026-11-26 11:34:13,Paybill received from 254785***204 - Walk-in #1204,Completed,17390.61,0.0,0.0,608185.8,Paybill,Customer Revenue,254785***204 - Walk-in #1204,2026-11-26,11,Thursday,17390.61
+SJKKGGUV6W,2026-11-26 15:56:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2000.0,29.0,606156.8,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-26,15,Thursday,-2029.0
+SLM57VLB42,2026-11-26 16:29:30,Pochi la Biashara received from 254746***205 - Walk-in #1205,Completed,521.69,0.0,0.0,606678.49,Pochi la Biashara,Customer Revenue,254746***205 - Walk-in #1205,2026-11-26,16,Thursday,521.69
+SJLZYEMN3A,2026-11-27 09:40:00,Paybill to Kamau Wholesale Stock,Completed,0.0,17415.8,105.0,589157.69,Paybill,Inventory/Suppliers,Kamau Wholesale Stock,2026-11-27,9,Friday,-17520.8
+SLM8YYVTM3,2026-11-27 09:47:00,Direct Send Money received from 254771***206 - Walk-in #1206,Completed,6083.17,0.0,0.0,595240.86,Direct Send Money,Customer Revenue,254771***206 - Walk-in #1206,2026-11-27,9,Friday,6083.17
+SJKZGPZK5K,2026-11-27 10:33:09,Paybill received from 254724***915 - Esther Akinyi,Completed,8906.21,0.0,0.0,604147.07,Paybill,Customer Revenue,254724***915 - Esther Akinyi,2026-11-27,10,Friday,8906.21
+SJLM2Z8WFA,2026-11-27 10:54:21,Paybill received from 254712***841 - Amina Hassan,Completed,9264.64,0.0,0.0,613411.71,Paybill,Customer Revenue,254712***841 - Amina Hassan,2026-11-27,10,Friday,9264.64
+SJK7PWUFAT,2026-11-27 12:36:11,Buy Goods (Till) received from 254724***915 - Esther Akinyi,Completed,1510.18,0.0,0.0,614921.89,Buy Goods (Till),Customer Revenue,254724***915 - Esther Akinyi,2026-11-27,12,Friday,1510.18
+SLMSKJX7WG,2026-11-27 13:04:29,Buy Goods (Till) received from 254718***443 - Peter Njoroge,Completed,5865.92,0.0,0.0,620787.81,Buy Goods (Till),Customer Revenue,254718***443 - Peter Njoroge,2026-11-27,13,Friday,5865.92
+SJL4EXWR98,2026-11-27 13:16:05,Paybill received from 254715***207 - Walk-in #1207,Completed,13671.01,0.0,0.0,634458.82,Paybill,Customer Revenue,254715***207 - Walk-in #1207,2026-11-27,13,Friday,13671.01
+SLMGE9ASSP,2026-11-27 15:35:07,Paybill received from 254793***208 - Walk-in #1208,Completed,13137.84,0.0,0.0,647596.66,Paybill,Customer Revenue,254793***208 - Walk-in #1208,2026-11-27,15,Friday,13137.84
+SJK7LFZH99,2026-11-27 16:02:19,Buy Goods (Till) received from 254720***678 - Faith Muthoni,Completed,5097.83,0.0,0.0,652694.49,Buy Goods (Till),Customer Revenue,254720***678 - Faith Muthoni,2026-11-27,16,Friday,5097.83
+SJL4F4ZRNQ,2026-11-27 17:31:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,2200.0,29.0,650465.49,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-27,17,Friday,-2229.0
+SJKW9QH5AR,2026-11-28 09:00:25,Buy Goods (Till) received from 254732***210 - Walk-in #1210,Completed,2558.72,0.0,0.0,653024.21,Buy Goods (Till),Customer Revenue,254732***210 - Walk-in #1210,2026-11-28,9,Saturday,2558.72
+SLM6TJKX5F,2026-11-28 10:33:23,Paybill received from 254790***206 - Samuel Kamau,Completed,20042.52,0.0,0.0,673066.73,Paybill,Customer Revenue,254790***206 - Samuel Kamau,2026-11-28,10,Saturday,20042.52
+SJLG2SMGAX,2026-11-28 11:14:10,Direct Send Money received from 254712***841 - Amina Hassan,Completed,1723.87,0.0,0.0,674790.6,Direct Send Money,Customer Revenue,254712***841 - Amina Hassan,2026-11-28,11,Saturday,1723.87
+SLMAEN7D42,2026-11-28 12:03:35,Buy Goods (Till) received from 254755***209 - Walk-in #1209,Completed,2288.34,0.0,0.0,677078.94,Buy Goods (Till),Customer Revenue,254755***209 - Walk-in #1209,2026-11-28,12,Saturday,2288.34
+SJK852C8FL,2026-11-28 12:53:00,Agent Withdrawal - Petty Cash / Owner Float,Completed,0.0,800.0,29.0,676249.94,Withdrawal,Personal Drawings,Petty Cash / Owner Float,2026-11-28,12,Saturday,-829.0
+SJLW277S3E,2026-11-28 14:50:00,Paybill received from 254720***678 - Faith Muthoni,Completed,10865.77,0.0,0.0,687115.71,Paybill,Customer Revenue,254720***678 - Faith Muthoni,2026-11-28,14,Saturday,10865.77
+SJKQ9AGUBE,2026-11-28 17:19:00,Staff Salary to Kevin Omondi - Rider,Completed,0.0,11000.0,100.0,676015.71,Direct Send Money,Staff/Wages,Kevin Omondi - Rider,2026-11-28,17,Saturday,-11100.0
+SLMWPDPDT4,2026-11-28 17:38:00,Staff Salary to Grace Wanjiru - Cashier,Completed,0.0,14500.0,100.0,661415.71,Direct Send Money,Staff/Wages,Grace Wanjiru - Cashier,2026-11-28,17,Saturday,-14600.0
+SJLLQDG473,2026-11-29 11:29:00,Paybill to Bidco Distributors Paybill 512400,Completed,0.0,18768.87,105.0,642541.84,Paybill,Inventory/Suppliers,Bidco Distributors Paybill 512400,2026-11-29,11,Sunday,-18873.87
+SLM7VD9UUY,2026-11-29 12:01:29,Paybill received from 254772***212 - Walk-in #1212,Completed,13985.04,0.0,0.0,656526.88,Paybill,Customer Revenue,254772***212 - Walk-in #1212,2026-11-29,12,Sunday,13985.04
+SJKDLVW4UP,2026-11-29 14:42:10,Paybill received from 254712***841 - Amina Hassan,Completed,6325.95,0.0,0.0,662852.83,Paybill,Customer Revenue,254712***841 - Amina Hassan,2026-11-29,14,Sunday,6325.95
+SJLZCEJ3T4,2026-11-29 17:25:11,Buy Goods (Till) received from 254761***211 - Walk-in #1211,Completed,3602.04,0.0,0.0,666454.87,Buy Goods (Till),Customer Revenue,254761***211 - Walk-in #1211,2026-11-29,17,Sunday,3602.04
+SJKKG6BXB5,2026-11-29 18:38:46,Paybill received from 254720***678 - Faith Muthoni,Completed,9710.07,0.0,0.0,676164.94,Paybill,Customer Revenue,254720***678 - Faith Muthoni,2026-11-29,18,Sunday,9710.07
+SLM5QPDLXC,2026-11-30 11:13:54,Buy Goods (Till) received from 254732***214 - Walk-in #1214,Completed,3106.01,0.0,0.0,679270.95,Buy Goods (Till),Customer Revenue,254732***214 - Walk-in #1214,2026-11-30,11,Monday,3106.01
+SJLCUAKTJP,2026-11-30 11:20:00,Paybill 888880 to KPLC Prepaid Token,Completed,0.0,2689.02,53.0,676528.93,Paybill,Utilities & KPLC,KPLC Prepaid Token,2026-11-30,11,Monday,-2742.02
+SLMC3CF7DY,2026-11-30 11:23:07,Paybill received from 254733***192 - Daniel Kiprop,Completed,27868.89,0.0,0.0,704397.82,Paybill,Customer Revenue,254733***192 - Daniel Kiprop,2026-11-30,11,Monday,27868.89
+SJKWBKPYDC,2026-11-30 14:19:19,Direct Send Money received from 254720***678 - Faith Muthoni,Completed,4694.1,0.0,0.0,709091.92,Direct Send Money,Customer Revenue,254720***678 - Faith Muthoni,2026-11-30,14,Monday,4694.1
+SJLEB5345E,2026-11-30 15:26:19,Paybill received from 254792***213 - Walk-in #1213,Completed,7971.84,0.0,0.0,717063.76,Paybill,Customer Revenue,254792***213 - Walk-in #1213,2026-11-30,15,Monday,7971.84

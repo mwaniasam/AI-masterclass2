@@ -43,11 +43,17 @@ week_5/
 |   |-- generate_weekly_report.py
 |   \-- notes.md
 \-- day25_mpesa_business_tracker/
+    |-- .streamlit/
+    |   \-- config.toml
     |-- data/
     |   \-- mpesa_business_statement.csv
+    |-- analytics.py
     |-- app.py
+    |-- data_engine.py
     |-- notes.md
-    \-- README.md
+    |-- README.md
+    |-- requirements.txt
+    \-- styles.py
 ```
 
 ---
@@ -105,9 +111,9 @@ python3 week_5/day24_automated_ngo_reports/generate_weekly_report.py --schedule
 
 ## Day 25: Project — M-Pesa Business Tracker
 
-Stripe/Mercury-inspired M-Pesa cash flow and reconciliation workbench (`week5-v1.2`) built over 12 weeks (`329` rows, `319` completed, `10` failed excluded) with one-click period presets, top-bar CSV upload popover, running float balance chart, weekday peak analysis, exact `KES 0.00` balance reconciliation, large-payout review, and ledger export. Full project report is in [`day25_mpesa_business_tracker/README.md`](day25_mpesa_business_tracker/README.md) and live at [https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/).
+Modular Dark Fintech Slate 5-tab dashboard (`week5-v1.3`, live at [https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/)) built on a 90-day Kenyan SME statement (`562` rows, `556` completed, `6` failed excluded) with Executive Overview, Day×Hour Peak-Hours Heatmap, Fee Leakage & Expense Control, Customer & Supplier CRM, Anomaly Radar, and 4-sheet Excel export. Full details are in [`day25_mpesa_business_tracker/README.md`](day25_mpesa_business_tracker/README.md).
 
-- **Verified Totals**: Paid In **KES 1,676,350**, Withdrawn **KES 1,249,790**, Net Cash Flow **+KES 426,560**, Closing Float **KES 551,560** (`Paybill Settlement` top inflow channel at KES 883,880).
+- **Verified Totals**: Net Cash Flow **+KES 572,064**, Gross Inflows **KES 1,961,232**, Outflows **KES 1,380,758**, M-Pesa Fees **KES 8,411** (`0.43%` of revenue), `8` anomalies flagged.
 
 ```bash
 streamlit run week_5/day25_mpesa_business_tracker/app.py

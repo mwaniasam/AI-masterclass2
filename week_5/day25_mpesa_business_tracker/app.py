@@ -1,843 +1,594 @@
-"""M-Pesa Business Tracker - Executive Cash Flow & Reconciliation Workbench.
+"""M-Pesa Business Tracker - Dark Fintech Executive Dashboard.
 
-Clean, Stripe/Mercury-inspired Streamlit dashboard for Kenyan SME owners and
-accountants: tracks M-Pesa float balance, weekly inflows vs. outflows, peak
-trading days, channel mix, exact balance reconciliation, failed-transaction
-revenue at risk, and exportable statements.
+Modular Streamlit application with five analytical workspaces:
+1. Executive Overview
+2. Sales & Peak-Hours Intelligence
+3. M-Pesa Fee Leakage & Expense Control
+4. Customer & Supplier CRM
+5. Anomaly Radar, Ledger & Reconciliation Export
 """
 
-from datetime import timedelta
 import html
-from io import BytesIO
 from pathlib import Path
+import sys
 import pandas as pd
-import plotly.graph_objects as go
 import streamlit as st
 
-BASE_DIR = Path(__file__).resolve().parent
-DEFAULT_DATA_FILE = BASE_DIR / "data" / "mpesa_business_statement.csv"
-REQUIRED_COLUMNS = {
-    "Receipt No.",
-    "Completion Time",
-    "Details",
-    "Transaction Status",
-    "Paid In",
-    "Withdrawn",
-}
+CURRENT_DIR = Path(__file__).resolve().parent
+if str(CURRENT_DIR) not in sys.path:
+    sys.path.insert(0, str(CURRENT_DIR))
 
-INK = "#111827"
-MUTED = "#6B7280"
-BORDER = "#E5E7EB"
-GREEN = "#00875A"
-GREEN_FILL = "rgba(0, 135, 90, 0.09)"
-SLATE_BAR = "#94A3B8"
-RED = "#DC2626"
-AMBER = "#D97706"
-WEEKDAY_ORDER = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
-
-WORKBENCH_CSS = """
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
-  html, body, [class*="css"] {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  }
-
-  .stApp {
-    background-color: #F7F8FA;
-    color: #111827;
-  }
-
-  .block-container {
-    padding-top: 1.4rem;
-    padding-bottom: 2.5rem;
-    max-width: 1260px;
-  }
-
-  #MainMenu { visibility: hidden; }
-  footer { visibility: hidden; }
-  header[data-testid="stHeader"] { background: transparent; }
-
-  /* Clean Executive Header */
-  .top-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    padding-bottom: 14px;
-    margin-bottom: 16px;
-    border-bottom: 1px solid #E5E7EB;
-  }
-  .merchant-name {
-    font-size: 22px;
-    font-weight: 700;
-    color: #111827;
-    letter-spacing: -0.02em;
-    margin: 0 0 2px 0;
-  }
-  .merchant-meta {
-    font-size: 13px;
-    color: #6B7280;
-    margin: 0;
-  }
-  .status-dot {
-    display: inline-block;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #00875A;
-    margin-right: 6px;
-    vertical-align: middle;
-  }
-
-  /* Restraint-driven Metric Cards */
-  .metric-card {
-    background: #FFFFFF;
-    border: 1px solid #E5E7EB;
-    border-radius: 10px;
-    padding: 16px 18px;
-    height: 100%;
-  }
-  .metric-label {
-    font-size: 12px;
-    font-weight: 500;
-    color: #6B7280;
-    margin-bottom: 6px;
-  }
-  .metric-val {
-    font-size: 24px;
-    font-weight: 700;
-    color: #111827;
-    font-variant-numeric: tabular-nums;
-    letter-spacing: -0.02em;
-    line-height: 1.2;
-    margin-bottom: 6px;
-  }
-  .metric-sub {
-    font-size: 12px;
-    font-weight: 500;
-    color: #6B7280;
-  }
-  .sub-pos { color: #00875A; font-weight: 600; }
-  .sub-neg { color: #DC2626; font-weight: 600; }
-
-  /* Chart / Section Typography */
-  .card-title {
-    font-size: 14.5px;
-    font-weight: 600;
-    color: #111827;
-    margin-bottom: 2px;
-  }
-  .card-desc {
-    font-size: 12.5px;
-    color: #6B7280;
-    margin-bottom: 8px;
-  }
-
-  /* Reconciliation ledger rows */
-  .recon-row {
-    display: flex;
-    justify-content: space-between;
-    padding: 9px 0;
-    border-bottom: 1px solid #F3F4F6;
-    font-size: 13.5px;
-    color: #374151;
-  }
-  .recon-row.total {
-    border-top: 1px solid #D1D5DB;
-    border-bottom: none;
-    padding-top: 12px;
-    margin-top: 4px;
-    font-weight: 700;
-    color: #111827;
-  }
-  .recon-num {
-    font-variant-numeric: tabular-nums;
-    font-weight: 600;
-  }
-
-  /* Quiet refined Tabs & Segmented Control */
-  .stTabs [data-baseweb="tab-list"] {
-    gap: 24px;
-    border-bottom: 1px solid #E5E7EB;
-    padding-bottom: 0;
-  }
-  .stTabs [data-baseweb="tab"] {
-    padding: 10px 2px;
-    font-weight: 500;
-    font-size: 13.5px;
-    color: #6B7280;
-    background: transparent !important;
-  }
-  .stTabs [aria-selected="true"] {
-    color: #111827 !important;
-    font-weight: 600 !important;
-  }
-  .stTabs [data-baseweb="tab-highlight"] {
-    background-color: #00875A !important;
-    height: 2px !important;
-  }
-  div[data-testid="stSegmentedControl"] button[aria-checked="true"],
-  div[data-testid="stSegmentedControl"] button[aria-pressed="true"] {
-    background-color: #FFFFFF !important;
-    border-color: #00875A !important;
-    color: #00875A !important;
-    font-weight: 600 !important;
-  }
-
-  /* Make bordered containers clean flat white */
-  div[data-testid="stVerticalBlockBorderWrapper"] {
-    background-color: #FFFFFF;
-    border-color: #E5E7EB !important;
-    border-radius: 10px !important;
-  }
-</style>
-"""
+from analytics import (
+    analyze_fee_optimization,
+    build_customer_crm,
+    build_health_insight,
+    build_supplier_crm,
+    chart_cash_flow_velocity,
+    chart_channel_donut,
+    chart_expense_categories,
+    chart_fee_breakdown,
+    chart_peak_hours_heatmap,
+    chart_ticket_distribution,
+    compute_kpis_with_deltas,
+    detect_anomalies,
+    export_excel_workbook,
+)
+from data_engine import (
+    DEFAULT_CATEGORY_RULES,
+    generate_demo_mpesa_data,
+    parse_uploaded_statement,
+)
+from styles import FINTECH_CSS, health_banner_html, kpi_card_html, panel_header
 
 
-def infer_transaction_type(details: str) -> str:
-    """Derive a clean transaction category from raw M-Pesa Details text."""
-    text = str(details).lower()
-    if "paybill" in text and ("utility" in text or "kplc" in text or "water" in text or "rent" in text):
-        return "Utility & Rent Paybill"
-    if "paybill" in text:
-        return "Paybill Settlement"
-    if "till" in text or "buy goods" in text:
-        return "Buy Goods (Till)"
-    if "supplier" in text or "b2b" in text or "distributor" in text:
-        return "B2B Supplier Payout"
-    if "sweep" in text or "bank" in text:
-        return "Bank Float Sweep"
-    if "transfer" in text or "c2b" in text:
-        return "Customer Transfer (C2B)"
-    return "Other M-Pesa Activity"
-
-
-@st.cache_data
-def load_mpesa_statement(raw_bytes: bytes | None, default_path: str) -> pd.DataFrame:
-    """Load, validate, and chronologically normalize an M-Pesa statement CSV."""
-    if raw_bytes is not None:
-        df = pd.read_csv(BytesIO(raw_bytes))
-    else:
-        df = pd.read_csv(default_path)
-
-    missing = REQUIRED_COLUMNS - set(df.columns)
-    if missing:
-        raise ValueError(f"Missing required columns: {', '.join(sorted(missing))}")
-
-    df = df.copy()
-    df["Completion Time"] = pd.to_datetime(df["Completion Time"], errors="coerce")
-    df = df.dropna(subset=["Completion Time"]).copy()
-
-    for col in ("Paid In", "Withdrawn", "Balance"):
-        if col in df.columns:
-            cleaned = df[col].astype(str).str.replace(",", "", regex=False).str.strip()
-            df[col] = pd.to_numeric(cleaned, errors="coerce").fillna(0.0)
-
-    if "Transaction Type" not in df.columns:
-        df["Transaction Type"] = df["Details"].apply(infer_transaction_type)
-
-    df["Date"] = df["Completion Time"].dt.date
-    df["Weekday"] = df["Completion Time"].dt.day_name()
-    df["Net Cash Flow"] = df["Paid In"] - df["Withdrawn"]
-    return df.sort_values("Completion Time", ascending=True).reset_index(drop=True)
-
-
-def metric_card_html(label: str, value: str, sub_html: str) -> str:
-    """Render a clean Stripe-style metric card."""
-    return f"""
-    <div class="metric-card">
-      <div class="metric-label">{html.escape(label)}</div>
-      <div class="metric-val">{html.escape(value)}</div>
-      <div class="metric-sub">{sub_html}</div>
-    </div>
-    """
-
-
-def compute_inflow_momentum(completed_df: pd.DataFrame, start_date, end_date) -> str:
-    """Compare selected window inflows against the immediately preceding equal-length period."""
-    window_days = (end_date - start_date).days + 1
-    prev_end = start_date - timedelta(days=1)
-    prev_start = prev_end - timedelta(days=window_days - 1)
-
-    curr = completed_df[(completed_df["Date"] >= start_date) & (completed_df["Date"] <= end_date)]["Paid In"].sum()
-    prev = completed_df[(completed_df["Date"] >= prev_start) & (completed_df["Date"] <= prev_end)]["Paid In"].sum()
-
-    if prev > 0:
-        pct = (curr - prev) / prev * 100
-        cls = "sub-pos" if pct >= 0 else "sub-neg"
-        sign = "+" if pct >= 0 else ""
-        return f'<span class="{cls}">{sign}{pct:.1f}%</span> vs prior {window_days}d'
-
-    # Full-period fallback: compare second half vs first half
-    mid = start_date + timedelta(days=window_days // 2)
-    h1 = completed_df[(completed_df["Date"] >= start_date) & (completed_df["Date"] < mid)]["Paid In"].sum()
-    h2 = completed_df[(completed_df["Date"] >= mid) & (completed_df["Date"] <= end_date)]["Paid In"].sum()
-    if h1 > 0:
-        pct = (h2 - h1) / h1 * 100
-        cls = "sub-pos" if pct >= 0 else "sub-neg"
-        sign = "+" if pct >= 0 else ""
-        return f'<span class="{cls}">{sign}{pct:.1f}%</span> 2nd half vs 1st half'
-    return "Selected period inflows"
-
-
-def chart_float_balance(filtered: pd.DataFrame) -> go.Figure:
-    """Line/area chart of actual closing daily M-Pesa balance with KES 50k floor reference."""
-    if "Balance" in filtered.columns:
-        daily_bal = filtered.groupby("Date", as_index=False)["Balance"].last().sort_values("Date")
-        y_col = "Balance"
-        series_name = "Closing Float"
-    else:
-        daily_bal = (
-            filtered.groupby("Date", as_index=False)["Net Cash Flow"]
-            .sum()
-            .sort_values("Date")
-        )
-        daily_bal["Cumulative Net"] = daily_bal["Net Cash Flow"].cumsum()
-        y_col = "Cumulative Net"
-        series_name = "Cumulative Net"
-
-    fig = go.Figure()
-    fig.add_trace(
-        go.Scatter(
-            x=daily_bal["Date"],
-            y=daily_bal[y_col],
-            name=series_name,
-            mode="lines",
-            line={"color": GREEN, "width": 2.4},
-            fill="tozeroy",
-            fillcolor=GREEN_FILL,
-            hovertemplate="%{x|%d %b}: <b>KES %{y:,.0f}</b><extra></extra>",
-        )
-    )
-    if y_col == "Balance":
-        fig.add_hline(
-            y=50000,
-            line_dash="dot",
-            line_color=AMBER,
-            line_width=1.4,
-            annotation_text="KES 50k min float buffer",
-            annotation_position="bottom right",
-            annotation_font={"size": 11, "color": AMBER},
-        )
-    fig.update_layout(
-        height=315,
-        margin={"l": 6, "r": 6, "t": 8, "b": 6},
-        paper_bgcolor="rgba(0,0,0,0)",
-        plot_bgcolor="rgba(0,0,0,0)",
-        showlegend=False,
-        hovermode="x",
-        xaxis={"showgrid": False, "linecolor": BORDER},
-        yaxis={"gridcolor": "#F3F4F6", "tickprefix": "KES ", "tickformat": ",.0f", "rangemode": "tozero"},
-        font={"family": "Inter, sans-serif", "color": "#374151", "size": 12},
-    )
-    return fig
-
-
-def chart_weekly_in_out(filtered: pd.DataFrame) -> go.Figure:
-    """Grouped weekly bars: Money In (Green) vs Money Out (Slate)."""
-    weekly = (
-        filtered.set_index("Completion Time")[["Paid In", "Withdrawn"]]
-        .resample("W-MON")
-        .sum()
-        .reset_index()
-    )
-    weekly["Week"] = weekly["Completion Time"].dt.strftime("%b %d")
-
-    fig = go.Figure()
-    fig.add_trace(
-        go.Bar(
-            x=weekly["Week"],
-            y=weekly["Paid In"],
-            name="Money In",
-            marker_color=GREEN,
-            hovertemplate="KES %{y:,.0f}<extra>Money In</extra>",
-        )
-    )
-    fig.add_trace(
-        go.Bar(
-            x=weekly["Week"],
-            y=weekly["Withdrawn"],
-            name="Money Out",
-            marker_color=SLATE_BAR,
-            hovertemplate="KES %{y:,.0f}<extra>Money Out</extra>",
-        )
-    )
-    fig.update_layout(
-        barmode="group",
-        height=315,
-        margin={"l": 6, "r": 6, "t": 8, "b": 6},
-        paper_bgcolor="rgba(0,0,0,0)",
-        plot_bgcolor="rgba(0,0,0,0)",
-        hovermode="x unified",
-        legend={"orientation": "h", "yanchor": "bottom", "y": 1.02, "xanchor": "right", "x": 1},
-        xaxis={"showgrid": False, "linecolor": BORDER},
-        yaxis={"gridcolor": "#F3F4F6", "tickprefix": "KES ", "tickformat": ",.0s"},
-        font={"family": "Inter, sans-serif", "color": "#374151", "size": 12},
-    )
-    return fig
-
-
-def chart_weekday_trading(filtered: pd.DataFrame) -> go.Figure:
-    """Average daily inflows by day of week so owners spot peak weekend cash days."""
-    inflows = filtered[filtered["Paid In"] > 0].copy()
-    if inflows.empty:
-        return go.Figure()
-
-    daily_totals = inflows.groupby(["Date", "Weekday"], as_index=False)["Paid In"].sum()
-    wk = (
-        daily_totals.groupby("Weekday")["Paid In"]
-        .mean()
-        .reindex(WEEKDAY_ORDER)
-        .dropna()
-    )
-    top_day = wk.idxmax() if not wk.empty else None
-    colors = [GREEN if day == top_day else "#CBD5E1" for day in wk.index]
-
-    fig = go.Figure(
-        go.Bar(
-            x=[d[:3] for d in wk.index],
-            y=wk.values,
-            marker={"color": colors, "cornerradius": 4},
-            text=[f"{v/1000:.1f}k" for v in wk.values],
-            textposition="outside",
-            cliponaxis=False,
-            hovertemplate="%{x}: avg KES %{y:,.0f}/day<extra></extra>",
-        )
-    )
-    max_y = wk.max() if not wk.empty else 1
-    fig.update_layout(
-        height=275,
-        margin={"l": 6, "r": 6, "t": 12, "b": 6},
-        paper_bgcolor="rgba(0,0,0,0)",
-        plot_bgcolor="rgba(0,0,0,0)",
-        xaxis={"showgrid": False, "linecolor": BORDER},
-        yaxis={"gridcolor": "#F3F4F6", "range": [0, max_y * 1.24], "tickprefix": "KES ", "tickformat": ",.0s"},
-        font={"family": "Inter, sans-serif", "color": "#374151", "size": 12},
-    )
-    return fig
-
-
-def chart_channel_mix(filtered: pd.DataFrame) -> go.Figure:
-    """Clean horizontal ranking of payment channels by KES volume."""
-    summary = (
-        filtered.groupby("Transaction Type", as_index=False)
-        .agg(Paid_In=("Paid In", "sum"), Withdrawn=("Withdrawn", "sum"))
-    )
-    summary["Volume"] = summary["Paid_In"] + summary["Withdrawn"]
-    summary["Is_Inflow"] = summary["Paid_In"] >= summary["Withdrawn"]
-    summary = summary.sort_values("Volume", ascending=True)
-
-    colors = [GREEN if is_in else SLATE_BAR for is_in in summary["Is_Inflow"]]
-    max_v = summary["Volume"].max() if not summary.empty else 1
-
-    fig = go.Figure(
-        go.Bar(
-            x=summary["Volume"],
-            y=summary["Transaction Type"],
-            orientation="h",
-            marker={"color": colors, "cornerradius": 4},
-            text=[f"KES {v:,.0f}" for v in summary["Volume"]],
-            textposition="outside",
-            cliponaxis=False,
-            hovertemplate="%{y}: KES %{x:,.0f}<extra></extra>",
-        )
-    )
-    fig.update_layout(
-        height=275,
-        margin={"l": 6, "r": 24, "t": 12, "b": 6},
-        paper_bgcolor="rgba(0,0,0,0)",
-        plot_bgcolor="rgba(0,0,0,0)",
-        xaxis={"gridcolor": "#F3F4F6", "range": [0, max_v * 1.38], "tickformat": ",.0s"},
-        yaxis={"title": None},
-        font={"family": "Inter, sans-serif", "color": "#374151", "size": 12},
-    )
-    return fig
+def _delta_badge(delta_tuple: tuple[str, bool | None], suffix: str, positive_is_good: bool = True) -> tuple[str, str]:
+    """Convert a (pct_str, is_up) tuple into display text and CSS badge class."""
+    pct_str, is_up = delta_tuple
+    if is_up is None:
+        return (pct_str, "delta-muted")
+    good = is_up if positive_is_good else (not is_up)
+    css_cls = "delta-pos" if good else "delta-neg"
+    return (f"{pct_str} {suffix}", css_cls)
 
 
 def main() -> None:
-    """Render the M-Pesa Financial Workbench."""
+    """Render the M-Pesa Business Tracker application."""
     st.set_page_config(
         page_title="M-Pesa Business Tracker",
         layout="wide",
-        initial_sidebar_state="collapsed",
+        initial_sidebar_state="expanded",
     )
-    st.markdown(WORKBENCH_CSS, unsafe_allow_html=True)
+    st.markdown(FINTECH_CSS, unsafe_allow_html=True)
 
-    if "uploaded_csv_bytes" not in st.session_state:
-        st.session_state["uploaded_csv_bytes"] = None
-        st.session_state["uploaded_csv_name"] = None
+    # Sidebar: strictly global controls
+    with st.sidebar:
+        st.header("Data & Controls")
+        demo_mode = st.toggle("Demo Mode (90-Day Kenyan SME)", value=True)
+        uploaded = st.file_uploader(
+            "Upload M-Pesa Statement",
+            type=["csv", "xlsx", "xls"],
+            help="Supports Safaricom M-Pesa CSV or Excel exports (Receipt No., Completion Time, Details, Paid In, Withdrawn, Balance).",
+        )
+        if uploaded is not None and demo_mode:
+            st.caption("File uploaded — turn off Demo Mode to analyze your statement.")
 
-    raw_bytes = st.session_state.get("uploaded_csv_bytes")
+        demo_df = generate_demo_mpesa_data()
+        st.download_button(
+            label="Download Sample CSV",
+            data=demo_df.to_csv(index=False).encode("utf-8"),
+            file_name="mpesa_sample_90d.csv",
+            mime="text/csv",
+            width="stretch",
+        )
 
-    # Reserve clean top header row + right-aligned Upload CSV popover
-    header_col, upload_col = st.columns([3.4, 1.0])
-    with upload_col:
-        st.markdown("<div style='height: 6px;'></div>", unsafe_allow_html=True)
-        with st.popover("Upload M-Pesa CSV", width="stretch"):
-            st.caption("Upload a Safaricom Till or Paybill statement CSV.")
-            uploaded_file = st.file_uploader(
-                "Select statement CSV",
-                type=["csv"],
-                label_visibility="collapsed",
-            )
-            if uploaded_file is not None:
-                st.session_state["uploaded_csv_bytes"] = uploaded_file.getvalue()
-                st.session_state["uploaded_csv_name"] = uploaded_file.name
-                raw_bytes = st.session_state["uploaded_csv_bytes"]
-            if st.session_state.get("uploaded_csv_name") and st.button("Use Demo Statement", width="stretch"):
-                st.session_state["uploaded_csv_bytes"] = None
-                st.session_state["uploaded_csv_name"] = None
-                raw_bytes = None
-            if DEFAULT_DATA_FILE.exists():
-                st.download_button(
-                    label="Download Sample CSV",
-                    data=DEFAULT_DATA_FILE.read_bytes(),
-                    file_name="mpesa_sample_template.csv",
-                    mime="text/csv",
-                    width="stretch",
-                )
-
+    # Load active dataset
     try:
-        raw_df = load_mpesa_statement(raw_bytes, str(DEFAULT_DATA_FILE))
+        if not demo_mode and uploaded is not None:
+            raw_df = parse_uploaded_statement(uploaded.getvalue(), uploaded.name)
+            source_label = f"Uploaded: {uploaded.name}"
+        elif not demo_mode and uploaded is None:
+            st.info("Upload an M-Pesa CSV/Excel statement in the sidebar, or enable Demo Mode.")
+            st.stop()
+        else:
+            raw_df = demo_df.copy()
+            source_label = "Savannah Fresh Mart · Till 847291 (Demo)"
     except Exception as exc:
-        st.error(f"Could not read M-Pesa statement CSV: {exc}")
+        st.error(f"Could not parse uploaded M-Pesa statement: {exc}")
         st.stop()
 
     completed_df = raw_df[raw_df["Transaction Status"].str.lower() == "completed"].copy()
     failed_df = raw_df[raw_df["Transaction Status"].str.lower() != "completed"].copy()
 
     if completed_df.empty:
-        st.warning("No completed transactions found in the loaded CSV.")
+        st.warning("No completed transactions found in the active statement.")
         st.stop()
 
     min_date = completed_df["Date"].min()
     max_date = completed_df["Date"].max()
-    active_name = st.session_state.get("uploaded_csv_name")
-    subtitle_src = (
-        f"Uploaded Statement: {html.escape(str(active_name))}"
-        if active_name
-        else "Savannah Fresh Mart · Till 847291"
-    )
 
-    with header_col:
-        st.markdown(
-            f"""
-            <div class="top-header">
-              <div>
-                <h1 class="merchant-name">M-Pesa Cash Flow &amp; Reconciliation</h1>
-                <p class="merchant-meta">
-                  <span class="status-dot"></span>{subtitle_src} &nbsp;&middot;&nbsp;
-                  {min_date.strftime("%d %b %Y")} – {max_date.strftime("%d %b %Y")} &nbsp;&middot;&nbsp;
-                  {len(completed_df)} completed transactions
-                </p>
-              </div>
-            </div>
-            """,
-            unsafe_allow_html=True,
+    with st.sidebar:
+        st.divider()
+        st.subheader("Filters")
+        date_range = st.date_input(
+            "Date Range",
+            value=(min_date, max_date),
+            min_value=min_date,
+            max_value=max_date,
+        )
+        if isinstance(date_range, (tuple, list)) and len(date_range) == 2:
+            start_date, end_date = date_range[0], date_range[1]
+        else:
+            start_date = end_date = date_range if not isinstance(date_range, (tuple, list)) else date_range[0]
+
+        all_types = sorted(completed_df["Transaction Type"].unique().tolist())
+        selected_types = st.multiselect(
+            "Transaction Type",
+            options=all_types,
+            default=all_types,
         )
 
-    # Single clean filter strip
-    f_time, f_channel, f_dir = st.columns([2.2, 1.3, 1.0])
-    with f_time:
-        period_choice = st.segmented_control(
-            "Period",
-            options=["Last 7 Days", "Last 30 Days", "Full 12 Weeks", "Custom"],
-            default="Full 12 Weeks",
+        all_categories = sorted(completed_df["Category"].unique().tolist())
+        selected_categories = st.multiselect(
+            "Category",
+            options=all_categories,
+            default=all_categories,
         )
-        if period_choice is None:
-            period_choice = "Full 12 Weeks"
-
-    with f_channel:
-        channel_options = ["All Channels"] + sorted(completed_df["Transaction Type"].unique().tolist())
-        selected_channel = st.selectbox("Channel", options=channel_options)
-
-    with f_dir:
-        direction_choice = st.selectbox(
-            "Direction",
-            options=["All Cash Flow", "Money In Only", "Money Out Only"],
-        )
-
-    if period_choice == "Last 7 Days":
-        start_date = max(min_date, max_date - timedelta(days=6))
-        end_date = max_date
-    elif period_choice == "Last 30 Days":
-        start_date = max(min_date, max_date - timedelta(days=29))
-        end_date = max_date
-    elif period_choice == "Custom":
-        d1, d2 = st.columns(2)
-        with d1:
-            start_date = st.date_input("From", value=min_date, min_value=min_date, max_value=max_date)
-        with d2:
-            end_date = st.date_input("To", value=max_date, min_value=min_date, max_value=max_date)
-    else:
-        start_date, end_date = min_date, max_date
 
     if start_date > end_date:
         st.error("Start date must be on or before end date.")
         st.stop()
 
     filtered = completed_df[
-        (completed_df["Date"] >= start_date) & (completed_df["Date"] <= end_date)
+        (completed_df["Date"] >= start_date)
+        & (completed_df["Date"] <= end_date)
+        & (completed_df["Transaction Type"].isin(selected_types))
+        & (completed_df["Category"].isin(selected_categories))
     ].copy()
-    if selected_channel != "All Channels":
-        filtered = filtered[filtered["Transaction Type"] == selected_channel].copy()
-    if direction_choice == "Money In Only":
-        filtered = filtered[filtered["Paid In"] > 0].copy()
-    elif direction_choice == "Money Out Only":
-        filtered = filtered[filtered["Withdrawn"] > 0].copy()
+
+    # Top Workspace Header
+    st.markdown(
+        f"""
+        <div class="topbar">
+          <div>
+            <h1 class="topbar-title">M-Pesa Business Tracker</h1>
+            <p class="topbar-sub">
+              <span class="live-dot"></span>{html.escape(source_label)} &nbsp;&middot;&nbsp;
+              {start_date.strftime("%d %b %Y")} – {end_date.strftime("%d %b %Y")}
+            </p>
+          </div>
+          <div class="topbar-meta-pill">
+            <strong>{len(filtered)}</strong> active tx &nbsp;&middot;&nbsp;
+            <strong>{len(failed_df)}</strong> failed excluded
+          </div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
     if filtered.empty:
-        st.warning("No completed transactions match the selected filters.")
+        st.warning("No completed transactions match the current sidebar filters. Broaden your date range, channel, or category selection.")
         st.stop()
 
-    total_in = float(filtered["Paid In"].sum())
-    total_out = float(filtered["Withdrawn"].sum())
-    net_cash = total_in - total_out
-    inflows_only = filtered[filtered["Paid In"] > 0]
-    outflows_only = filtered[filtered["Withdrawn"] > 0]
-    margin_pct = (net_cash / total_in * 100) if total_in > 0 else 0.0
+    kpis = compute_kpis_with_deltas(completed_df, filtered, start_date, end_date)
+    anomalies_df = detect_anomalies(filtered)
 
-    # Balance stats for closing float card
-    period_all = completed_df[(completed_df["Date"] >= start_date) & (completed_df["Date"] <= end_date)]
-    if "Balance" in period_all.columns and not period_all.empty:
-        first_row = period_all.iloc[0]
-        opening_bal = float(first_row["Balance"] - first_row["Paid In"] + first_row["Withdrawn"])
-        closing_bal = float(period_all.iloc[-1]["Balance"])
-        lowest_bal = float(period_all["Balance"].min())
-    else:
-        opening_bal, closing_bal, lowest_bal = 0.0, net_cash, net_cash
+    tab1, tab2, tab3, tab4, tab5 = st.tabs([
+        "Executive Overview",
+        "Sales & Peak-Hours",
+        "Fee Leakage & Expenses",
+        "Customer & Supplier CRM",
+        "Anomaly Radar & Export",
+    ])
 
-    momentum_html = compute_inflow_momentum(completed_df, start_date, end_date)
+    # =========================================================================
+    # TAB 1: EXECUTIVE OVERVIEW
+    # =========================================================================
+    with tab1:
+        net_txt, net_cls = _delta_badge(kpis["net_delta"], kpis["delta_suffix"], positive_is_good=True)
+        in_txt, in_cls = _delta_badge(kpis["in_delta"], kpis["delta_suffix"], positive_is_good=True)
+        out_txt, out_cls = _delta_badge(kpis["out_delta"], kpis["delta_suffix"], positive_is_good=False)
+        fee_txt, fee_cls = _delta_badge(kpis["fee_delta"], kpis["delta_suffix"], positive_is_good=False)
 
-    # 4 Clean Stripe-style Metric Cards
-    m1, m2, m3, m4 = st.columns(4)
-    m1.markdown(
-        metric_card_html(
-            "Gross Inflows",
-            f"KES {total_in:,.0f}",
-            f"{momentum_html} &middot; {len(inflows_only)} receipts",
-        ),
-        unsafe_allow_html=True,
-    )
-    m2.markdown(
-        metric_card_html(
-            "Total Outflows",
-            f"KES {total_out:,.0f}",
-            f"{len(outflows_only)} payouts &amp; sweeps",
-        ),
-        unsafe_allow_html=True,
-    )
-    net_cls = "sub-pos" if net_cash >= 0 else "sub-neg"
-    net_sign = "+" if net_cash >= 0 else ""
-    m3.markdown(
-        metric_card_html(
-            "Net Cash Flow",
-            f"{net_sign}KES {net_cash:,.0f}",
-            f'<span class="{net_cls}">{margin_pct:.1f}%</span> cash retention'
-            if total_in > 0
-            else "Outflow-only filter",
-        ),
-        unsafe_allow_html=True,
-    )
-    m4.markdown(
-        metric_card_html(
-            "Closing M-Pesa Float",
-            f"KES {closing_bal:,.0f}",
-            f"Open KES {opening_bal:,.0f} &middot; Low KES {lowest_bal:,.0f}",
-        ),
-        unsafe_allow_html=True,
-    )
+        net_prefix = "+" if kpis["net_cash"] >= 0 else ""
+        c1, c2, c3, c4 = st.columns(4)
+        c1.markdown(
+            kpi_card_html("Net Cash Flow", f"{net_prefix}KES {kpis['net_cash']:,.0f}", net_txt, net_cls),
+            unsafe_allow_html=True,
+        )
+        c2.markdown(
+            kpi_card_html("Gross Inflows", f"KES {kpis['gross_in']:,.0f}", in_txt, in_cls),
+            unsafe_allow_html=True,
+        )
+        c3.markdown(
+            kpi_card_html("Total Outflows", f"KES {kpis['total_out']:,.0f}", out_txt, out_cls),
+            unsafe_allow_html=True,
+        )
+        c4.markdown(
+            kpi_card_html("M-Pesa Fees Paid", f"KES {kpis['total_fees']:,.0f}", fee_txt, fee_cls),
+            unsafe_allow_html=True,
+        )
 
-    st.markdown("<div style='height: 12px;'></div>", unsafe_allow_html=True)
+        st.markdown(
+            health_banner_html("Cash Health", build_health_insight(filtered, kpis)),
+            unsafe_allow_html=True,
+        )
 
-    tab_cash, tab_recon, tab_ledger = st.tabs(
-        ["Cash Flow & Float", "Reconciliation & Exceptions", "Transactions & Export"]
-    )
-
-    with tab_cash:
-        r1_left, r1_right = st.columns([1.45, 1.0])
-        with r1_left:
-            with st.container(border=True):
-                st.markdown('<div class="card-title">M-Pesa Float Balance Over Time</div>', unsafe_allow_html=True)
+        with st.container(border=True):
+            h_col, cad_col = st.columns([3.0, 1.0])
+            with h_col:
                 st.markdown(
-                    '<div class="card-desc">Daily closing Till balance against the KES 50,000 minimum operating float buffer</div>',
+                    panel_header(
+                        "Cash Flow Velocity & Cumulative Net Balance",
+                        "Inflows vs. outflows overlaid with cumulative net cash trajectory",
+                    ),
                     unsafe_allow_html=True,
                 )
-                st.plotly_chart(chart_float_balance(period_all), width="stretch")
+            with cad_col:
+                cadence = st.segmented_control(
+                    "Cadence",
+                    options=["Weekly", "Daily"],
+                    default="Weekly",
+                    label_visibility="collapsed",
+                ) or "Weekly"
+            st.plotly_chart(chart_cash_flow_velocity(filtered, cadence=cadence), width="stretch")
 
-        with r1_right:
+    # =========================================================================
+    # TAB 2: SALES & PEAK-HOURS INTELLIGENCE
+    # =========================================================================
+    with tab2:
+        inflows = filtered[filtered["Paid In"] > 0]
+        if inflows.empty:
+            st.info("No inflow receipts in the current filter selection.")
+        else:
+            aov = float(inflows["Paid In"].mean())
+            median_ticket = float(inflows["Paid In"].median())
+            peak_day = inflows.groupby("Weekday")["Paid In"].sum().idxmax()
+            peak_hour = int(inflows.groupby("Hour")["Paid In"].sum().idxmax())
+
+            s1, s2, s3 = st.columns(3)
+            s1.markdown(
+                kpi_card_html("Average Order Value (AOV)", f"KES {aov:,.0f}", f"Median KES {median_ticket:,.0f}", "delta-sky"),
+                unsafe_allow_html=True,
+            )
+            s2.markdown(
+                kpi_card_html("Total Inflow Receipts", f"{len(inflows):,}", f"Peak day: {peak_day}", "delta-pos"),
+                unsafe_allow_html=True,
+            )
+            s3.markdown(
+                kpi_card_html("Peak Revenue Hour", f"{peak_hour:02d}:00 – {peak_hour+1:02d}:00", "Highest Till/Paybill volume", "delta-sky"),
+                unsafe_allow_html=True,
+            )
+
+            st.markdown("<div style='height:14px;'></div>", unsafe_allow_html=True)
+
             with st.container(border=True):
-                st.markdown('<div class="card-title">Weekly Inflows vs. Outflows</div>', unsafe_allow_html=True)
                 st.markdown(
-                    '<div class="card-desc">Green = customer money in &middot; Slate = supplier, utility &amp; bank payouts</div>',
+                    panel_header(
+                        "Day-of-Week x Hour-of-Day Revenue Heatmap",
+                        "Spot peak customer payment windows to align shop staffing and stock replenishment",
+                    ),
                     unsafe_allow_html=True,
                 )
-                st.plotly_chart(chart_weekly_in_out(filtered), width="stretch")
+                st.plotly_chart(chart_peak_hours_heatmap(filtered), width="stretch")
 
-        r2_left, r2_right = st.columns(2)
-        with r2_left:
+            col_t, col_d = st.columns([1.25, 1.0])
+            with col_t:
+                with st.container(border=True):
+                    st.markdown(
+                        panel_header(
+                            "Ticket Size Distribution",
+                            "Transaction count and revenue across order value brackets",
+                        ),
+                        unsafe_allow_html=True,
+                    )
+                    st.plotly_chart(chart_ticket_distribution(filtered), width="stretch")
+
+            with col_d:
+                with st.container(border=True):
+                    st.markdown(
+                        panel_header(
+                            "Payment Channel Split",
+                            "Buy Goods (Till), Paybill, Pochi la Biashara, and Direct Send Money inflows",
+                        ),
+                        unsafe_allow_html=True,
+                    )
+                    st.plotly_chart(chart_channel_donut(filtered), width="stretch")
+
+    # =========================================================================
+    # TAB 3: M-PESA FEE LEAKAGE & EXPENSE CONTROL
+    # =========================================================================
+    with tab3:
+        fee_pct_rev = (kpis["total_fees"] / kpis["gross_in"] * 100.0) if kpis["gross_in"] > 0 else 0.0
+        opt = analyze_fee_optimization(filtered)
+
+        f1, f2, f3 = st.columns(3)
+        f1.markdown(
+            kpi_card_html("Total Safaricom Fees", f"KES {kpis['total_fees']:,.0f}", f"{fee_pct_rev:.2f}% of gross revenue", "delta-amber"),
+            unsafe_allow_html=True,
+        )
+        f2.markdown(
+            kpi_card_html(
+                "Small Withdrawals (<= KES 2.5k)",
+                f"{opt['small_wd_count']} withdrawals",
+                f"KES {opt['small_wd_fees']:,.0f} in fees on KES {opt['small_wd_total']:,.0f}",
+                "delta-neg" if opt["small_wd_count"] > 5 else "delta-muted",
+            ),
+            unsafe_allow_html=True,
+        )
+        f3.markdown(
+            kpi_card_html(
+                "Est. Batching Savings",
+                f"KES {opt['potential_savings']:,.0f}",
+                "By batching petty cash into weekly sweeps",
+                "delta-pos",
+            ),
+            unsafe_allow_html=True,
+        )
+
+        st.markdown("<div style='height:14px;'></div>", unsafe_allow_html=True)
+
+        fc_left, fc_right = st.columns(2)
+        with fc_left:
             with st.container(border=True):
-                st.markdown('<div class="card-title">Peak Trading Days (Avg Daily Inflows)</div>', unsafe_allow_html=True)
                 st.markdown(
-                    '<div class="card-desc">Highest-earning weekday highlighted in green to guide stock &amp; float planning</div>',
+                    panel_header(
+                        "Fee Breakdown by Transaction Type",
+                        "Where Safaricom tariff charges accumulate across outgoing channels",
+                    ),
                     unsafe_allow_html=True,
                 )
-                st.plotly_chart(chart_weekday_trading(filtered), width="stretch")
+                fee_fig = chart_fee_breakdown(filtered)
+                if fee_fig.data:
+                    st.plotly_chart(fee_fig, width="stretch")
+                else:
+                    st.info("No M-Pesa fee charges recorded in the current selection.")
 
-        with r2_right:
+        with fc_right:
             with st.container(border=True):
-                st.markdown('<div class="card-title">Payment Channel Mix</div>', unsafe_allow_html=True)
                 st.markdown(
-                    '<div class="card-desc">Total volume across inflow channels (green) and payout categories (slate)</div>',
+                    panel_header(
+                        "Expense Breakdown by Category",
+                        "Auto-categorized outgoing cash across suppliers, utilities, rent, wages, and drawings",
+                    ),
                     unsafe_allow_html=True,
                 )
-                st.plotly_chart(chart_channel_mix(filtered), width="stretch")
+                exp_fig = chart_expense_categories(filtered)
+                if exp_fig.data:
+                    st.plotly_chart(exp_fig, width="stretch")
+                else:
+                    st.info("No outgoing expenses in the current selection.")
 
-    with tab_recon:
-        rec_left, rec_right = st.columns([1.0, 1.35])
-        with rec_left:
-            with st.container(border=True):
-                st.markdown('<div class="card-title">Balance Reconciliation Check</div>', unsafe_allow_html=True)
-                st.markdown(
-                    f'<div class="card-desc">Audits {start_date.strftime("%d %b")} – {end_date.strftime("%d %b %Y")} completed activity</div>',
-                    unsafe_allow_html=True,
-                )
-                p_in = float(period_all["Paid In"].sum())
-                p_out = float(period_all["Withdrawn"].sum())
-                calc_close = opening_bal + p_in - p_out
-                variance = closing_bal - calc_close
-                var_color = GREEN if abs(variance) < 0.01 else RED
+        with st.container(border=True):
+            st.markdown(
+                panel_header(
+                    "Fee Optimization & Keyword Rulebook",
+                    "Actionable fee leakage flags plus active keyword rules used for auto-categorization",
+                ),
+                unsafe_allow_html=True,
+            )
+            if opt["small_wd_count"] > 0:
                 st.markdown(
                     f"""
-                    <div class="recon-row"><span>Opening Float Balance</span><span class="recon-num">KES {opening_bal:,.2f}</span></div>
-                    <div class="recon-row"><span>+ Completed Paid In</span><span class="recon-num" style="color:{GREEN};">+ KES {p_in:,.2f}</span></div>
-                    <div class="recon-row"><span>- Completed Withdrawn</span><span class="recon-num" style="color:{RED};">- KES {p_out:,.2f}</span></div>
-                    <div class="recon-row"><span>= Expected Closing Balance</span><span class="recon-num">KES {calc_close:,.2f}</span></div>
-                    <div class="recon-row"><span>Statement Closing Balance</span><span class="recon-num">KES {closing_bal:,.2f}</span></div>
-                    <div class="recon-row total"><span>Reconciliation Variance</span><span class="recon-num" style="color:{var_color};">KES {variance:,.2f}</span></div>
+                    <div class="flag-card">
+                      <div class="flag-title">Batch Small Agent Withdrawals ({opt['small_wd_count']} transactions flagged)</div>
+                      <p class="flag-desc">
+                        You executed {opt['small_wd_count']} withdrawals of KES 2,500 or less, paying KES {opt['small_wd_fees']:,.0f} in fees.
+                        Consolidating into weekly lump-sum withdrawals could save an estimated KES {opt['potential_savings']:,.0f} over this period.
+                      </p>
+                    </div>
                     """,
                     unsafe_allow_html=True,
                 )
+            rules_df = pd.DataFrame([
+                {"Category": cat, "Matching Keywords": ", ".join(kws)}
+                for cat, kws in DEFAULT_CATEGORY_RULES.items()
+            ])
+            st.dataframe(rules_df, width="stretch", hide_index=True)
 
-        with rec_right:
-            with st.container(border=True):
-                failed_period = failed_df[
-                    (failed_df["Date"] >= start_date) & (failed_df["Date"] <= end_date)
-                ].copy()
-                failed_in_val = float(failed_period["Paid In"].sum())
-                st.markdown(
-                    f'<div class="card-title">Failed Transactions ({len(failed_period)} excluded)</div>',
-                    unsafe_allow_html=True,
-                )
-                st.markdown(
-                    f'<div class="card-desc">Uncompleted inflow attempts worth KES {failed_in_val:,.0f} excluded from revenue totals</div>',
-                    unsafe_allow_html=True,
-                )
-                if failed_period.empty:
-                    st.info("Zero failed transactions in this date range.")
-                else:
-                    f_disp = failed_period[
-                        ["Receipt No.", "Completion Time", "Transaction Type", "Paid In", "Withdrawn", "Transaction Status"]
-                    ].copy()
-                    f_disp["Completion Time"] = f_disp["Completion Time"].dt.strftime("%Y-%m-%d %H:%M")
-                    st.dataframe(
-                        f_disp,
-                        width="stretch",
-                        hide_index=True,
-                        column_config={
-                            "Transaction Status": "Status",
-                            "Paid In": st.column_config.NumberColumn("Paid In", format="KES %,.0f"),
-                            "Withdrawn": st.column_config.NumberColumn("Withdrawn", format="KES %,.0f"),
-                        },
-                    )
+    # =========================================================================
+    # TAB 4: CUSTOMER & SUPPLIER CRM
+    # =========================================================================
+    with tab4:
+        cust_crm, cust_stats = build_customer_crm(filtered)
+        sup_crm = build_supplier_crm(filtered)
+
+        r1, r2, r3 = st.columns(3)
+        r1.markdown(
+            kpi_card_html(
+                "Repeat Customer Revenue",
+                f"KES {cust_stats['repeat_rev']:,.0f}",
+                f"{cust_stats['repeat_pct']:.1f}% of total inflows",
+                "delta-pos",
+            ),
+            unsafe_allow_html=True,
+        )
+        r2.markdown(
+            kpi_card_html(
+                "One-Time Customer Revenue",
+                f"KES {cust_stats['onetime_rev']:,.0f}",
+                f"{100.0 - cust_stats['repeat_pct']:.1f}% of total inflows",
+                "delta-muted",
+            ),
+            unsafe_allow_html=True,
+        )
+        r3.markdown(
+            kpi_card_html(
+                "Active Repeat Buyers",
+                f"{cust_stats['repeat_count']:,}",
+                f"Out of {cust_stats.get('total_customers', 0):,} unique payers",
+                "delta-sky",
+            ),
+            unsafe_allow_html=True,
+        )
+
+        st.markdown("<div style='height:14px;'></div>", unsafe_allow_html=True)
 
         with st.container(border=True):
-            st.markdown('<div class="card-title">Large Payout Review (&gt; 1.5x Median Payout)</div>', unsafe_allow_html=True)
-            if outflows_only.empty:
-                st.info("No payouts in current filter.")
+            st.markdown(
+                panel_header(
+                    "Top Repeat Customers Leaderboard",
+                    "Highest-value returning customers ranked by total KES spent",
+                ),
+                unsafe_allow_html=True,
+            )
+            if cust_crm.empty:
+                st.info("No repeat customers found in the current selection.")
             else:
-                med_out = float(outflows_only["Withdrawn"].median())
-                threshold = med_out * 1.5
-                large_out = outflows_only[outflows_only["Withdrawn"] > threshold].sort_values(
-                    "Withdrawn", ascending=False
+                disp_cust = cust_crm.copy()
+                disp_cust["Last_Seen"] = disp_cust["Last_Seen"].dt.strftime("%Y-%m-%d")
+                st.dataframe(
+                    disp_cust,
+                    width="stretch",
+                    hide_index=True,
+                    column_config={
+                        "Counterparty": st.column_config.TextColumn("Customer", width="medium"),
+                        "Total_Spent": st.column_config.NumberColumn("Total Spent", format="KES %,.0f"),
+                        "Visits": st.column_config.NumberColumn("Visits", format="%d"),
+                        "Avg_Spend": st.column_config.NumberColumn("Avg Spend", format="KES %,.0f"),
+                        "Last_Seen": "Last Seen",
+                        "Share_Pct": st.column_config.ProgressColumn("Rev Share", min_value=0, max_value=100, format="%.1f%%"),
+                    },
                 )
-                st.markdown(
-                    f'<div class="card-desc">Median payout is KES {med_out:,.0f}. Flagging {len(large_out)} payouts above KES {threshold:,.0f} for owner sign-off.</div>',
-                    unsafe_allow_html=True,
-                )
-                if large_out.empty:
-                    st.info("No payouts exceed 1.5x the median payout.")
-                else:
-                    l_disp = large_out[
-                        ["Receipt No.", "Completion Time", "Transaction Type", "Details", "Withdrawn"]
-                    ].copy()
-                    l_disp["Completion Time"] = l_disp["Completion Time"].dt.strftime("%Y-%m-%d %H:%M")
-                    st.dataframe(
-                        l_disp,
-                        width="stretch",
-                        hide_index=True,
-                        column_config={"Withdrawn": st.column_config.NumberColumn("Amount", format="KES %,.0f")},
-                    )
 
-    with tab_ledger:
         with st.container(border=True):
-            s1, s2 = st.columns([2.4, 1.0])
-            with s1:
-                search_term = st.text_input(
-                    "Search receipt number, channel, or details",
-                    placeholder="e.g. UI1005, Paybill, Supplier...",
+            st.markdown(
+                panel_header(
+                    "Top Suppliers & Outgoing Payees",
+                    "Where outgoing business cash flows most frequently",
+                ),
+                unsafe_allow_html=True,
+            )
+            if sup_crm.empty:
+                st.info("No outgoing supplier payouts in the current selection.")
+            else:
+                disp_sup = sup_crm.head(15).copy()
+                disp_sup["Last_Paid"] = disp_sup["Last_Paid"].dt.strftime("%Y-%m-%d")
+                st.dataframe(
+                    disp_sup,
+                    width="stretch",
+                    hide_index=True,
+                    column_config={
+                        "Counterparty": st.column_config.TextColumn("Payee / Supplier", width="medium"),
+                        "Total_Paid": st.column_config.NumberColumn("Total Paid", format="KES %,.0f"),
+                        "Payout_Count": st.column_config.NumberColumn("Payouts", format="%d"),
+                        "Avg_Payout": st.column_config.NumberColumn("Avg Payout", format="KES %,.0f"),
+                        "Fees_Paid": st.column_config.NumberColumn("Fees", format="KES %,.0f"),
+                        "Last_Paid": "Last Paid",
+                        "Share_Pct": st.column_config.ProgressColumn("Outflow Share", min_value=0, max_value=100, format="%.1f%%"),
+                    },
                 )
-            with s2:
-                st.markdown("<div style='height: 27px;'></div>", unsafe_allow_html=True)
-                include_failed = st.toggle("Include Failed Rows", value=False)
 
-            ledger = (
-                raw_df[(raw_df["Date"] >= start_date) & (raw_df["Date"] <= end_date)].copy()
-                if include_failed
+    # =========================================================================
+    # TAB 5: ANOMALY RADAR, LEDGER & RECONCILIATION EXPORT
+    # =========================================================================
+    with tab5:
+        with st.container(border=True):
+            st.markdown(
+                panel_header(
+                    f"Anomaly & Leakage Radar ({len(anomalies_df)} flags detected)",
+                    "Flags duplicate payouts within 10 minutes, outflows above 2.5 SD, and after-hours cash withdrawals",
+                ),
+                unsafe_allow_html=True,
+            )
+            if anomalies_df.empty:
+                st.success("Zero suspicious payouts or anomalies detected in the selected window.")
+            else:
+                st.dataframe(
+                    anomalies_df,
+                    width="stretch",
+                    hide_index=True,
+                    column_config={
+                        "Amount (KES)": st.column_config.NumberColumn("Amount", format="KES %,.0f"),
+                        "Reason": st.column_config.TextColumn("Reason", width="large"),
+                    },
+                )
+
+        with st.container(border=True):
+            st.markdown(
+                panel_header(
+                    "Interactive Transaction Ledger",
+                    "Search receipts, counterparties, or details and export accountant-ready statements",
+                ),
+                unsafe_allow_html=True,
+            )
+            s_col, f_col = st.columns([2.5, 1.0])
+            with s_col:
+                search_q = st.text_input(
+                    "Search ledger",
+                    placeholder="Filter by receipt code (e.g. SJK...), supplier, customer, or keyword...",
+                    label_visibility="collapsed",
+                )
+            with f_col:
+                show_failed = st.toggle("Include Failed Attempts", value=False)
+
+            ledger_src = (
+                raw_df[
+                    (raw_df["Date"] >= start_date)
+                    & (raw_df["Date"] <= end_date)
+                    & (raw_df["Transaction Type"].isin(selected_types))
+                    & (raw_df["Category"].isin(selected_categories))
+                ].copy()
+                if show_failed
                 else filtered.copy()
             )
-            if search_term.strip():
-                mask = (
-                    ledger["Receipt No."].astype(str).str.contains(search_term, case=False, na=False)
-                    | ledger["Details"].astype(str).str.contains(search_term, case=False, na=False)
-                    | ledger["Transaction Type"].astype(str).str.contains(search_term, case=False, na=False)
+
+            if search_q.strip():
+                q_mask = (
+                    ledger_src["Receipt No."].astype(str).str.contains(search_q, case=False, na=False)
+                    | ledger_src["Counterparty"].astype(str).str.contains(search_q, case=False, na=False)
+                    | ledger_src["Details"].astype(str).str.contains(search_q, case=False, na=False)
+                    | ledger_src["Category"].astype(str).str.contains(search_q, case=False, na=False)
                 )
-                ledger = ledger[mask].copy()
+                ledger_src = ledger_src[q_mask].copy()
 
-            ledger = ledger.sort_values("Completion Time", ascending=False)
-            export_cols = [
-                "Receipt No.",
-                "Completion Time",
-                "Transaction Type",
-                "Details",
-                "Transaction Status",
-                "Paid In",
-                "Withdrawn",
-            ]
-            if "Balance" in ledger.columns:
-                export_cols.append("Balance")
-
-            disp = ledger[export_cols].copy()
-            disp["Completion Time"] = disp["Completion Time"].dt.strftime("%Y-%m-%d %H:%M")
+            ledger_disp = ledger_src.sort_values("Completion Time", ascending=False)[
+                [
+                    "Receipt No.",
+                    "Completion Time",
+                    "Transaction Type",
+                    "Category",
+                    "Counterparty",
+                    "Transaction Status",
+                    "Paid In",
+                    "Withdrawn",
+                    "Fee",
+                    "Balance",
+                ]
+            ].copy()
+            ledger_disp["Completion Time"] = ledger_disp["Completion Time"].dt.strftime("%Y-%m-%d %H:%M")
 
             st.dataframe(
-                disp,
+                ledger_disp,
                 width="stretch",
                 hide_index=True,
                 column_config={
-                    "Paid In": st.column_config.NumberColumn("Paid In", format="KES %,.0f"),
-                    "Withdrawn": st.column_config.NumberColumn("Withdrawn", format="KES %,.0f"),
-                    "Balance": st.column_config.NumberColumn("Balance", format="KES %,.0f"),
+                    "Transaction Status": "Status",
+                    "Paid In": st.column_config.NumberColumn("Paid In", format="KES %,.2f"),
+                    "Withdrawn": st.column_config.NumberColumn("Withdrawn", format="KES %,.2f"),
+                    "Fee": st.column_config.NumberColumn("Fee", format="KES %,.2f"),
+                    "Balance": st.column_config.NumberColumn("Balance", format="KES %,.2f"),
                 },
             )
 
-            st.download_button(
-                label=f"Export {len(disp)} Transactions (CSV)",
-                data=disp.to_csv(index=False).encode("utf-8"),
-                file_name=f"mpesa_ledger_{start_date}_{end_date}.csv",
-                mime="text/csv",
-                type="primary",
-            )
+            dl1, dl2, _ = st.columns([1.2, 1.4, 2.0])
+            with dl1:
+                st.download_button(
+                    label="Export Cleaned CSV",
+                    data=ledger_disp.to_csv(index=False).encode("utf-8"),
+                    file_name=f"mpesa_cleaned_{start_date}_{end_date}.csv",
+                    mime="text/csv",
+                    type="primary",
+                    width="stretch",
+                )
+            with dl2:
+                xlsx_bytes = export_excel_workbook(filtered, anomalies_df, kpis)
+                st.download_button(
+                    label="Export Accountant Excel (.xlsx)",
+                    data=xlsx_bytes,
+                    file_name=f"mpesa_bookkeeping_pack_{start_date}_{end_date}.xlsx",
+                    mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    width="stretch",
+                )
 
 
 if __name__ == "__main__":

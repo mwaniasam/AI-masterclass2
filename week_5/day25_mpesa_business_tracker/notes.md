@@ -2,14 +2,17 @@
 
 Course Day: Day 25 of 40  
 Track: Track B (Data Analyst)  
-Focus: End-to-End Streamlit Financial Workbench, Chronological Balance Reconciliation, Anomaly Detection, and Cloud Deployment  
-Project: M-Pesa Cash Flow & Reconciliation Workbench (Option 1)  
+Focus: Modular Streamlit Fintech Architecture (`styles.py`, `data_engine.py`, `analytics.py`, `app.py`), Dark Fintech Slate Theme, Plotly Analytics, CRM, Anomaly Detection, and Multi-Sheet Excel Export  
+Project: M-Pesa Business Tracker (Option 1)  
 
 ---
 
 ## Technical Implementation Notes
 
-- **Chronological Reconciliation (`KES 0.00` Variance):** [`data/mpesa_business_statement.csv`](data/mpesa_business_statement.csv) stores `329` chronologically ordered entries (`319` Completed, `10` Failed). Opening Float (`KES 125,000.00`) + Completed Paid In (`KES 1,676,350.00`) - Completed Withdrawn (`KES 1,249,790.00`) equals the statement Closing Balance (`KES 551,560.00`) with zero variance.
-- **Exception Auditing:** Separates `Failed` transactions (`KES 30,140` in uncompleted customer attempts) from revenue KPIs while surfacing them in the Reconciliation tab alongside payouts exceeding `1.5x` median payout (`KES 31,860+`).
-- **Executive UX:** Uses `.streamlit/config.toml` (`#00875A` / `#059669` accent on a clean `#F7F8FA` surface), a quiet single-row filter strip, 4 Stripe-style metric cards with real period momentum deltas, and 3 focused tabs (`Cash Flow & Float`, `Reconciliation & Exceptions`, `Transactions & Export`).
-- **Project Report:** See [`README.md`](README.md) for verified figures, live Streamlit URL, and SME pricing.
+- **Modular Separation:** Splits visual system ([`styles.py`](styles.py)), ingestion & demo generation ([`data_engine.py`](data_engine.py)), and cached KPI/chart/anomaly logic ([`analytics.py`](analytics.py)) cleanly from layout routing ([`app.py`](app.py)).
+- **Safaricom Tariff & Categorization Engine:** Estimates realistic tiered M-Pesa withdrawal and Paybill/Send Money fees when raw CSVs omit a `Fee` column, and maps counterparties to accounting categories via `DEFAULT_CATEGORY_RULES`.
+- **Verified 90-Day Demo Output (`562` rows, `556` Completed, `6` Failed):**
+  - Gross Inflows: `KES 1,961,232` (`+9.4%` 2nd half vs. 1st half) | Outflows: `KES 1,380,758` | M-Pesa Fees: `KES 8,411` (`0.43%` of revenue) | Net Cash Flow: `+KES 572,064`.
+  - Anomalies flagged: `8` (`5` large outflows > 2.5 SD, `2` after-hours withdrawals, `1` duplicate payout within 10 minutes).
+  - Fee optimization: `36` small withdrawals <= KES 2,500 costing `KES 1,044` (`KES 304` estimated savings when batched).
+- **Full Documentation:** See [`README.md`](README.md) and live app at [https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/).
