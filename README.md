@@ -154,11 +154,26 @@ AI-masterclass2/
 |   |   |-- cleaning_pipeline.py
 |   |   |-- notes.md
 |   |   \-- README.md
-|   \-- day27_business_kpis_and_metrics/
-|       |-- data/                                    # retail_outlet_orders.csv, kpi_summary_table.csv
-|       |-- charts/                                  # kpi_scorecard_dashboard.png
-|       |-- kpi_summary.py
-|       |-- kpi_executive_summary.html
+|   |-- day27_business_kpis_and_metrics/
+|   |   |-- data/                                    # retail_outlet_orders.csv, kpi_summary_table.csv
+|   |   |-- charts/                                  # kpi_scorecard_dashboard.png
+|   |   |-- kpi_summary.py
+|   |   |-- kpi_executive_summary.html
+|   |   |-- notes.md
+|   |   \-- README.md
+|   |-- day28_excel_integration_for_clients/
+|   |   |-- data/                                    # atieno_sales_raw.xlsx
+|   |   |-- output/                                  # atieno_report.xlsx (3 sheets + BarChart)
+|   |   |-- charts/                                  # atieno_regional_summary.png
+|   |   |-- excel_client_report.py
+|   |   |-- notes.md
+|   |   \-- README.md
+|   \-- day29_presenting_to_clients/
+|       |-- data/                                    # q3_outlet_sales.csv
+|       |-- charts/                                  # 3 presentation slide charts
+|       |-- build_presentation.py
+|       |-- client_presentation_deck.html
+|       |-- qa_prep_sheet.md
 |       |-- notes.md
 |       \-- README.md
 ```
@@ -240,3 +255,5 @@ Applied data cleaning, KPI definitions, cohort/retention analysis, Excel automat
 |:---:|:---|:---|:---|
 | 26 | [Messy Business Data](week_6/day26_messy_business_data/) | `cp1252` pipeline cleans `40` raw rows -> `34` valid (`KES 1,392,650.50`), quarantines `4` invalid & `2` duplicates, consolidates `25` county variants -> `7` | `python3 week_6/day26_messy_business_data/cleaning_pipeline.py` |
 | 27 | [Business KPIs and Metrics](week_6/day27_business_kpis_and_metrics/) | Multi-outlet `Sep–Nov` scorecard (`590` orders): Revenue `KES 791,780` (`+17.5%`), Growth `17.5%` (`-3.3 pp`), Churn `10.9%` (`+3.7 pp`), AOV `KES 3,599` (`+4.1%`) | `python3 week_6/day27_business_kpis_and_metrics/kpi_summary.py` |
+| 28 | [Excel Integration for Clients](week_6/day28_excel_integration_for_clients/) | Multi-sheet `Atieno` workbook (`260` orders) -> styled 3-sheet `.xlsx` with `BarChart`: `Nairobi` `KES 4,564,505`, `Rice 25kg` `KES 5,202,550` | `python3 week_6/day28_excel_integration_for_clients/excel_client_report.py` |
+| 29 | [Presenting to Clients](week_6/day29_presenting_to_clients/) | 5-slide Q3 deck (`1,024` orders, `KES 24.60M`) + Q&A pivot sheet: `Nakuru +46.8%`, `Kisumu -59.6%` (`Rice`/`Oil` Sep stockouts), top 2 SKUs `93%` | `python3 week_6/day29_presenting_to_clients/build_presentation.py` |

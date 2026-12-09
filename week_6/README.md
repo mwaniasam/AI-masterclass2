@@ -1,6 +1,6 @@
 # Week 6: Business Data Work
 
-Applied business data cleaning and analytics workflows from Week 6 (Track B: Data Analyst). Each day lives in its own self-contained folder with raw/cleaned datasets, 300 DPI charts, executable scripts, and decision notes.
+Applied business data cleaning, KPI design, client Excel automation, and executive presentation workflows from Week 6 (Track B: Data Analyst). Each day lives in its own self-contained folder with datasets, 300 DPI charts, executable scripts, and notes.
 
 ---
 
@@ -19,14 +19,36 @@ week_6/
 |   |-- cleaning_pipeline.py
 |   |-- notes.md
 |   \-- README.md
-\-- day27_business_kpis_and_metrics/
+|-- day27_business_kpis_and_metrics/
+|   |-- data/
+|   |   |-- retail_outlet_orders.csv
+|   |   \-- kpi_summary_table.csv
+|   |-- charts/
+|   |   \-- kpi_scorecard_dashboard.png
+|   |-- kpi_summary.py
+|   |-- kpi_executive_summary.html
+|   |-- notes.md
+|   \-- README.md
+|-- day28_excel_integration_for_clients/
+|   |-- data/
+|   |   \-- atieno_sales_raw.xlsx
+|   |-- output/
+|   |   \-- atieno_report.xlsx
+|   |-- charts/
+|   |   \-- atieno_regional_summary.png
+|   |-- excel_client_report.py
+|   |-- notes.md
+|   \-- README.md
+\-- day29_presenting_to_clients/
     |-- data/
-    |   |-- retail_outlet_orders.csv
-    |   \-- kpi_summary_table.csv
+    |   \-- q3_outlet_sales.csv
     |-- charts/
-    |   \-- kpi_scorecard_dashboard.png
-    |-- kpi_summary.py
-    |-- kpi_executive_summary.html
+    |   |-- slide3_outlet_trajectory.png
+    |   |-- slide4_kisumu_root_cause.png
+    |   \-- slide4_product_contribution.png
+    |-- build_presentation.py
+    |-- client_presentation_deck.html
+    |-- qa_prep_sheet.md
     |-- notes.md
     \-- README.md
 ```
@@ -49,6 +71,26 @@ Computes Monthly Revenue (`KES 791,780`, `+17.5% MoM`), Revenue Growth Rate (`17
 
 ```bash
 python3 week_6/day27_business_kpis_and_metrics/kpi_summary.py
+```
+
+---
+
+## Day 28: Excel Integration for Clients (Atieno Wholesale Multi-Sheet Report)
+
+Reads a multi-sheet workbook (`Nairobi` `140`, `Mombasa` `70`, `Kisumu` `50` rows = `260` orders) and produces `output/atieno_report.xlsx` with `#1F4E79` navy headers, `#,##0` KES formatting, auto-fitted column widths, frozen headers, and an embedded `openpyxl` `BarChart` (`Nairobi KES 4,564,505`, `Rice 25kg KES 5,202,550`).
+
+```bash
+python3 week_6/day28_excel_integration_for_clients/excel_client_report.py
+```
+
+---
+
+## Day 29: Presenting to Clients (5-Slide Deck & Q&A Prep)
+
+Builds a 5-slide self-contained HTML presentation (`client_presentation_deck.html`) and backup Q&A pivot sheet (`qa_prep_sheet.md`) across `1,024` Q3 orders (`KES 24,598,815`): `Nakuru` grew `+46.8%`, `Kisumu` fell `-59.6%` due to September stockouts on `Rice 25kg` (`KES -375,200`) and `Cooking Oil 5L` (`KES -293,480`), and those top 2 SKUs drive `93%` (`93.4%`) of revenue.
+
+```bash
+python3 week_6/day29_presenting_to_clients/build_presentation.py
 ```
 
 ---
