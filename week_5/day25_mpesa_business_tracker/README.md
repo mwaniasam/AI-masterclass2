@@ -1,16 +1,16 @@
 # M-Pesa Business Tracker: Savannah Fresh Mart (Till 847291)
 
-An interactive Streamlit dashboard built on a 12-week Kenyan M-Pesa Till/Paybill business statement (`301` transactions from September to November 2026). Designed for SME owners and accountants to monitor daily inflows vs. supplier payouts, rank top payment channels, track weekly net cash flow, and export filtered reconciliation statements.
+An executive cash-flow and reconciliation workbench built on a 12-week Kenyan M-Pesa Till/Paybill statement (`329` transactions from September 1 to November 24, 2026). Designed for SME owners and accountants to monitor M-Pesa float liquidity, weekly inflows vs. outflows, peak trading weekdays, payment channels, exact balance reconciliation, failed-transaction revenue at risk, and large payout sign-offs.
 
 ---
 
 ## Live Deployment & Portfolio Entry
 
-- **Project Title:** M-Pesa Business Tracker — Savannah Fresh Mart
-- **Summary:** Tracks daily M-Pesa inflows, supplier/utility withdrawals, top transaction channels, and weekly net cash flow with sidebar filters for transaction type, cash flow direction, and date window, plus drag-and-drop CSV upload for live client statements.
+- **Project Title:** M-Pesa Cash Flow & Reconciliation Workbench — Savannah Fresh Mart
+- **Summary:** Tracks M-Pesa closing float vs. a KES 50,000 buffer, period-over-period inflow momentum, weekly inflows vs. supplier/bank payouts, peak trading days, channel mix, exact opening-to-closing balance reconciliation (`KES 0.00` variance), failed-attempt revenue at risk, and searchable bookkeeper CSV exports.
 - **Live Dashboard URL:** [https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/](https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/)
 - **GitHub Folder:** [`week_5/day25_mpesa_business_tracker/`](./)
-- **Release Tag:** `week5-v1.0`
+- **Release Tag:** `week5-v1.2`
 
 ---
 
@@ -18,12 +18,12 @@ An interactive Streamlit dashboard built on a 12-week Kenyan M-Pesa Till/Paybill
 
 | Metric | Value | Notes |
 |:---|---:|:---|
-| **Total Completed Transactions** | 294 | Excluded 7 `Failed` entries from revenue totals |
-| **Total Paid In** | KES 1,517,610 | Across 242 completed inflow transactions |
-| **Total Withdrawn** | KES 1,014,358 | Across 52 supplier, utility, and float-sweep payouts |
-| **Net Cash Flow** | +KES 503,252 | Positive net cash retention over Q4 sample |
-| **Avg Inflow Ticket** | KES 6,271 | Weighted across Till, Paybill, and C2B inflows |
-| **Top Inflow Channel** | Paybill Settlement | KES 898,153 (followed by Buy Goods Till at KES 460,285) |
+| **Completed Transactions** | 319 | Excluded 10 `Failed` entries (`KES 30,140` inflow attempts) |
+| **Gross Inflows (Paid In)** | KES 1,676,350 | Across 259 completed customer receipts |
+| **Total Outflows (Withdrawn)** | KES 1,249,790 | Across 60 supplier, utility, and float-sweep payouts |
+| **Net Cash Flow** | +KES 426,560 | `25.4%` cash retention margin |
+| **Opening -> Closing Float** | KES 125,000 -> KES 551,560 | Low point `KES 88,120`; `KES 0.00` reconciliation variance |
+| **Top Inflow Channel** | Paybill Settlement | `KES 883,880` (followed by Buy Goods Till at `KES 580,780`) |
 
 ---
 
@@ -47,16 +47,6 @@ The bundled sample lives at [`data/mpesa_business_statement.csv`](data/mpesa_bus
 pip install -r requirements.txt
 streamlit run week_5/day25_mpesa_business_tracker/app.py
 ```
-
----
-
-## Deploy to Streamlit Community Cloud
-
-1. Push the repository to GitHub (including `requirements.txt`).
-2. Open [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-3. Click **New app**, select `mwaniasam/AI-masterclass2`, branch `main`, and set **Main file path** to:
-   `week_5/day25_mpesa_business_tracker/app.py`
-4. Click **Deploy** and copy the resulting `*.streamlit.app` URL back into this README.
 
 ---
 

@@ -2,14 +2,14 @@
 
 Course Day: Day 25 of 40  
 Track: Track B (Data Analyst)  
-Focus: End-to-End Streamlit Portfolio App, M-Pesa Statement Parsing, Multi-Filter Interactivity, and Cloud Deployment Prep  
-Project: M-Pesa Business Tracker (Option 1)  
+Focus: End-to-End Streamlit Financial Workbench, Chronological Balance Reconciliation, Anomaly Detection, and Cloud Deployment  
+Project: M-Pesa Cash Flow & Reconciliation Workbench (Option 1)  
 
 ---
 
 ## Technical Implementation Notes
 
-- **Status Filtering (`Transaction Status == 'Completed'`):** Raw M-Pesa exports include `Failed` or reversed transactions (`7` of `301` rows in [`data/mpesa_business_statement.csv`](data/mpesa_business_statement.csv)). Filtering strictly to `Completed` before summing `Paid In` and `Withdrawn` avoids inflating revenue.
-- **Schema Normalization ([`load_mpesa_statement`](app.py)):** Strips comma formatting from currency strings, parses timestamps, computes `Net Cash Flow = Paid In - Withdrawn`, and infers `Transaction Type` from `Details` when uploading raw Safaricom CSVs without a category column.
-- **Executive UX & Visual Storytelling:** Uses `.streamlit/config.toml` emerald theming (`#059669`), custom fintech KPI cards, one-click time window presets (`Last 7 Days`, `Last 30 Days`, `Full Period`, `Custom`), a top-bar `Upload CSV` popover, 7-day rolling inflow/outflow trendlines in Plotly, and a searchable bookkeeper export tab.
+- **Chronological Reconciliation (`KES 0.00` Variance):** [`data/mpesa_business_statement.csv`](data/mpesa_business_statement.csv) stores `329` chronologically ordered entries (`319` Completed, `10` Failed). Opening Float (`KES 125,000.00`) + Completed Paid In (`KES 1,676,350.00`) - Completed Withdrawn (`KES 1,249,790.00`) equals the statement Closing Balance (`KES 551,560.00`) with zero variance.
+- **Exception Auditing:** Separates `Failed` transactions (`KES 30,140` in uncompleted customer attempts) from revenue KPIs while surfacing them in the Reconciliation tab alongside payouts exceeding `1.5x` median payout (`KES 31,860+`).
+- **Executive UX:** Uses `.streamlit/config.toml` (`#00875A` / `#059669` accent on a clean `#F7F8FA` surface), a quiet single-row filter strip, 4 Stripe-style metric cards with real period momentum deltas, and 3 focused tabs (`Cash Flow & Float`, `Reconciliation & Exceptions`, `Transactions & Export`).
 - **Project Report:** See [`README.md`](README.md) for verified figures, live Streamlit URL, and SME pricing.
