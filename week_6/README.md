@@ -1,6 +1,6 @@
 # Week 6: Business Data Work
 
-Applied business data cleaning, KPI design, client Excel automation, and executive presentation workflows from Week 6 (Track B: Data Analyst). Each day lives in its own self-contained folder with datasets, 300 DPI charts, executable scripts, and notes.
+Applied business data cleaning, KPI design, client Excel automation, executive presentation craft, and the Week 6 end-to-end client reporting project (Track B: Data Analyst). Each day lives in its own self-contained folder with datasets, 300 DPI charts, executable scripts, and notes.
 
 ---
 
@@ -39,16 +39,34 @@ week_6/
 |   |-- excel_client_report.py
 |   |-- notes.md
 |   \-- README.md
-\-- day29_presenting_to_clients/
+|-- day29_presenting_to_clients/
+|   |-- data/
+|   |   \-- q3_outlet_sales.csv
+|   |-- charts/
+|   |   |-- slide3_outlet_trajectory.png
+|   |   |-- slide4_kisumu_root_cause.png
+|   |   \-- slide4_product_contribution.png
+|   |-- build_presentation.py
+|   |-- client_presentation_deck.html
+|   |-- qa_prep_sheet.md
+|   |-- notes.md
+|   \-- README.md
+\-- day30_business_analysis_report/                  # Tagged week6-v1.0
     |-- data/
-    |   \-- q3_outlet_sales.csv
+    |   |-- otieno_wholesale_raw.csv
+    |   \-- otieno_wholesale_clean.csv
     |-- charts/
-    |   |-- slide3_outlet_trajectory.png
-    |   |-- slide4_kisumu_root_cause.png
-    |   \-- slide4_product_contribution.png
-    |-- build_presentation.py
-    |-- client_presentation_deck.html
-    |-- qa_prep_sheet.md
+    |   |-- chart1_monthly_county_revenue.png
+    |   |-- chart2_customer_concentration.png
+    |   \-- chart3_retention_product_mix.png
+    |-- report/
+    |   |-- otieno_4page_business_report.html
+    |   \-- otieno_4page_business_report.md
+    |-- presentation/
+    |   \-- otieno_5slide_presentation.html
+    |-- output/
+    |   \-- otieno_executive_workbook.xlsx
+    |-- business_analysis_report.py
     |-- notes.md
     \-- README.md
 ```
@@ -91,6 +109,16 @@ Builds a 5-slide self-contained HTML presentation (`client_presentation_deck.htm
 
 ```bash
 python3 week_6/day29_presenting_to_clients/build_presentation.py
+```
+
+---
+
+## Day 30: Project — Business Analysis Report (Otieno Wholesale Supplies)
+
+Delivers the complete client analysis package (`week6-v1.0`, `224` raw -> `220` clean Q3 orders, **`KES 13,597,515`**): Sep vs. Aug growth `+11.4%` (`+63.2%` Jul–Sep), `75.0%` multi-month customer retention (`12/16` accounts), and `62.2%` top-3 account concentration risk, packaged into a 4-page HTML/Markdown report, 5-slide HTML deck, and 3-sheet formatted Excel workbook. Full details are in [`day30_business_analysis_report/README.md`](day30_business_analysis_report/README.md).
+
+```bash
+python3 week_6/day30_business_analysis_report/business_analysis_report.py
 ```
 
 ---

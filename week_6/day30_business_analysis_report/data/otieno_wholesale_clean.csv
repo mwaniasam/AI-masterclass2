@@ -1,0 +1,221 @@
+order_id,order_date,month,customer,county,product,quantity,unit_price,revenue_kes
+OT-8043,2026-07-01,2026-07,Karanja Supplies,Mombasa,Rice 25kg,9,3350.0,30150.0
+OT-8045,2026-07-01,2026-07,Kamau Stores,Nairobi,Maize Flour 2kg,44,135.0,5940.0
+OT-8039,2026-07-02,2026-07,Savannah Mini Mart,Nakuru,Rice 25kg,17,3350.0,56950.0
+OT-8044,2026-07-02,2026-07,Savannah Mini Mart,Nakuru,Sugar 1kg,22,145.0,3190.0
+OT-8001,2026-07-03,2026-07,Nairobi Mega Mart,Nairobi,Cooking Oil 5L,58,920.0,53360.0
+OT-8019,2026-07-04,2026-07,Nairobi Mega Mart,Nairobi,Cooking Oil 5L,32,920.0,29440.0
+OT-8007,2026-07-05,2026-07,Owino Trading,Kisumu,Sugar 1kg,30,145.0,4350.0
+OT-8051,2026-07-06,2026-07,Hassan Traders,Mombasa,Cooking Oil 5L,75,920.0,69000.0
+OT-8031,2026-07-07,2026-07,Nairobi Mega Mart,Nairobi,Cooking Oil 5L,54,920.0,49680.0
+OT-8040,2026-07-07,2026-07,Njoroge Supplies,Nakuru,Sugar 1kg,40,145.0,5800.0
+OT-8042,2026-07-07,2026-07,Kiprono Hardware & Agro,Eldoret,Cooking Oil 5L,56,920.0,51520.0
+OT-8057,2026-07-07,2026-07,Hassan Traders,Mombasa,Cooking Oil 5L,110,920.0,101200.0
+OT-8012,2026-07-08,2026-07,Kiprono Hardware & Agro,Eldoret,Cooking Oil 5L,68,920.0,62560.0
+OT-8016,2026-07-08,2026-07,Nairobi Mega Mart,Nairobi,Sugar 1kg,58,145.0,8410.0
+OT-8015,2026-07-09,2026-07,Amina Wholesale,Mombasa,Maize Flour 2kg,33,135.0,4455.0
+OT-8046,2026-07-09,2026-07,Waweru Distributors,Nairobi,Rice 25kg,19,3350.0,63650.0
+OT-8053,2026-07-09,2026-07,Muthoni Retail,Nakuru,Sugar 1kg,37,145.0,5365.0
+OT-8010,2026-07-10,2026-07,Savannah Mini Mart,Nakuru,Rice 25kg,17,3350.0,56950.0
+OT-8003,2026-07-12,2026-07,Kiprono Hardware & Agro,Eldoret,Rice 25kg,31,3350.0,103850.0
+OT-8028,2026-07-12,2026-07,Kiprono Hardware & Agro,Eldoret,Rice 25kg,72,3350.0,241200.0
+OT-8030,2026-07-12,2026-07,Baraka Stores,Nairobi,Cooking Oil 5L,13,920.0,11960.0
+OT-8038,2026-07-12,2026-07,Hassan Traders,Mombasa,Cooking Oil 5L,59,920.0,54280.0
+OT-8032,2026-07-13,2026-07,Owino Trading,Kisumu,Rice 25kg,42,3350.0,140700.0
+OT-8041,2026-07-13,2026-07,Savannah Mini Mart,Nakuru,Cooking Oil 5L,18,920.0,16560.0
+OT-8018,2026-07-14,2026-07,Kamau Stores,Nairobi,Cooking Oil 5L,30,920.0,27600.0
+OT-8020,2026-07-14,2026-07,Amina Wholesale,Mombasa,Rice 25kg,25,3350.0,83750.0
+OT-8022,2026-07-14,2026-07,Karanja Supplies,Mombasa,Sugar 1kg,18,145.0,2610.0
+OT-8024,2026-07-14,2026-07,Kiprono Hardware & Agro,Eldoret,Maize Flour 2kg,63,135.0,8505.0
+OT-8005,2026-07-15,2026-07,Savannah Mini Mart,Nakuru,Cooking Oil 5L,13,920.0,11960.0
+OT-8011,2026-07-15,2026-07,Nairobi Mega Mart,Nairobi,Cooking Oil 5L,43,920.0,39560.0
+OT-8029,2026-07-16,2026-07,Nairobi Mega Mart,Nairobi,Cooking Oil 5L,80,920.0,73600.0
+OT-8055,2026-07-16,2026-07,Njoroge Supplies,Nakuru,Rice 25kg,44,3350.0,147400.0
+OT-8059,2026-07-16,2026-07,Baraka Stores,Nairobi,Rice 25kg,19,3350.0,63650.0
+OT-8049,2026-07-17,2026-07,Karanja Supplies,Mombasa,Sugar 1kg,14,145.0,2030.0
+OT-8060,2026-07-17,2026-07,Hassan Traders,Mombasa,Sugar 1kg,96,145.0,13920.0
+OT-8023,2026-07-18,2026-07,Njoroge Supplies,Nakuru,Cooking Oil 5L,34,920.0,31280.0
+OT-8035,2026-07-18,2026-07,Ochieng Mart,Kisumu,Sugar 1kg,27,145.0,3915.0
+OT-8050,2026-07-18,2026-07,Kamau Stores,Nairobi,Maize Flour 2kg,19,135.0,2565.0
+OT-8004,2026-07-20,2026-07,Waweru Distributors,Nairobi,Rice 25kg,23,3350.0,77050.0
+OT-8026,2026-07-20,2026-07,Kamau Stores,Nairobi,Cooking Oil 5L,29,920.0,26680.0
+OT-8027,2026-07-20,2026-07,Karanja Supplies,Mombasa,Rice 25kg,19,3350.0,63650.0
+OT-8036,2026-07-20,2026-07,Amina Wholesale,Mombasa,Cooking Oil 5L,30,920.0,27600.0
+OT-8056,2026-07-21,2026-07,Nairobi Mega Mart,Nairobi,Rice 25kg,30,3350.0,100500.0
+OT-8006,2026-07-23,2026-07,Muthoni Retail,Nakuru,Maize Flour 2kg,17,135.0,2295.0
+OT-8021,2026-07-24,2026-07,Waweru Distributors,Nairobi,Cooking Oil 5L,34,920.0,31280.0
+OT-8052,2026-07-24,2026-07,Kamau Stores,Nairobi,Rice 25kg,43,3350.0,144050.0
+OT-8054,2026-07-24,2026-07,Hassan Traders,Mombasa,Rice 25kg,113,3350.0,378550.0
+OT-8034,2026-07-25,2026-07,Kiprono Hardware & Agro,Eldoret,Sugar 1kg,41,145.0,5945.0
+OT-8025,2026-07-26,2026-07,Savannah Mini Mart,Nakuru,Cooking Oil 5L,13,920.0,11960.0
+OT-8002,2026-07-27,2026-07,Waweru Distributors,Nairobi,Maize Flour 2kg,20,135.0,2700.0
+OT-8017,2026-07-27,2026-07,Savannah Mini Mart,Nakuru,Maize Flour 2kg,20,135.0,2700.0
+OT-8058,2026-07-27,2026-07,Owino Trading,Kisumu,Rice 25kg,34,3350.0,113900.0
+OT-8009,2026-07-28,2026-07,Kamau Stores,Nairobi,Rice 25kg,16,3350.0,53600.0
+OT-8014,2026-07-28,2026-07,Nairobi Mega Mart,Nairobi,Sugar 1kg,41,145.0,5945.0
+OT-8037,2026-07-28,2026-07,Karanja Supplies,Mombasa,Maize Flour 2kg,16,135.0,2160.0
+OT-8047,2026-07-28,2026-07,Amina Wholesale,Mombasa,Sugar 1kg,31,145.0,4495.0
+OT-8008,2026-07-29,2026-07,Waweru Distributors,Nairobi,Rice 25kg,24,3350.0,80400.0
+OT-8033,2026-07-29,2026-07,Savannah Mini Mart,Nakuru,Cooking Oil 5L,29,920.0,26680.0
+OT-8048,2026-07-29,2026-07,Baraka Stores,Nairobi,Cooking Oil 5L,31,920.0,28520.0
+OT-8013,2026-07-30,2026-07,Hassan Traders,Mombasa,Rice 25kg,115,3350.0,385250.0
+OT-8063,2026-08-01,2026-08,Owino Trading,Kisumu,Cooking Oil 5L,34,920.0,31280.0
+OT-8076,2026-08-01,2026-08,Nairobi Mega Mart,Nairobi,Rice 25kg,71,3350.0,237850.0
+OT-8099,2026-08-01,2026-08,Owino Trading,Kisumu,Cooking Oil 5L,35,920.0,32200.0
+OT-8098,2026-08-02,2026-08,Njoroge Supplies,Nakuru,Rice 25kg,16,3350.0,53600.0
+OT-8105,2026-08-02,2026-08,Kiptoo Traders,Eldoret,Cooking Oil 5L,13,920.0,11960.0
+OT-8111,2026-08-02,2026-08,Hassan Traders,Mombasa,Rice 25kg,93,3350.0,311550.0
+OT-8129,2026-08-03,2026-08,Hassan Traders,Mombasa,Sugar 1kg,65,145.0,9425.0
+OT-8075,2026-08-04,2026-08,Kamau Stores,Nairobi,Maize Flour 2kg,15,135.0,2025.0
+OT-8107,2026-08-04,2026-08,Waweru Distributors,Nairobi,Sugar 1kg,47,145.0,6815.0
+OT-8065,2026-08-05,2026-08,Kiptoo Traders,Eldoret,Rice 25kg,14,3350.0,46900.0
+OT-8078,2026-08-05,2026-08,Waweru Distributors,Nairobi,Maize Flour 2kg,45,135.0,6075.0
+OT-8117,2026-08-05,2026-08,Muthoni Retail,Nakuru,Rice 25kg,20,3350.0,67000.0
+OT-8068,2026-08-06,2026-08,Chebet General,Eldoret,Cooking Oil 5L,19,920.0,17480.0
+OT-8113,2026-08-06,2026-08,Baraka Stores,Nairobi,Rice 25kg,33,3350.0,110550.0
+OT-8126,2026-08-06,2026-08,Kamau Stores,Nairobi,Rice 25kg,16,3350.0,53600.0
+OT-8127,2026-08-06,2026-08,Chebet General,Eldoret,Maize Flour 2kg,13,135.0,1755.0
+OT-8067,2026-08-07,2026-08,Amina Wholesale,Mombasa,Rice 25kg,38,3350.0,127300.0
+OT-8061,2026-08-08,2026-08,Amina Wholesale,Mombasa,Rice 25kg,45,3350.0,150750.0
+OT-8082,2026-08-08,2026-08,Baraka Stores,Nairobi,Sugar 1kg,31,145.0,4495.0
+OT-8089,2026-08-08,2026-08,Baraka Stores,Nairobi,Cooking Oil 5L,9,920.0,8280.0
+OT-8115,2026-08-08,2026-08,Owino Trading,Kisumu,Sugar 1kg,34,145.0,4930.0
+OT-8124,2026-08-08,2026-08,Nairobi Mega Mart,Nairobi,Sugar 1kg,109,145.0,15805.0
+OT-8074,2026-08-09,2026-08,Hassan Traders,Mombasa,Cooking Oil 5L,98,920.0,90160.0
+OT-8119,2026-08-09,2026-08,Ochieng Mart,Kisumu,Rice 25kg,12,3350.0,40200.0
+OT-8104,2026-08-10,2026-08,Nairobi Mega Mart,Nairobi,Rice 25kg,73,3350.0,244550.0
+OT-8122,2026-08-10,2026-08,Kiptoo Traders,Eldoret,Cooking Oil 5L,12,920.0,11040.0
+OT-8070,2026-08-12,2026-08,Hassan Traders,Mombasa,Maize Flour 2kg,72,135.0,9720.0
+OT-8062,2026-08-14,2026-08,Nairobi Mega Mart,Nairobi,Rice 25kg,33,3350.0,110550.0
+OT-8100,2026-08-15,2026-08,Nairobi Mega Mart,Nairobi,Sugar 1kg,92,145.0,13340.0
+OT-8112,2026-08-15,2026-08,Hassan Traders,Mombasa,Sugar 1kg,57,145.0,8265.0
+OT-8081,2026-08-16,2026-08,Hassan Traders,Mombasa,Rice 25kg,90,3350.0,301500.0
+OT-8097,2026-08-16,2026-08,Amina Wholesale,Mombasa,Rice 25kg,38,3350.0,127300.0
+OT-8102,2026-08-16,2026-08,Ochieng Mart,Kisumu,Maize Flour 2kg,16,135.0,2160.0
+OT-8123,2026-08-16,2026-08,Muthoni Retail,Nakuru,Cooking Oil 5L,33,920.0,30360.0
+OT-8083,2026-08-17,2026-08,Muthoni Retail,Nakuru,Sugar 1kg,41,145.0,5945.0
+OT-8085,2026-08-17,2026-08,Hassan Traders,Mombasa,Maize Flour 2kg,41,135.0,5535.0
+OT-8087,2026-08-18,2026-08,Amina Wholesale,Mombasa,Rice 25kg,26,3350.0,87100.0
+OT-8091,2026-08-18,2026-08,Owino Trading,Kisumu,Cooking Oil 5L,28,920.0,25760.0
+OT-8093,2026-08-18,2026-08,Baraka Stores,Nairobi,Sugar 1kg,15,145.0,2175.0
+OT-8101,2026-08-18,2026-08,Njoroge Supplies,Nakuru,Maize Flour 2kg,19,135.0,2565.0
+OT-8088,2026-08-19,2026-08,Nairobi Mega Mart,Nairobi,Sugar 1kg,28,145.0,4060.0
+OT-8106,2026-08-19,2026-08,Muthoni Retail,Nakuru,Sugar 1kg,42,145.0,6090.0
+OT-8064,2026-08-20,2026-08,Baraka Stores,Nairobi,Maize Flour 2kg,21,135.0,2835.0
+OT-8096,2026-08-20,2026-08,Chebet General,Eldoret,Maize Flour 2kg,25,135.0,3375.0
+OT-8084,2026-08-21,2026-08,Ochieng Mart,Kisumu,Cooking Oil 5L,17,920.0,15640.0
+OT-8114,2026-08-21,2026-08,Nairobi Mega Mart,Nairobi,Rice 25kg,97,3350.0,324950.0
+OT-8072,2026-08-22,2026-08,Hassan Traders,Mombasa,Rice 25kg,39,3350.0,130650.0
+OT-8109,2026-08-22,2026-08,Amina Wholesale,Mombasa,Cooking Oil 5L,16,920.0,14720.0
+OT-8128,2026-08-22,2026-08,Kiprono Hardware & Agro,Eldoret,Sugar 1kg,81,145.0,11745.0
+OT-8071,2026-08-23,2026-08,Nairobi Mega Mart,Nairobi,Rice 25kg,78,3350.0,261300.0
+OT-8086,2026-08-23,2026-08,Hassan Traders,Mombasa,Maize Flour 2kg,36,135.0,4860.0
+OT-8095,2026-08-23,2026-08,Baraka Stores,Nairobi,Rice 25kg,31,3350.0,103850.0
+OT-8103,2026-08-23,2026-08,Hassan Traders,Mombasa,Rice 25kg,80,3350.0,268000.0
+OT-8116,2026-08-23,2026-08,Hassan Traders,Mombasa,Cooking Oil 5L,52,920.0,47840.0
+OT-8073,2026-08-24,2026-08,Kiprono Hardware & Agro,Eldoret,Rice 25kg,28,3350.0,93800.0
+OT-8130,2026-08-24,2026-08,Baraka Stores,Nairobi,Rice 25kg,13,3350.0,43550.0
+OT-8066,2026-08-25,2026-08,Kiptoo Traders,Eldoret,Cooking Oil 5L,13,920.0,11960.0
+OT-8080,2026-08-25,2026-08,Nairobi Mega Mart,Nairobi,Cooking Oil 5L,28,920.0,25760.0
+OT-8090,2026-08-25,2026-08,Kiprono Hardware & Agro,Eldoret,Cooking Oil 5L,88,920.0,80960.0
+OT-8118,2026-08-25,2026-08,Kiptoo Traders,Eldoret,Cooking Oil 5L,8,920.0,7360.0
+OT-8132,2026-08-25,2026-08,Baraka Stores,Nairobi,Maize Flour 2kg,26,135.0,3510.0
+OT-8110,2026-08-26,2026-08,Waweru Distributors,Nairobi,Sugar 1kg,43,145.0,6235.0
+OT-8125,2026-08-26,2026-08,Chebet General,Eldoret,Sugar 1kg,36,145.0,5220.0
+OT-8079,2026-08-27,2026-08,Owino Trading,Kisumu,Rice 25kg,21,3350.0,70350.0
+OT-8108,2026-08-27,2026-08,Chebet General,Eldoret,Sugar 1kg,34,145.0,4930.0
+OT-8094,2026-08-29,2026-08,Hassan Traders,Mombasa,Cooking Oil 5L,127,920.0,116840.0
+OT-8069,2026-08-30,2026-08,Kiprono Hardware & Agro,Eldoret,Rice 25kg,77,3350.0,257950.0
+OT-8077,2026-08-30,2026-08,Owino Trading,Kisumu,Maize Flour 2kg,17,135.0,2295.0
+OT-8092,2026-08-30,2026-08,Hassan Traders,Mombasa,Rice 25kg,121,3350.0,405350.0
+OT-8120,2026-08-30,2026-08,Ochieng Mart,Kisumu,Maize Flour 2kg,15,135.0,2025.0
+OT-8121,2026-08-30,2026-08,Owino Trading,Kisumu,Cooking Oil 5L,15,920.0,13800.0
+OT-8131,2026-08-30,2026-08,Kiptoo Traders,Eldoret,Rice 25kg,24,3350.0,80400.0
+OT-8206,2026-09-01,2026-09,Ochieng Mart,Kisumu,Cooking Oil 5L,42,920.0,38640.0
+OT-8158,2026-09-02,2026-09,Hassan Traders,Mombasa,Rice 25kg,104,3350.0,348400.0
+OT-8146,2026-09-03,2026-09,Waweru Distributors,Nairobi,Cooking Oil 5L,38,920.0,34960.0
+OT-8151,2026-09-03,2026-09,Wanjiku Wholesale,Kisumu,Sugar 1kg,18,145.0,2610.0
+OT-8159,2026-09-03,2026-09,Muthoni Retail,Nakuru,Maize Flour 2kg,20,135.0,2700.0
+OT-8180,2026-09-03,2026-09,Owino Trading,Kisumu,Rice 25kg,45,3350.0,150750.0
+OT-8213,2026-09-03,2026-09,Amina Wholesale,Mombasa,Cooking Oil 5L,14,920.0,12880.0
+OT-8140,2026-09-04,2026-09,Nairobi Mega Mart,Nairobi,Sugar 1kg,43,145.0,6235.0
+OT-8179,2026-09-04,2026-09,Chebet General,Eldoret,Cooking Oil 5L,32,920.0,29440.0
+OT-8193,2026-09-06,2026-09,Baraka Stores,Nairobi,Cooking Oil 5L,31,920.0,28520.0
+OT-8205,2026-09-06,2026-09,Nairobi Mega Mart,Nairobi,Maize Flour 2kg,54,135.0,7290.0
+OT-8137,2026-09-08,2026-09,Chebet General,Eldoret,Cooking Oil 5L,42,920.0,38640.0
+OT-8152,2026-09-08,2026-09,Ochieng Mart,Kisumu,Rice 25kg,17,3350.0,56950.0
+OT-8148,2026-09-09,2026-09,Nairobi Mega Mart,Nairobi,Maize Flour 2kg,51,135.0,6885.0
+OT-8175,2026-09-09,2026-09,Waweru Distributors,Nairobi,Cooking Oil 5L,50,920.0,46000.0
+OT-8217,2026-09-09,2026-09,Muthoni Retail,Nakuru,Maize Flour 2kg,28,135.0,3780.0
+OT-8220,2026-09-09,2026-09,Njoroge Supplies,Nakuru,Maize Flour 2kg,26,135.0,3510.0
+OT-8198,2026-09-10,2026-09,Nairobi Mega Mart,Nairobi,Maize Flour 2kg,33,135.0,4455.0
+OT-8214,2026-09-10,2026-09,Hassan Traders,Mombasa,Rice 25kg,95,3350.0,318250.0
+OT-8144,2026-09-11,2026-09,Baraka Stores,Nairobi,Cooking Oil 5L,11,920.0,10120.0
+OT-8168,2026-09-11,2026-09,Kamau Stores,Nairobi,Maize Flour 2kg,62,135.0,8370.0
+OT-8172,2026-09-11,2026-09,Owino Trading,Kisumu,Rice 25kg,16,3350.0,53600.0
+OT-8176,2026-09-11,2026-09,Baraka Stores,Nairobi,Sugar 1kg,31,145.0,4495.0
+OT-8177,2026-09-11,2026-09,Hassan Traders,Mombasa,Maize Flour 2kg,124,135.0,16740.0
+OT-8182,2026-09-11,2026-09,Waweru Distributors,Nairobi,Cooking Oil 5L,42,920.0,38640.0
+OT-8184,2026-09-11,2026-09,Ochieng Mart,Kisumu,Rice 25kg,13,3350.0,43550.0
+OT-8210,2026-09-11,2026-09,Muthoni Retail,Nakuru,Cooking Oil 5L,18,920.0,16560.0
+OT-8215,2026-09-11,2026-09,Kamau Stores,Nairobi,Cooking Oil 5L,15,920.0,13800.0
+OT-8139,2026-09-12,2026-09,Ochieng Mart,Kisumu,Cooking Oil 5L,24,920.0,22080.0
+OT-8141,2026-09-12,2026-09,Owino Trading,Kisumu,Cooking Oil 5L,41,920.0,37720.0
+OT-8161,2026-09-12,2026-09,Owino Trading,Kisumu,Sugar 1kg,25,145.0,3625.0
+OT-8162,2026-09-12,2026-09,Baraka Stores,Nairobi,Cooking Oil 5L,34,920.0,31280.0
+OT-8207,2026-09-12,2026-09,Owino Trading,Kisumu,Sugar 1kg,16,145.0,2320.0
+OT-8149,2026-09-13,2026-09,Baraka Stores,Nairobi,Rice 25kg,16,3350.0,53600.0
+OT-8160,2026-09-13,2026-09,Kamau Stores,Nairobi,Rice 25kg,44,3350.0,147400.0
+OT-8167,2026-09-13,2026-09,Hassan Traders,Mombasa,Cooking Oil 5L,142,920.0,130640.0
+OT-8185,2026-09-13,2026-09,Owino Trading,Kisumu,Sugar 1kg,24,145.0,3480.0
+OT-8186,2026-09-13,2026-09,Chebet General,Eldoret,Maize Flour 2kg,38,135.0,5130.0
+OT-8209,2026-09-13,2026-09,Kiprono Hardware & Agro,Eldoret,Rice 25kg,42,3350.0,140700.0
+OT-8219,2026-09-13,2026-09,Kiprono Hardware & Agro,Eldoret,Maize Flour 2kg,93,135.0,12555.0
+OT-8150,2026-09-14,2026-09,Hassan Traders,Mombasa,Rice 25kg,98,3350.0,328300.0
+OT-8153,2026-09-14,2026-09,Njoroge Supplies,Nakuru,Sugar 1kg,36,145.0,5220.0
+OT-8156,2026-09-14,2026-09,Waweru Distributors,Nairobi,Rice 25kg,24,3350.0,80400.0
+OT-8163,2026-09-14,2026-09,Waweru Distributors,Nairobi,Rice 25kg,61,3350.0,204350.0
+OT-8202,2026-09-14,2026-09,Waweru Distributors,Nairobi,Cooking Oil 5L,20,920.0,18400.0
+OT-8170,2026-09-15,2026-09,Amina Wholesale,Mombasa,Cooking Oil 5L,34,920.0,31280.0
+OT-8173,2026-09-15,2026-09,Kiprono Hardware & Agro,Eldoret,Rice 25kg,72,3350.0,241200.0
+OT-8188,2026-09-15,2026-09,Wanjiku Wholesale,Kisumu,Sugar 1kg,14,145.0,2030.0
+OT-8212,2026-09-15,2026-09,Kiprono Hardware & Agro,Eldoret,Rice 25kg,89,3350.0,298150.0
+OT-8145,2026-09-16,2026-09,Nairobi Mega Mart,Nairobi,Cooking Oil 5L,62,920.0,57040.0
+OT-8178,2026-09-16,2026-09,Amina Wholesale,Mombasa,Maize Flour 2kg,40,135.0,5400.0
+OT-8197,2026-09-16,2026-09,Chebet General,Eldoret,Sugar 1kg,31,145.0,4495.0
+OT-8200,2026-09-16,2026-09,Kiprono Hardware & Agro,Eldoret,Maize Flour 2kg,51,135.0,6885.0
+OT-8165,2026-09-17,2026-09,Amina Wholesale,Mombasa,Sugar 1kg,27,145.0,3915.0
+OT-8208,2026-09-17,2026-09,Wanjiku Wholesale,Kisumu,Maize Flour 2kg,19,135.0,2565.0
+OT-8136,2026-09-18,2026-09,Waweru Distributors,Nairobi,Maize Flour 2kg,34,135.0,4590.0
+OT-8181,2026-09-18,2026-09,Owino Trading,Kisumu,Maize Flour 2kg,46,135.0,6210.0
+OT-8216,2026-09-18,2026-09,Hassan Traders,Mombasa,Rice 25kg,89,3350.0,298150.0
+OT-8196,2026-09-19,2026-09,Amina Wholesale,Mombasa,Sugar 1kg,53,145.0,7685.0
+OT-8169,2026-09-21,2026-09,Wanjiku Wholesale,Kisumu,Sugar 1kg,25,145.0,3625.0
+OT-8171,2026-09-21,2026-09,Muthoni Retail,Nakuru,Rice 25kg,20,3350.0,67000.0
+OT-8164,2026-09-22,2026-09,Nairobi Mega Mart,Nairobi,Rice 25kg,41,3350.0,137350.0
+OT-8183,2026-09-22,2026-09,Muthoni Retail,Nakuru,Cooking Oil 5L,13,920.0,11960.0
+OT-8189,2026-09-22,2026-09,Hassan Traders,Mombasa,Sugar 1kg,41,145.0,5945.0
+OT-8191,2026-09-22,2026-09,Kiprono Hardware & Agro,Eldoret,Maize Flour 2kg,65,135.0,8775.0
+OT-8195,2026-09-22,2026-09,Hassan Traders,Mombasa,Maize Flour 2kg,142,135.0,19170.0
+OT-8204,2026-09-22,2026-09,Owino Trading,Kisumu,Rice 25kg,44,3350.0,147400.0
+OT-8211,2026-09-22,2026-09,Baraka Stores,Nairobi,Rice 25kg,30,3350.0,100500.0
+OT-8192,2026-09-23,2026-09,Hassan Traders,Mombasa,Rice 25kg,62,3350.0,207700.0
+OT-8155,2026-09-24,2026-09,Hassan Traders,Mombasa,Maize Flour 2kg,65,135.0,8775.0
+OT-8201,2026-09-24,2026-09,Chebet General,Eldoret,Maize Flour 2kg,41,135.0,5535.0
+OT-8134,2026-09-25,2026-09,Nairobi Mega Mart,Nairobi,Cooking Oil 5L,111,920.0,102120.0
+OT-8190,2026-09-25,2026-09,Ochieng Mart,Kisumu,Sugar 1kg,20,145.0,2900.0
+OT-8133,2026-09-26,2026-09,Wanjiku Wholesale,Kisumu,Maize Flour 2kg,9,135.0,1215.0
+OT-8138,2026-09-26,2026-09,Baraka Stores,Nairobi,Cooking Oil 5L,38,920.0,34960.0
+OT-8194,2026-09-26,2026-09,Kamau Stores,Nairobi,Rice 25kg,60,3350.0,201000.0
+OT-8218,2026-09-26,2026-09,Waweru Distributors,Nairobi,Rice 25kg,16,3350.0,53600.0
+OT-8174,2026-09-27,2026-09,Muthoni Retail,Nakuru,Cooking Oil 5L,18,920.0,16560.0
+OT-8187,2026-09-27,2026-09,Amina Wholesale,Mombasa,Cooking Oil 5L,27,920.0,24840.0
+OT-8203,2026-09-27,2026-09,Kiprono Hardware & Agro,Eldoret,Rice 25kg,96,3350.0,321600.0
+OT-8147,2026-09-28,2026-09,Hassan Traders,Mombasa,Cooking Oil 5L,68,920.0,62560.0
+OT-8154,2026-09-28,2026-09,Hassan Traders,Mombasa,Maize Flour 2kg,65,135.0,8775.0
+OT-8135,2026-09-29,2026-09,Owino Trading,Kisumu,Cooking Oil 5L,19,920.0,17480.0
+OT-8142,2026-09-29,2026-09,Nairobi Mega Mart,Nairobi,Cooking Oil 5L,68,920.0,62560.0
+OT-8143,2026-09-29,2026-09,Ochieng Mart,Kisumu,Rice 25kg,17,3350.0,56950.0
+OT-8157,2026-09-29,2026-09,Owino Trading,Kisumu,Rice 25kg,22,3350.0,73700.0
+OT-8166,2026-09-29,2026-09,Kiprono Hardware & Agro,Eldoret,Cooking Oil 5L,70,920.0,64400.0
+OT-8199,2026-09-30,2026-09,Kamau Stores,Nairobi,Cooking Oil 5L,48,920.0,44160.0

@@ -168,12 +168,21 @@ AI-masterclass2/
 |   |   |-- excel_client_report.py
 |   |   |-- notes.md
 |   |   \-- README.md
-|   \-- day29_presenting_to_clients/
-|       |-- data/                                    # q3_outlet_sales.csv
-|       |-- charts/                                  # 3 presentation slide charts
-|       |-- build_presentation.py
-|       |-- client_presentation_deck.html
-|       |-- qa_prep_sheet.md
+|   |-- day29_presenting_to_clients/
+|   |   |-- data/                                    # q3_outlet_sales.csv
+|   |   |-- charts/                                  # 3 presentation slide charts
+|   |   |-- build_presentation.py
+|   |   |-- client_presentation_deck.html
+|   |   |-- qa_prep_sheet.md
+|   |   |-- notes.md
+|   |   \-- README.md
+|   \-- day30_business_analysis_report/              # Tagged week6-v1.0
+|       |-- data/                                    # otieno_wholesale_raw.csv, otieno_wholesale_clean.csv
+|       |-- charts/                                  # 3 question-driven 300 DPI charts
+|       |-- report/                                  # otieno_4page_business_report.html & .md
+|       |-- presentation/                            # otieno_5slide_presentation.html
+|       |-- output/                                  # otieno_executive_workbook.xlsx
+|       |-- business_analysis_report.py
 |       |-- notes.md
 |       \-- README.md
 ```
@@ -257,3 +266,4 @@ Applied data cleaning, KPI definitions, cohort/retention analysis, Excel automat
 | 27 | [Business KPIs and Metrics](week_6/day27_business_kpis_and_metrics/) | Multi-outlet `Sep–Nov` scorecard (`590` orders): Revenue `KES 791,780` (`+17.5%`), Growth `17.5%` (`-3.3 pp`), Churn `10.9%` (`+3.7 pp`), AOV `KES 3,599` (`+4.1%`) | `python3 week_6/day27_business_kpis_and_metrics/kpi_summary.py` |
 | 28 | [Excel Integration for Clients](week_6/day28_excel_integration_for_clients/) | Multi-sheet `Atieno` workbook (`260` orders) -> styled 3-sheet `.xlsx` with `BarChart`: `Nairobi` `KES 4,564,505`, `Rice 25kg` `KES 5,202,550` | `python3 week_6/day28_excel_integration_for_clients/excel_client_report.py` |
 | 29 | [Presenting to Clients](week_6/day29_presenting_to_clients/) | 5-slide Q3 deck (`1,024` orders, `KES 24.60M`) + Q&A pivot sheet: `Nakuru +46.8%`, `Kisumu -59.6%` (`Rice`/`Oil` Sep stockouts), top 2 SKUs `93%` | `python3 week_6/day29_presenting_to_clients/build_presentation.py` |
+| 30 | [Business Analysis Report](week_6/day30_business_analysis_report/) | `Otieno` Q3 package (`week6-v1.0`, `220` clean orders, `KES 13.60M`): Sep `+11.4%`, retention `75.0%`, top-3 concentration `62.2%` | `python3 week_6/day30_business_analysis_report/business_analysis_report.py` |
