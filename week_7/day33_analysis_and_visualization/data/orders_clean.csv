@@ -1,0 +1,158 @@
+order_id,created_at,customer_phone,customer_name,course,zone,rep_referral,service_line,pages,quantity,revenue_kes,cost_kes,status,payment_method,order_date,order_month,service_category,is_return,is_funnel_leak,is_realized,gross_margin_kes,margin_pct
+INK-2044,2026-08-01 09:23:00,254733***542,Lydia Muthoni,BSc IT,Hostels,Rep_Omondi,CV Design,2,1,400.0,25.0,paid,M-Pesa,2026-08-01,2026-08,Digital Services,False,False,True,375.0,93.8
+INK-2102,2026-08-01 11:08:00,254791***902,Juja Sme Hub Ltd,External SME,Juja Square,Rep_Kariuki,Mono Duplex,180,3,270.0,96.6,paid,M-Pesa,2026-08-01,2026-08,Printing,False,False,True,173.4,64.2
+INK-2038,2026-08-01 20:56:00,254722***439,Patrick Njoroge,BSc Agric,Juja Square,Direct,Mono Duplex,144,4,360.0,128.8,paid,M-Pesa,2026-08-01,2026-08,Printing,False,False,True,231.2,64.2
+INK-2079,2026-08-02 09:30:00,254706***260,Naomi Cherono,BSc Biotech,Hostels,Direct,KRA Nil Returns,1,1,300.0,15.0,paid,M-Pesa,2026-08-02,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2024,2026-08-02 10:02:00,254726***721,Victor Kiprop,BSc Actuarial,JKUAT Main,Rep_Kariuki,A4 Lamination,6,2,160.0,28.0,paid,M-Pesa,2026-08-02,2026-08,Finishing,False,False,True,132.0,82.5
+INK-2137,2026-08-02 10:30:00,254761***032,Brenda Chelangat,BSc IT,JKUAT Main,Direct,Mono Duplex,59,1,90.0,32.2,delivered,M-Pesa,2026-08-02,2026-08,Printing,False,False,True,57.8,64.2
+INK-2065,2026-08-02 12:21:00,254704***954,Beatrice Auma,BCom,Juja Square,Direct,Mono Print,44,4,200.0,90.4,paid,M-Pesa,2026-08-02,2026-08,Printing,False,False,True,109.6,54.8
+INK-2135,2026-08-03 11:42:00,254779***030,Salome Adhiambo,Unknown,Hostels,Direct,KRA Nil Returns,1,1,300.0,15.0,paid,M-Pesa,2026-08-03,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2089,2026-08-03 14:32:00,254708***466,Diana Nyambura,BA Econ,Juja Square,Direct,Mono Print,64,4,200.0,90.4,paid,Cash,2026-08-03,2026-08,Printing,False,False,True,109.6,54.8
+INK-2013,2026-08-03 14:53:00,254701***412,Mercy Chebet,BSc IT,Hostels,Direct,Mono Duplex,120,2,180.0,64.4,paid,Cash,2026-08-03,2026-08,Printing,False,False,True,115.6,64.2
+INK-2071,2026-08-03 19:54:00,254705***157,Eric Maina,BSc IT,Gate A,Rep_Kariuki,Mono Print,60,4,200.0,90.4,paid,M-Pesa,2026-08-03,2026-08,Printing,False,False,True,109.6,54.8
+INK-2127,2026-08-03 19:58:00,254771***022,Miriam Nekesa,BSc IT,Hostels,Direct,Colour Print,44,4,400.0,152.0,paid,M-Pesa,2026-08-03,2026-08,Printing,False,False,True,248.0,62.0
+INK-2010,2026-08-04 09:06:00,254734***309,Kevin Ochieng,BSc Civil Eng,Gate C,Rep_Achieng,CV Design,2,1,400.0,25.0,paid,M-Pesa,2026-08-04,2026-08,Digital Services,False,False,True,375.0,93.8
+INK-2124,2026-08-04 11:36:00,254788***019,Noah Bett,BSc Elec Eng,Gate C,Rep_Achieng,Mono Duplex,192,6,540.0,193.2,quoted,Unpaid,2026-08-04,2026-08,Printing,False,True,False,346.8,64.2
+INK-2077,2026-08-05 10:13:00,254706***260,Naomi Cherono,BSc Biotech,Hostels,Direct,Mono Print,36,4,200.0,90.4,paid,Cash,2026-08-05,2026-08,Printing,False,False,True,109.6,54.8
+INK-2027,2026-08-05 11:15:00,254719***927,Samuel Kimani,BSc Elec Eng,Gate C,Rep_Achieng,Mono Print,75,3,150.0,67.8,paid,Cash,2026-08-05,2026-08,Printing,False,False,True,82.2,54.8
+INK-2067,2026-08-05 12:17:00,254704***954,Beatrice Auma,BCom,Juja Square,Direct,KRA Nil Returns,1,1,300.0,15.0,paid,M-Pesa,2026-08-05,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2030,2026-08-05 14:05:00,254745***130,Esther Moraa,BCom,Juja Square,Direct,Spiral Binding,36,2,160.0,24.0,paid,M-Pesa,2026-08-05,2026-08,Finishing,False,False,True,136.0,85.0
+INK-2090,2026-08-05 19:56:00,254708***466,Diana Nyambura,BA Econ,Juja Square,Direct,Spiral Binding,38,2,160.0,24.0,paid,Cash,2026-08-05,2026-08,Finishing,False,False,True,136.0,85.0
+INK-2072,2026-08-06 12:30:00,254705***157,Eric Maina,BSc IT,Gate A,Rep_Kariuki,Spiral Binding,56,2,160.0,24.0,paid,M-Pesa,2026-08-06,2026-08,Finishing,False,False,True,136.0,85.0
+INK-2005,2026-08-07 10:38:00,254723***204,Faith Wanjiku,BCom,Juja Square,Direct,Mono Print,40,5,250.0,113.0,paid,Cash,2026-08-07,2026-08,Printing,False,False,True,137.0,54.8
+INK-2154,2026-08-07 10:38:00,254723***204,Faith Wanjiku,BCom,Juja Square,Direct,Mono Print,40,-5,-250.0,0.0,paid,Cash,2026-08-07,2026-08,Printing,True,False,False,-250.0,0.0
+INK-2130,2026-08-07 12:24:00,254774***025,Oscar Barasa,BSc Mech Eng,JKUAT Main,Rep_Omondi,A4 Lamination,4,2,160.0,28.0,delivered,M-Pesa,2026-08-07,2026-08,Finishing,False,False,True,132.0,82.5
+INK-2132,2026-08-07 12:37:00,254776***027,Felix Langat,BSc Actuarial,Gate A,Rep_Kariuki,Colour Print,60,4,400.0,152.0,quoted,Unpaid,2026-08-07,2026-08,Printing,False,True,False,248.0,62.0
+INK-2015,2026-08-07 15:02:00,254701***412,Mercy Chebet,BSc IT,Hostels,Direct,A4 Lamination,4,2,160.0,28.0,paid,M-Pesa,2026-08-07,2026-08,Finishing,False,False,True,132.0,82.5
+INK-2026,2026-08-07 15:25:00,254738***824,Grace Njeri,BSc Biotech,Hostels,Direct,Spiral Binding,88,2,160.0,24.0,paid,Cash,2026-08-07,2026-08,Finishing,False,False,True,136.0,85.0
+INK-2045,2026-08-08 09:56:00,254733***542,Lydia Muthoni,BSc IT,Hostels,Rep_Omondi,Colour Print,45,3,300.0,114.0,paid,M-Pesa,2026-08-08,2026-08,Printing,False,False,True,186.0,62.0
+INK-2054,2026-08-08 10:21:00,254702***748,Cynthia Wambui,BSc CS,Gate A,Rep_Kariuki,Spiral Binding,32,2,160.0,24.0,paid,Cash,2026-08-08,2026-08,Finishing,False,False,True,136.0,85.0
+INK-2021,2026-08-08 10:24:00,254714***618,Sharon Akinyi,BA Econ,Gate A,Direct,A4 Lamination,6,2,160.0,28.0,paid,Cash,2026-08-08,2026-08,Finishing,False,False,True,132.0,82.5
+INK-2066,2026-08-08 10:34:00,254704***954,Beatrice Auma,BCom,Juja Square,Direct,Spiral Binding,86,2,160.0,24.0,paid,M-Pesa,2026-08-08,2026-08,Finishing,False,False,True,136.0,85.0
+INK-2002,2026-08-08 10:47:00,254712***101,Brian Mwangi,BSc CS,Gate A,Rep_Kariuki,CV Design,1,1,400.0,25.0,paid,M-Pesa,2026-08-08,2026-08,Digital Services,False,False,True,375.0,93.8
+INK-2117,2026-08-08 10:58:00,254781***012,Joy Atieno,BCom,Hostels,Rep_Omondi,Mono Print,88,4,200.0,90.4,paid,Cash,2026-08-08,2026-08,Printing,False,False,True,109.6,54.8
+INK-2007,2026-08-08 12:17:00,254723***204,Faith Wanjiku,BCom,Juja Square,Direct,KRA Nil Returns,1,1,300.0,15.0,paid,Cash,2026-08-08,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2061,2026-08-08 16:51:00,254703***851,Ian Kipchoge,BSc Mech Eng,JKUAT Main,Rep_Kariuki,KRA Nil Returns,1,1,300.0,15.0,paid,Cash,2026-08-08,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2034,2026-08-09 20:55:00,254711***336,Amina Hassan,BSc Nursing,JKUAT Main,Rep_Kariuki,CV Design,1,1,400.0,25.0,paid,Cash,2026-08-09,2026-08,Digital Services,False,False,True,375.0,93.8
+INK-2131,2026-08-10 12:53:00,254775***026,Doris Kendi,BSc Nursing,Hostels,Direct,A4 Lamination,5,5,400.0,70.0,paid,Cash,2026-08-10,2026-08,Finishing,False,False,True,330.0,82.5
+INK-2009,2026-08-11 11:13:00,254734***309,Kevin Ochieng,BSc Civil Eng,Gate C,Rep_Achieng,Mono Print,90,5,250.0,113.0,paid,M-Pesa,2026-08-11,2026-08,Printing,False,False,True,137.0,54.8
+INK-2133,2026-08-11 12:28:00,254777***028,Teresia Ndunge,BCom,Juja Square,Direct,KRA Nil Returns,1,1,300.0,15.0,paid,Cash,2026-08-11,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2085,2026-08-11 19:13:00,254707***363,Peter Wafula,BSc Elec Eng,JKUAT Main,Rep_Omondi,KRA Nil Returns,1,1,300.0,15.0,paid,M-Pesa,2026-08-11,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2019,2026-08-12 10:17:00,254714***618,Sharon Akinyi,BA Econ,Gate A,Direct,Mono Duplex,48,2,180.0,64.4,paid,Cash,2026-08-12,2026-08,Printing,False,False,True,115.6,64.2
+INK-2155,2026-08-12 10:17:00,254714***618,Sharon Akinyi,BA Econ,Gate A,Direct,Mono Duplex,48,-2,-180.0,0.0,paid,Cash,2026-08-12,2026-08,Printing,True,False,False,-180.0,0.0
+INK-2123,2026-08-12 15:20:00,254787***018,Janet Mwikali,Unknown,Juja Square,Direct,A4 Lamination,16,4,320.0,56.0,delivered,M-Pesa,2026-08-12,2026-08,Finishing,False,False,True,264.0,82.5
+INK-2025,2026-08-13 11:13:00,254738***824,Grace Njeri,BSc Biotech,Hostels,Direct,Mono Print,54,3,150.0,67.8,paid,M-Pesa,2026-08-13,2026-08,Printing,False,False,True,82.2,54.8
+INK-2033,2026-08-13 11:29:00,254711***336,Amina Hassan,BSc Nursing,JKUAT Main,Rep_Kariuki,Mono Duplex,212,4,360.0,128.8,paid,Cash,2026-08-13,2026-08,Printing,False,False,True,231.2,64.2
+INK-2119,2026-08-13 11:55:00,254783***014,Lucy Wangari,BA Econ,Juja Square,Direct,Mono Print,20,2,100.0,45.2,paid,Cash,2026-08-13,2026-08,Printing,False,False,True,54.8,54.8
+INK-2084,2026-08-14 15:36:00,254707***363,Peter Wafula,BSc Elec Eng,JKUAT Main,Rep_Omondi,Spiral Binding,96,2,160.0,24.0,paid,Cash,2026-08-14,2026-08,Finishing,False,False,True,136.0,85.0
+INK-2053,2026-08-15 17:28:00,254702***748,Cynthia Wambui,BSc CS,Gate A,Rep_Kariuki,Mono Print,44,4,200.0,90.4,paid,M-Pesa,2026-08-15,2026-08,Printing,False,False,True,109.6,54.8
+INK-2041,2026-08-17 14:09:00,254722***439,Patrick Njoroge,BSc Agric,Juja Square,Direct,KRA Nil Returns,1,1,300.0,15.0,paid,Cash,2026-08-17,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2039,2026-08-17 16:32:00,254722***439,Patrick Njoroge,BSc Agric,Juja Square,Direct,CV Design,1,1,400.0,25.0,paid,M-Pesa,2026-08-17,2026-08,Digital Services,False,False,True,375.0,93.8
+INK-2006,2026-08-18 10:41:00,254723***204,Faith Wanjiku,BCom,Juja Square,Direct,CV Design,2,1,400.0,25.0,paid,Cash,2026-08-18,2026-08,Digital Services,False,False,True,375.0,93.8
+INK-2028,2026-08-18 11:37:00,254719***927,Samuel Kimani,BSc Elec Eng,Gate C,Rep_Achieng,Spiral Binding,84,2,160.0,24.0,paid,Cash,2026-08-18,2026-08,Finishing,False,False,True,136.0,85.0
+INK-2126,2026-08-18 15:47:00,254770***021,Caleb Kipkemboi,BSc CS,JKUAT Main,Rep_Kariuki,CV Design,1,1,400.0,25.0,paid,Cash,2026-08-18,2026-08,Digital Services,False,False,True,375.0,93.8
+INK-2036,2026-08-18 16:49:00,254711***336,Amina Hassan,BSc Nursing,JKUAT Main,Rep_Kariuki,KRA Nil Returns,1,1,300.0,15.0,paid,M-Pesa,2026-08-18,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2004,2026-08-19 12:01:00,254712***101,Brian Mwangi,Unknown,Gate A,Rep_Kariuki,Spiral Binding,60,3,240.0,36.0,paid,M-Pesa,2026-08-19,2026-08,Finishing,False,False,True,204.0,85.0
+INK-2055,2026-08-19 14:37:00,254702***748,Cynthia Wambui,BSc CS,Gate A,Rep_Kariuki,KRA Nil Returns,1,1,300.0,15.0,paid,Cash,2026-08-19,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2083,2026-08-19 14:39:00,254707***363,Peter Wafula,BSc Elec Eng,JKUAT Main,Rep_Omondi,Mono Print,40,4,200.0,90.4,paid,Cash,2026-08-19,2026-08,Printing,False,False,True,109.6,54.8
+INK-2078,2026-08-19 16:03:00,254706***260,Naomi Cherono,Unknown,Hostels,Direct,Spiral Binding,70,2,160.0,24.0,paid,M-Pesa,2026-08-19,2026-08,Finishing,False,False,True,136.0,85.0
+INK-2020,2026-08-20 15:34:00,254714***618,Sharon Akinyi,BA Econ,Gate A,Direct,Colour Print,34,2,200.0,76.0,paid,Cash,2026-08-20,2026-08,Printing,False,False,True,124.0,62.0
+INK-2014,2026-08-20 17:23:00,254701***412,Mercy Chebet,BSc IT,Hostels,Direct,Colour Print,30,2,200.0,76.0,paid,Cash,2026-08-20,2026-08,Printing,False,False,True,124.0,62.0
+INK-2001,2026-08-21 09:47:00,254712***101,Brian Mwangi,BSc CS,Gate A,Rep_Kariuki,Mono Print,80,5,250.0,113.0,paid,M-Pesa,2026-08-21,2026-08,Printing,False,False,True,137.0,54.8
+INK-2120,2026-08-21 14:43:00,254784***015,Steve Oduor,BSc Mech Eng,JKUAT Main,Rep_Achieng,Colour Print,76,4,400.0,152.0,cancelled,Unpaid,2026-08-21,2026-08,Printing,False,True,False,248.0,62.0
+INK-2018,2026-08-21 17:10:00,254798***515,Dennis Mutua,BSc Mech Eng,Gate C,Rep_Achieng,A4 Lamination,6,2,160.0,28.0,paid,M-Pesa,2026-08-21,2026-08,Finishing,False,False,True,132.0,82.5
+INK-2023,2026-08-22 11:49:00,254726***721,Victor Kiprop,BSc Actuarial,JKUAT Main,Rep_Kariuki,Colour Print,36,2,200.0,76.0,paid,M-Pesa,2026-08-22,2026-08,Printing,False,False,True,124.0,62.0
+INK-2136,2026-08-22 11:51:00,254760***031,Kelvin Wachira,Unknown,Gate A,Rep_Kariuki,Mono Print,42,3,150.0,67.8,cancelled,Unpaid,2026-08-22,2026-08,Printing,False,True,False,82.2,54.8
+INK-2129,2026-08-22 12:25:00,254773***024,Sylvia Wairimu,BA Econ,Juja Square,Direct,A4 Lamination,9,3,240.0,42.0,paid,M-Pesa,2026-08-22,2026-08,Finishing,False,False,True,198.0,82.5
+INK-2059,2026-08-22 12:34:00,254703***851,Ian Kipchoge,BSc Mech Eng,JKUAT Main,Rep_Kariuki,Mono Print,48,4,200.0,90.4,paid,M-Pesa,2026-08-22,2026-08,Printing,False,False,True,109.6,54.8
+INK-2035,2026-08-22 15:43:00,254711***336,Amina Hassan,BSc Nursing,JKUAT Main,Rep_Kariuki,Colour Print,60,3,300.0,114.0,paid,Cash,2026-08-22,2026-08,Printing,False,False,True,186.0,62.0
+INK-2003,2026-08-22 16:34:00,254712***101,Brian Mwangi,BSc CS,Gate A,Rep_Kariuki,KRA Nil Returns,1,1,300.0,15.0,paid,M-Pesa,2026-08-22,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2128,2026-08-22 17:46:00,254772***023,Trevor Mwenda,BSc Civil Eng,Gate C,Rep_Achieng,Mono Duplex,156,4,360.0,128.8,quoted,Unpaid,2026-08-22,2026-08,Printing,False,True,False,231.2,64.2
+INK-2125,2026-08-23 12:33:00,254789***020,Hellen Nyakio,BCom,Gate A,Direct,Colour Print,20,1,100.0,38.0,paid,Cash,2026-08-23,2026-08,Printing,False,False,True,62.0,62.0
+INK-2012,2026-08-24 12:07:00,254734***309,Kevin Ochieng,BSc Civil Eng,Gate C,Rep_Achieng,Spiral Binding,117,3,240.0,36.0,paid,Cash,2026-08-24,2026-08,Finishing,False,False,True,204.0,85.0
+INK-2051,2026-08-24 15:45:00,254744***645,George Kamau,BSc Civil Eng,Gate C,Rep_Achieng,KRA Nil Returns,1,1,300.0,15.0,paid,M-Pesa,2026-08-24,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2060,2026-08-24 19:36:00,254703***851,Ian Kipchoge,BSc Mech Eng,JKUAT Main,Rep_Kariuki,Spiral Binding,90,2,160.0,24.0,paid,M-Pesa,2026-08-24,2026-08,Finishing,False,False,True,136.0,85.0
+INK-2138,2026-08-25 09:26:00,254762***033,Allan Ndegwa,BSc Civil Eng,Gate C,Rep_Achieng,CV Design,1,1,400.0,25.0,paid,Cash,2026-08-25,2026-08,Digital Services,False,False,True,375.0,93.8
+INK-2048,2026-08-25 09:42:00,254744***645,George Kamau,BSc Civil Eng,Gate C,Rep_Achieng,Mono Duplex,200,4,360.0,128.8,paid,Cash,2026-08-25,2026-08,Printing,False,False,True,231.2,64.2
+INK-2016,2026-08-25 11:05:00,254798***515,Dennis Mutua,BSc Mech Eng,Gate C,Rep_Achieng,Mono Duplex,68,2,180.0,64.4,paid,M-Pesa,2026-08-25,2026-08,Printing,False,False,True,115.6,64.2
+INK-2008,2026-08-25 16:44:00,254723***204,Faith Wanjiku,BCom,Juja Square,Direct,Spiral Binding,126,3,240.0,36.0,paid,M-Pesa,2026-08-25,2026-08,Finishing,False,False,True,204.0,85.0
+INK-2116,2026-08-26 15:24:00,254780***011,Alex Karanja,Unknown,Gate A,Direct,Colour Print,57,3,300.0,114.0,quoted,Unpaid,2026-08-26,2026-08,Printing,False,True,False,186.0,62.0
+INK-2032,2026-08-26 15:38:00,254756***233,Collins Otieno,Unknown,Gate A,Rep_Omondi,Spiral Binding,38,2,160.0,24.0,paid,M-Pesa,2026-08-26,2026-08,Finishing,False,False,True,136.0,85.0
+INK-2134,2026-08-26 17:50:00,254778***029,Martin Korir,BSc Elec Eng,Gate C,Rep_Achieng,A4 Lamination,8,4,320.0,56.0,paid,M-Pesa,2026-08-26,2026-08,Finishing,False,False,True,264.0,82.5
+INK-2118,2026-08-27 16:14:00,254782***013,Mark Rotich,BSc IT,Gate C,Rep_Achieng,Colour Print,27,3,300.0,114.0,paid,Cash,2026-08-27,2026-08,Printing,False,False,True,186.0,62.0
+INK-2017,2026-08-28 09:17:00,254798***515,Dennis Mutua,BSc Mech Eng,Gate C,Rep_Achieng,Colour Print,26,2,200.0,76.0,paid,M-Pesa,2026-08-28,2026-08,Printing,False,False,True,124.0,62.0
+INK-2031,2026-08-28 09:40:00,254756***233,Collins Otieno,BSc CS,Gate A,Rep_Omondi,Mono Print,39,3,150.0,67.8,paid,M-Pesa,2026-08-28,2026-08,Printing,False,False,True,82.2,54.8
+INK-2011,2026-08-28 11:16:00,254734***309,Kevin Ochieng,BSc Civil Eng,Gate C,Rep_Achieng,KRA Nil Returns,1,1,300.0,15.0,paid,M-Pesa,2026-08-28,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2073,2026-08-28 12:03:00,254705***157,Eric Maina,BSc IT,Gate A,Rep_Kariuki,KRA Nil Returns,1,1,300.0,15.0,paid,M-Pesa,2026-08-28,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2040,2026-08-28 15:53:00,254722***439,Patrick Njoroge,BSc Agric,Juja Square,Direct,Colour Print,48,3,300.0,114.0,paid,Cash,2026-08-28,2026-08,Printing,False,False,True,186.0,62.0
+INK-2091,2026-08-29 10:18:00,254708***466,Diana Nyambura,BA Econ,Juja Square,Direct,KRA Nil Returns,1,1,300.0,15.0,paid,Cash,2026-08-29,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2109,2026-08-29 11:43:00,254792***903,Jkuat Grad Society,Postgrad,JKUAT Main,Direct,Mono Duplex,105,3,270.0,96.6,paid,M-Pesa,2026-08-29,2026-08,Printing,False,False,True,173.4,64.2
+INK-2029,2026-08-29 14:23:00,254745***130,Esther Moraa,BCom,Juja Square,Direct,Mono Print,45,3,150.0,67.8,paid,M-Pesa,2026-08-29,2026-08,Printing,False,False,True,82.2,54.8
+INK-2043,2026-08-30 08:20:00,254733***542,Lydia Muthoni,BSc IT,Hostels,Rep_Omondi,Mono Duplex,204,4,360.0,128.8,paid,M-Pesa,2026-08-30,2026-08,Printing,False,False,True,231.2,64.2
+INK-2022,2026-08-30 15:35:00,254726***721,Victor Kiprop,BSc Actuarial,JKUAT Main,Rep_Kariuki,Mono Duplex,68,2,180.0,64.4,paid,M-Pesa,2026-08-30,2026-08,Printing,False,False,True,115.6,64.2
+INK-2095,2026-08-30 15:56:00,254790***901,Jkuat Eng Class Rep,BSc Civil Eng,JKUAT Main,Rep_Kariuki,Mono Duplex,84,3,270.0,96.6,paid,M-Pesa,2026-08-30,2026-08,Printing,False,False,True,173.4,64.2
+INK-2121,2026-08-31 08:56:00,254785***016,Ruth Chepkoech,BSc Nursing,Hostels,Direct,A4 Lamination,9,3,240.0,42.0,paid,M-Pesa,2026-08-31,2026-08,Finishing,False,False,True,198.0,82.5
+INK-2046,2026-08-31 09:46:00,254733***542,Lydia Muthoni,BSc IT,Hostels,Rep_Omondi,KRA Nil Returns,1,1,300.0,15.0,paid,M-Pesa,2026-08-31,2026-08,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2050,2026-08-31 10:34:00,254744***645,George Kamau,BSc Civil Eng,Gate C,Rep_Achieng,Colour Print,54,3,300.0,114.0,paid,M-Pesa,2026-08-31,2026-08,Printing,False,False,True,186.0,62.0
+INK-2049,2026-08-31 14:16:00,254744***645,George Kamau,BSc Civil Eng,Gate C,Rep_Achieng,CV Design,2,1,400.0,25.0,paid,Cash,2026-08-31,2026-08,Digital Services,False,False,True,375.0,93.8
+INK-2122,2026-08-31 21:02:00,254786***017,Paul Gitonga,BSc Agric,Gate A,Rep_Omondi,Mono Duplex,130,5,450.0,161.0,paid,M-Pesa,2026-08-31,2026-08,Printing,False,False,True,289.0,64.2
+INK-2056,2026-09-01 09:40:00,254702***748,Cynthia Wambui,Unknown,Gate A,Rep_Kariuki,Mono Print,36,4,200.0,90.4,paid,Cash,2026-09-01,2026-09,Printing,False,False,True,109.6,54.8
+INK-2114,2026-09-01 10:59:00,254792***903,Jkuat Grad Society,Postgrad,JKUAT Main,Direct,eCitizen Passport,9,3,1500.0,105.0,paid,M-Pesa,2026-09-01,2026-09,eCitizen & Tax,False,False,True,1395.0,93.0
+INK-2108,2026-09-02 11:57:00,254791***902,Juja Sme Hub Ltd,External SME,Juja Square,Rep_Kariuki,KRA Nil Returns,5,5,1500.0,75.0,paid,M-Pesa,2026-09-02,2026-09,eCitizen & Tax,False,False,True,1425.0,95.0
+INK-2070,2026-09-02 15:34:00,254704***954,Beatrice Auma,BCom,Juja Square,Direct,CV Design,1,1,400.0,25.0,paid,Cash,2026-09-02,2026-09,Digital Services,False,False,True,375.0,93.8
+INK-2080,2026-09-02 20:05:00,254706***260,Naomi Cherono,BSc Biotech,Hostels,Direct,Mono Print,52,4,200.0,90.4,paid,M-Pesa,2026-09-02,2026-09,Printing,False,False,True,109.6,54.8
+INK-2088,2026-09-03 08:39:00,254707***363,Peter Wafula,BSc Elec Eng,JKUAT Main,Rep_Omondi,CV Design,1,1,400.0,25.0,paid,M-Pesa,2026-09-03,2026-09,Digital Services,False,False,True,375.0,93.8
+INK-2081,2026-09-03 14:43:00,254706***260,Naomi Cherono,Unknown,Hostels,Direct,Colour Print,38,2,200.0,76.0,paid,M-Pesa,2026-09-03,2026-09,Printing,False,False,True,124.0,62.0
+INK-2148,2026-09-03 15:15:00,254752***043,Simon Ndungu,BSc Civil Eng,Gate C,Rep_Achieng,Colour Print,50,5,500.0,190.0,quoted,Unpaid,2026-09-03,2026-09,Printing,False,True,False,310.0,62.0
+INK-2105,2026-09-03 19:44:00,254791***902,Juja Sme Hub Ltd,External SME,Juja Square,Rep_Kariuki,Colour Print,280,14,1400.0,532.0,paid,Cash,2026-09-03,2026-09,Printing,False,False,True,868.0,62.0
+INK-2037,2026-09-04 11:10:00,254711***336,Amina Hassan,BSc Nursing,JKUAT Main,Rep_Kariuki,Mono Print,44,2,100.0,45.2,paid,M-Pesa,2026-09-04,2026-09,Printing,False,False,True,54.8,54.8
+INK-2097,2026-09-05 11:38:00,254790***901,Jkuat Eng Class Rep,BSc Civil Eng,JKUAT Main,Rep_Kariuki,Spiral Binding,504,18,1440.0,216.0,paid,Cash,2026-09-05,2026-09,Finishing,False,False,True,1224.0,85.0
+INK-2106,2026-09-05 14:53:00,254791***902,Juja Sme Hub Ltd,External SME,Juja Square,Rep_Kariuki,CV Design,8,4,1600.0,100.0,paid,M-Pesa,2026-09-05,2026-09,Digital Services,False,False,True,1500.0,93.8
+INK-2062,2026-09-07 09:42:00,254703***851,Ian Kipchoge,BSc Mech Eng,JKUAT Main,Rep_Kariuki,Mono Print,84,4,200.0,90.4,paid,Cash,2026-09-07,2026-09,Printing,False,False,True,109.6,54.8
+INK-2057,2026-09-08 09:02:00,254702***748,Cynthia Wambui,BSc CS,Gate A,Rep_Kariuki,Colour Print,38,2,200.0,76.0,paid,M-Pesa,2026-09-08,2026-09,Printing,False,False,True,124.0,62.0
+INK-2086,2026-09-08 11:08:00,254707***363,Peter Wafula,BSc Elec Eng,JKUAT Main,Rep_Omondi,Mono Print,68,4,200.0,90.4,paid,M-Pesa,2026-09-08,2026-09,Printing,False,False,True,109.6,54.8
+INK-2082,2026-09-08 12:56:00,254706***260,Naomi Cherono,BSc Biotech,Hostels,Direct,CV Design,1,1,400.0,25.0,paid,Cash,2026-09-08,2026-09,Digital Services,False,False,True,375.0,93.8
+INK-2068,2026-09-08 17:04:00,254704***954,Beatrice Auma,BCom,Juja Square,Direct,Mono Print,88,4,200.0,90.4,paid,Cash,2026-09-08,2026-09,Printing,False,False,True,109.6,54.8
+INK-2142,2026-09-08 19:07:00,254766***037,Gideon Omondi,BSc Elec Eng,JKUAT Main,Rep_Omondi,Mono Print,110,5,250.0,113.0,paid,M-Pesa,2026-09-08,2026-09,Printing,False,False,True,137.0,54.8
+INK-2096,2026-09-09 09:06:00,254790***901,Jkuat Eng Class Rep,BSc Civil Eng,JKUAT Main,Rep_Kariuki,Mono Duplex,1320,24,2160.0,772.8,paid,Cash,2026-09-09,2026-09,Printing,False,False,True,1387.2,64.2
+INK-2103,2026-09-09 10:28:00,254791***902,Juja Sme Hub Ltd,External SME,Juja Square,Rep_Kariuki,Mono Duplex,1320,24,2160.0,772.8,paid,Cash,2026-09-09,2026-09,Printing,False,False,True,1387.2,64.2
+INK-2058,2026-09-11 09:15:00,254702***748,Cynthia Wambui,BSc CS,Gate A,Rep_Kariuki,CV Design,2,1,400.0,25.0,paid,M-Pesa,2026-09-11,2026-09,Digital Services,False,False,True,375.0,93.8
+INK-2151,2026-09-11 14:26:00,254755***046,Phoebe Jepchumba,BSc Biotech,Juja Square,Direct,Spiral Binding,72,4,320.0,48.0,delivered,M-Pesa,2026-09-11,2026-09,Finishing,False,False,True,272.0,85.0
+INK-2063,2026-09-12 12:29:00,254703***851,Ian Kipchoge,BSc Mech Eng,JKUAT Main,Rep_Kariuki,Colour Print,38,2,200.0,76.0,paid,Cash,2026-09-12,2026-09,Printing,False,False,True,124.0,62.0
+INK-2074,2026-09-13 08:24:00,254705***157,Eric Maina,BSc IT,Gate A,Rep_Kariuki,Mono Print,64,4,200.0,90.4,paid,M-Pesa,2026-09-13,2026-09,Printing,False,False,True,109.6,54.8
+INK-2152,2026-09-13 17:37:00,254757***047,Ronald Githinji,BCom,Hostels,Rep_Omondi,Mono Print,40,5,250.0,113.0,cancelled,Unpaid,2026-09-13,2026-09,Printing,False,True,False,137.0,54.8
+INK-2052,2026-09-13 21:41:00,254744***645,George Kamau,BSc Civil Eng,Gate C,Rep_Achieng,Mono Print,38,2,100.0,45.2,paid,M-Pesa,2026-09-13,2026-09,Printing,False,False,True,54.8,54.8
+INK-2141,2026-09-14 10:51:00,254765***036,Fridah Karimi,BA Econ,Gate A,Direct,CV Design,2,1,400.0,25.0,paid,M-Pesa,2026-09-14,2026-09,Digital Services,False,False,True,375.0,93.8
+INK-2076,2026-09-14 15:46:00,254705***157,Eric Maina,BSc IT,Gate A,Rep_Kariuki,CV Design,2,1,400.0,25.0,paid,Cash,2026-09-14,2026-09,Digital Services,False,False,True,375.0,93.8
+INK-2156,2026-09-14 15:46:00,254705***157,Eric Maina,BSc IT,Gate A,Rep_Kariuki,CV Design,2,-1,-400.0,0.0,paid,Cash,2026-09-14,2026-09,Digital Services,True,False,False,-400.0,0.0
+INK-2087,2026-09-15 11:48:00,254707***363,Peter Wafula,BSc Elec Eng,JKUAT Main,Rep_Omondi,Colour Print,40,2,200.0,76.0,paid,M-Pesa,2026-09-15,2026-09,Printing,False,False,True,124.0,62.0
+INK-2092,2026-09-15 17:45:00,254708***466,Diana Nyambura,BA Econ,Juja Square,Direct,Mono Print,68,4,200.0,90.4,paid,M-Pesa,2026-09-15,2026-09,Printing,False,False,True,109.6,54.8
+INK-2145,2026-09-15 17:47:00,254769***040,Purity Mutuku,BCom,Juja Square,Direct,Spiral Binding,225,5,400.0,60.0,paid,Cash,2026-09-15,2026-09,Finishing,False,False,True,340.0,85.0
+INK-2094,2026-09-17 08:52:00,254708***466,Diana Nyambura,BA Econ,Juja Square,Direct,CV Design,2,1,400.0,25.0,paid,M-Pesa,2026-09-17,2026-09,Digital Services,False,False,True,375.0,93.8
+INK-2107,2026-09-19 14:27:00,254791***902,Juja Sme Hub Ltd,External SME,Juja Square,Rep_Kariuki,eCitizen Passport,6,3,1500.0,105.0,paid,M-Pesa,2026-09-19,2026-09,eCitizen & Tax,False,False,True,1395.0,93.0
+INK-2144,2026-09-20 16:57:00,254768***039,Daniel Macharia,BSc Actuarial,Gate C,Rep_Achieng,Colour Print,70,5,500.0,190.0,quoted,Unpaid,2026-09-20,2026-09,Printing,False,True,False,310.0,62.0
+INK-2093,2026-09-20 21:51:00,254708***466,Diana Nyambura,BA Econ,Juja Square,Direct,Colour Print,32,2,200.0,76.0,paid,M-Pesa,2026-09-20,2026-09,Printing,False,False,True,124.0,62.0
+INK-2101,2026-09-21 12:17:00,254790***901,Jkuat Eng Class Rep,BSc Civil Eng,JKUAT Main,Rep_Kariuki,KRA Nil Returns,5,5,1500.0,75.0,paid,M-Pesa,2026-09-21,2026-09,eCitizen & Tax,False,False,True,1425.0,95.0
+INK-2110,2026-09-22 09:49:00,254792***903,Jkuat Grad Society,Postgrad,JKUAT Main,Direct,Mono Duplex,1320,24,2160.0,772.8,paid,Cash,2026-09-22,2026-09,Printing,False,False,True,1387.2,64.2
+INK-2143,2026-09-22 14:35:00,254767***038,Irene Chepngetich,BSc Nursing,Hostels,Direct,Mono Duplex,232,4,360.0,128.8,paid,M-Pesa,2026-09-22,2026-09,Printing,False,False,True,231.2,64.2
+INK-2150,2026-09-23 10:13:00,254754***045,Kenedy Ruto,BSc Mech Eng,Gate A,Direct,Mono Duplex,96,4,360.0,128.8,paid,M-Pesa,2026-09-23,2026-09,Printing,False,False,True,231.2,64.2
+INK-2139,2026-09-23 11:25:00,254763***034,Monica Wanjiru,BCom,Juja Square,Direct,KRA Nil Returns,1,1,300.0,15.0,paid,Cash,2026-09-23,2026-09,eCitizen & Tax,False,False,True,285.0,95.0
+INK-2098,2026-09-23 11:43:00,254790***901,Jkuat Eng Class Rep,BSc Civil Eng,JKUAT Main,Rep_Kariuki,Colour Print,224,14,1400.0,532.0,paid,Cash,2026-09-23,2026-09,Printing,False,False,True,868.0,62.0
+INK-2104,2026-09-23 12:00:00,254791***902,Juja Sme Hub Ltd,External SME,Juja Square,Rep_Kariuki,Spiral Binding,396,18,1440.0,216.0,paid,Cash,2026-09-23,2026-09,Finishing,False,False,True,1224.0,85.0
+INK-2064,2026-09-24 09:41:00,254703***851,Ian Kipchoge,BSc Mech Eng,JKUAT Main,Rep_Kariuki,CV Design,1,1,400.0,25.0,paid,M-Pesa,2026-09-24,2026-09,Digital Services,False,False,True,375.0,93.8
+INK-2146,2026-09-25 10:40:00,254750***041,Edwin Kibet,BSc CS,Gate A,Direct,Spiral Binding,96,3,240.0,36.0,paid,Cash,2026-09-25,2026-09,Finishing,False,False,True,204.0,85.0
+INK-2042,2026-09-25 10:49:00,254722***439,Patrick Njoroge,BSc Agric,Juja Square,Direct,Mono Print,48,2,100.0,45.2,paid,Cash,2026-09-25,2026-09,Printing,False,False,True,54.8,54.8
+INK-2147,2026-09-25 14:40:00,254751***042,Winnie Akoth,BSc IT,Hostels,Rep_Omondi,CV Design,1,1,400.0,25.0,paid,Cash,2026-09-25,2026-09,Digital Services,False,False,True,375.0,93.8
+INK-2113,2026-09-26 16:56:00,254792***903,Jkuat Grad Society,Postgrad,JKUAT Main,Direct,CV Design,8,4,1600.0,100.0,paid,M-Pesa,2026-09-26,2026-09,Digital Services,False,False,True,1500.0,93.8
+INK-2157,2026-09-26 16:56:00,254792***903,Jkuat Grad Society,Postgrad,JKUAT Main,Direct,CV Design,8,-4,-1600.0,0.0,paid,M-Pesa,2026-09-26,2026-09,Digital Services,True,False,False,-1600.0,0.0
+INK-2069,2026-09-26 17:35:00,254704***954,Beatrice Auma,BCom,Juja Square,Direct,Colour Print,14,2,200.0,76.0,paid,Cash,2026-09-26,2026-09,Printing,False,False,True,124.0,62.0
+INK-2115,2026-09-26 19:51:00,254792***903,Jkuat Grad Society,Postgrad,JKUAT Main,Direct,KRA Nil Returns,5,5,1500.0,75.0,paid,M-Pesa,2026-09-26,2026-09,eCitizen & Tax,False,False,True,1425.0,95.0
+INK-2047,2026-09-27 09:48:00,254733***542,Lydia Muthoni,BSc IT,Hostels,Rep_Omondi,Mono Print,50,2,100.0,45.2,paid,Cash,2026-09-27,2026-09,Printing,False,False,True,54.8,54.8
+INK-2099,2026-09-28 11:31:00,254790***901,Jkuat Eng Class Rep,BSc Civil Eng,JKUAT Main,Rep_Kariuki,CV Design,8,4,1600.0,100.0,paid,M-Pesa,2026-09-28,2026-09,Digital Services,False,False,True,1500.0,93.8
+INK-2149,2026-09-29 14:08:00,254753***044,Agnes Nyaguthii,BA Econ,JKUAT Main,Direct,Colour Print,24,3,300.0,114.0,paid,M-Pesa,2026-09-29,2026-09,Printing,False,False,True,186.0,62.0
+INK-2153,2026-09-29 16:24:00,254758***048,Millicent Moraa,BSc Nursing,JKUAT Main,Direct,CV Design,2,1,400.0,25.0,paid,Cash,2026-09-29,2026-09,Digital Services,False,False,True,375.0,93.8
+INK-2140,2026-09-29 16:49:00,254764***035,Elias Kiptoo,BSc Mech Eng,Hostels,Rep_Omondi,Mono Print,22,2,100.0,45.2,quoted,Unpaid,2026-09-29,2026-09,Printing,False,True,False,54.8,54.8
+INK-2100,2026-09-29 17:03:00,254790***901,Jkuat Eng Class Rep,BSc Civil Eng,JKUAT Main,Rep_Kariuki,eCitizen Passport,6,3,1500.0,105.0,paid,M-Pesa,2026-09-29,2026-09,eCitizen & Tax,False,False,True,1395.0,93.0
+INK-2111,2026-09-29 17:39:00,254792***903,Jkuat Grad Society,Postgrad,JKUAT Main,Direct,Spiral Binding,432,18,1440.0,216.0,paid,Cash,2026-09-29,2026-09,Finishing,False,False,True,1224.0,85.0
+INK-2075,2026-09-30 16:29:00,254705***157,Eric Maina,BSc IT,Gate A,Rep_Kariuki,Colour Print,20,2,200.0,76.0,paid,Cash,2026-09-30,2026-09,Printing,False,False,True,124.0,62.0
+INK-2112,2026-09-30 19:55:00,254792***903,Jkuat Grad Society,Postgrad,JKUAT Main,Direct,Colour Print,112,14,1400.0,532.0,paid,Cash,2026-09-30,2026-09,Printing,False,False,True,868.0,62.0

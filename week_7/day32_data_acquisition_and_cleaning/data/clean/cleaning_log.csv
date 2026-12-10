@@ -1,0 +1,9 @@
+step,field,action,rows_affected,rationale
+1,all_columns,drop_blank_rows,5,Excel spacer rows carry zero order information.
+2,order_id,deduplicate_keep_first,5,Counter double-export duplicated identical order records.
+3,created_at,parse_mixed_timestamps,98,"Normalized ISO, UK dd/mm/yyyy, and month-name strings to ISO timestamp."
+4,course,canonicalize_and_fill_unknown,18,Mapped faculty/degree abbreviations and labeled blank courses as Unknown.
+5,service_line,canonicalize_catalog_names,157,Collapsed 29 messy variants into 8 canonical inkOS services.
+6,"status, payment_method",lowercase_status_and_map_channel,157,Unified M-Pesa/Cash variants and labeled empty quoted/cancelled channels as Unpaid.
+7,"revenue_kes, cost_kes",strip_currency_and_backfill_cost,39,Parsed KES text strings and backfilled 7 missing costs from inkOS unit-cost rules.
+8,"is_return, is_funnel_leak, is_realized",flag_instead_of_delete,14,Preserved negative reprint refunds (is_return) and quoted/cancelled quotes (is_funnel_leak) with explicit flags.

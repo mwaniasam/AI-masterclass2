@@ -187,11 +187,26 @@ AI-masterclass2/
 |       \-- README.md
 |-- week_7/
 |   |-- README.md
-|   \-- day31_scoping_inkos_project/
-|       |-- data/                                    # inkos_service_catalog.csv
-|       |-- charts/                                  # inkos_service_unit_economics.png
-|       |-- client_project_brief.md
-|       |-- scope_validator.py
+|   |-- day31_scoping_inkos_project/
+|   |   |-- data/                                    # inkos_service_catalog.csv
+|   |   |-- charts/                                  # inkos_service_unit_economics.png
+|   |   |-- client_project_brief.md
+|   |   |-- scope_validator.py
+|   |   |-- notes.md
+|   |   \-- README.md
+|   |-- day32_data_acquisition_and_cleaning/
+|   |   |-- data/                                    # raw/inkos_orders_raw.xlsx + clean/orders_clean.csv + cleaning_log.csv
+|   |   |-- charts/                                  # cleaning_audit_summary.png
+|   |   |-- generate_raw_export.py
+|   |   |-- clean.py
+|   |   |-- data_quality_note.md
+|   |   |-- notes.md
+|   |   \-- README.md
+|   \-- day33_analysis_and_visualization/
+|       |-- data/                                    # orders_clean.csv
+|       |-- output/                                  # at_risk_customers.xlsx
+|       |-- charts/                                  # 3 finding-titled 300 DPI PNGs
+|       |-- analyze_inkos.py
 |       |-- notes.md
 |       \-- README.md
 ```
@@ -286,3 +301,5 @@ Five-day end-to-end client analytics engagement (`KES 40,000` full package) anal
 | Day | Project | Key Result | Run Command |
 |:---:|:---|:---|:---|
 | 31 | [Scoping the inkOS Project](week_7/day31_scoping_inkos_project/) | `KES 40,000` brief + 5-day milestones + unit economics: `KRA` (`95.0%`), `CV` (`93.8%`), duplex win-win verified (`KES 57.80 > KES 56.80`) | `python3 week_7/day31_scoping_inkos_project/scope_validator.py` |
+| 32 | [Data Acquisition & Cleaning](week_7/day32_data_acquisition_and_cleaning/) | Audited `167` messy rows (`skiprows=2`) -> `157` clean unique orders (`143` realized, `10` funnel leaks, `4` flagged returns); `7` missing costs backfilled | `python3 week_7/day32_data_acquisition_and_cleaning/clean.py` |
+| 33 | [Analysis & Visualization](week_7/day33_analysis_and_visualization/) | `+70.8%` headline growth masks `KES 16,730` churn risk (`28` lapsed + `4` declining); Digital/Tax drives `51.4%` profit; `at_risk_customers.xlsx` exported | `python3 week_7/day33_analysis_and_visualization/analyze_inkos.py` |
