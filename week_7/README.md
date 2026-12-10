@@ -31,16 +31,41 @@ week_7/
 |   |-- data_quality_note.md
 |   |-- notes.md
 |   \-- README.md
-\-- day33_analysis_and_visualization/
-    |-- data/
-    |   \-- orders_clean.csv
-    |-- output/
-    |   \-- at_risk_customers.xlsx
-    |-- charts/
-    |   |-- finding1_lapsed_churn_risk.png
-    |   |-- finding2_service_margin_mix.png
-    |   \-- finding3_funnel_leak_and_rep_roi.png
-    |-- analyze_inkos.py
+|-- day33_analysis_and_visualization/
+|   |-- data/
+|   |   \-- orders_clean.csv
+|   |-- output/
+|   |   \-- at_risk_customers.xlsx
+|   |-- charts/
+|   |   |-- finding1_lapsed_churn_risk.png
+|   |   |-- finding2_service_margin_mix.png
+|   |   \-- finding3_funnel_leak_and_rep_roi.png
+|   |-- analyze_inkos.py
+|   |-- notes.md
+|   \-- README.md
+|-- day34_report_and_presentation/
+|   |-- data/
+|   |   \-- orders_clean.csv
+|   |-- dashboard/
+|   |   |-- .streamlit/config.toml
+|   |   \-- app.py
+|   |-- output/
+|   |   |-- 1_inkOS_Customer_Risk_Report.pdf
+|   |   |-- 2_inkOS_Findings_Deck.pdf
+|   |   |-- 2_inkOS_Findings_Deck.pptx
+|   |   |-- 4_inkOS_Data_Quality_Note.pdf
+|   |   \-- invoice_001.pdf
+|   |-- generate_client_deliverables.py
+|   |-- client_report.md
+|   |-- client_qa_prep.md
+|   |-- notes.md
+|   \-- README.md
+\-- day35_delivery_and_retrospective/
+    |-- delivery_inkos/
+    |-- assemble_delivery.py
+    |-- clean_excel_template.py
+    |-- delivery_message_and_call_plan.md
+    |-- retrospective.md
     |-- notes.md
     \-- README.md
 ```
@@ -73,6 +98,28 @@ Segments `53` realized customers (`Lapsed`, `Declining`, `Active`, `New`), uncov
 
 ```bash
 python3 week_7/day33_analysis_and_visualization/analyze_inkos.py
+```
+
+---
+
+## Day 34: Report & Presentation
+
+Builds the exact 4-page executive report [`1_inkOS_Customer_Risk_Report.pdf`](day34_report_and_presentation/output/1_inkOS_Customer_Risk_Report.pdf), 5-slide widescreen deck ([PDF](day34_report_and_presentation/output/2_inkOS_Findings_Deck.pdf) & [PPTX](day34_report_and_presentation/output/2_inkOS_Findings_Deck.pptx)), formal data quality handoff PDF, `KES 40,000` invoice, 5-question [`client_qa_prep.md`](day34_report_and_presentation/client_qa_prep.md), and the mobile-responsive interactive client dashboard ([`dashboard/app.py`](day34_report_and_presentation/dashboard/app.py)).
+
+```bash
+python3 week_7/day34_report_and_presentation/generate_client_deliverables.py
+streamlit run week_7/day34_report_and_presentation/dashboard/app.py
+```
+
+---
+
+## Day 35: Delivery & Retrospective
+
+Assembles and validates the 6-file client package inside `delivery_inkos/`, provides the finding-first delivery email, 30-minute walkthrough script, and 48-hour feedback template in [`delivery_message_and_call_plan.md`](day35_delivery_and_retrospective/delivery_message_and_call_plan.md), logs hours variance (`16.0h` estimated vs. `20.5h` actual -> `30–40%` quote buffer) in [`retrospective.md`](day35_delivery_and_retrospective/retrospective.md), and turns the audit workflow into reusable pre-quote template [`clean_excel_template.py`](day35_delivery_and_retrospective/clean_excel_template.py).
+
+```bash
+python3 week_7/day35_delivery_and_retrospective/assemble_delivery.py
+python3 week_7/day35_delivery_and_retrospective/clean_excel_template.py
 ```
 
 ---

@@ -202,11 +202,28 @@ AI-masterclass2/
 |   |   |-- data_quality_note.md
 |   |   |-- notes.md
 |   |   \-- README.md
-|   \-- day33_analysis_and_visualization/
-|       |-- data/                                    # orders_clean.csv
-|       |-- output/                                  # at_risk_customers.xlsx
-|       |-- charts/                                  # 3 finding-titled 300 DPI PNGs
-|       |-- analyze_inkos.py
+|   |-- day33_analysis_and_visualization/
+|   |   |-- data/                                    # orders_clean.csv
+|   |   |-- output/                                  # at_risk_customers.xlsx
+|   |   |-- charts/                                  # 3 finding-titled 300 DPI PNGs
+|   |   |-- analyze_inkos.py
+|   |   |-- notes.md
+|   |   \-- README.md
+|   |-- day34_report_and_presentation/
+|   |   |-- data/                                    # orders_clean.csv
+|   |   |-- dashboard/                               # Mobile-responsive Streamlit client app
+|   |   |-- output/                                  # 4-page Report PDF, 5-slide Deck PDF/PPTX, DQ PDF, Invoice PDF
+|   |   |-- generate_client_deliverables.py
+|   |   |-- client_report.md
+|   |   |-- client_qa_prep.md
+|   |   |-- notes.md
+|   |   \-- README.md
+|   \-- day35_delivery_and_retrospective/
+|       |-- delivery_inkos/                          # Assembled 6-file client package
+|       |-- assemble_delivery.py
+|       |-- clean_excel_template.py
+|       |-- delivery_message_and_call_plan.md
+|       |-- retrospective.md
 |       |-- notes.md
 |       \-- README.md
 ```
@@ -303,3 +320,5 @@ Five-day end-to-end client analytics engagement (`KES 40,000` full package) anal
 | 31 | [Scoping the inkOS Project](week_7/day31_scoping_inkos_project/) | `KES 40,000` brief + 5-day milestones + unit economics: `KRA` (`95.0%`), `CV` (`93.8%`), duplex win-win verified (`KES 57.80 > KES 56.80`) | `python3 week_7/day31_scoping_inkos_project/scope_validator.py` |
 | 32 | [Data Acquisition & Cleaning](week_7/day32_data_acquisition_and_cleaning/) | Audited `167` messy rows (`skiprows=2`) -> `157` clean unique orders (`143` realized, `10` funnel leaks, `4` flagged returns); `7` missing costs backfilled | `python3 week_7/day32_data_acquisition_and_cleaning/clean.py` |
 | 33 | [Analysis & Visualization](week_7/day33_analysis_and_visualization/) | `+70.8%` headline growth masks `KES 16,730` churn risk (`28` lapsed + `4` declining); Digital/Tax drives `51.4%` profit; `at_risk_customers.xlsx` exported | `python3 week_7/day33_analysis_and_visualization/analyze_inkos.py` |
+| 34 | [Report & Presentation](week_7/day34_report_and_presentation/) | 4-page PDF report + 5-slide PDF/PPTX deck + `KES 40,000` invoice + Q&A prep + mobile-ready Streamlit explorer (`5` charts) | `python3 week_7/day34_report_and_presentation/generate_client_deliverables.py` |
+| 35 | [Delivery & Retrospective](week_7/day35_delivery_and_retrospective/) | Assembled 6-file `delivery_inkos/` package + walkthrough script + `16.0h vs 20.5h` retro + reusable `clean_excel_template.py` | `python3 week_7/day35_delivery_and_retrospective/assemble_delivery.py` |

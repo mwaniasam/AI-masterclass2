@@ -1,0 +1,7 @@
+inklessHQ Juja (inkOS) - Interactive Client Analytics Dashboard
+==============================================================
+Streamlit Entry Point : week_7/day34_report_and_presentation/dashboard/app.py
+Local Run Command     : streamlit run week_7/day34_report_and_presentation/dashboard/app.py
+Cloud Deploy Status   : Pending Streamlit Community Cloud app link assignment
+Deployed URL Slot     : https://<your-inkos-app>.streamlit.app/
+Verification          : Tested mobile breakpoints (<=768px) and AppTest (0 errors).
