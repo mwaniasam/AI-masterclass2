@@ -1,0 +1,9 @@
+service_code,service_name,category,customer_price_kes,true_cost_kes,gross_margin_kes,margin_pct
+print_mono_standard,Mono Print (10p Single),Printing,50.0,22.6,27.4,54.8
+print_mono_duplex_20p,"Mono Duplex (20p, -10%)",Printing,90.0,32.2,57.8,64.2
+print_colour_standard,Colour Print (10p),Printing,100.0,38.0,62.0,62.0
+binding_spiral_50,Spiral Binding (<=50p),Finishing,80.0,12.0,68.0,85.0
+lamination_a4,A4 Lamination,Finishing,80.0,14.0,66.0,82.5
+cv_1page,CV Design (1 Page),Digital Services,400.0,25.0,375.0,93.8
+kra_returns,KRA Nil Returns,eCitizen & Tax,300.0,15.0,285.0,95.0
+ecitizen_passport,eCitizen Passport App,eCitizen & Tax,500.0,35.0,465.0,93.0

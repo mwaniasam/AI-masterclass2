@@ -185,6 +185,15 @@ AI-masterclass2/
 |       |-- business_analysis_report.py
 |       |-- notes.md
 |       \-- README.md
+|-- week_7/
+|   |-- README.md
+|   \-- day31_scoping_inkos_project/
+|       |-- data/                                    # inkos_service_catalog.csv
+|       |-- charts/                                  # inkos_service_unit_economics.png
+|       |-- client_project_brief.md
+|       |-- scope_validator.py
+|       |-- notes.md
+|       \-- README.md
 ```
 
 ---
@@ -267,3 +276,13 @@ Applied data cleaning, KPI definitions, cohort/retention analysis, Excel automat
 | 28 | [Excel Integration for Clients](week_6/day28_excel_integration_for_clients/) | Multi-sheet `Atieno` workbook (`260` orders) -> styled 3-sheet `.xlsx` with `BarChart`: `Nairobi` `KES 4,564,505`, `Rice 25kg` `KES 5,202,550` | `python3 week_6/day28_excel_integration_for_clients/excel_client_report.py` |
 | 29 | [Presenting to Clients](week_6/day29_presenting_to_clients/) | 5-slide Q3 deck (`1,024` orders, `KES 24.60M`) + Q&A pivot sheet: `Nakuru +46.8%`, `Kisumu -59.6%` (`Rice`/`Oil` Sep stockouts), top 2 SKUs `93%` | `python3 week_6/day29_presenting_to_clients/build_presentation.py` |
 | 30 | [Business Analysis Report](week_6/day30_business_analysis_report/) | `Otieno` Q3 package (`week6-v1.0`, `220` clean orders, `KES 13.60M`): Sep `+11.4%`, retention `75.0%`, top-3 concentration `62.2%` | `python3 week_6/day30_business_analysis_report/business_analysis_report.py` |
+
+---
+
+## Week 7: Client Project (inklessHQ Juja — `inkOS`)
+
+Five-day end-to-end client analytics engagement (`KES 40,000` full package) analyzing print margins, quote-to-paid funnel leaks, rep referrals, and customer churn on the `inkOS` Print MIS domain. Full details are in [`week_7/README.md`](week_7/README.md).
+
+| Day | Project | Key Result | Run Command |
+|:---:|:---|:---|:---|
+| 31 | [Scoping the inkOS Project](week_7/day31_scoping_inkos_project/) | `KES 40,000` brief + 5-day milestones + unit economics: `KRA` (`95.0%`), `CV` (`93.8%`), duplex win-win verified (`KES 57.80 > KES 56.80`) | `python3 week_7/day31_scoping_inkos_project/scope_validator.py` |
