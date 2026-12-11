@@ -1,0 +1,4 @@
+vertical,budget_min_kes,budget_max_kes,turnaround_days,core_data_source,primary_buyer
+Wholesale & Distribution,15000,45000,5,"Excel order books, SQLite/POS logs",Sales Manager / Director
+Retail & SME Service Hubs,15000,45000,5,"M-Pesa statements, WhatsApp/counter logs",Founder / Ops Lead
+"NGOs, SACCOs & Schools",20000,50000,5,"Field CSVs, attendance & member exports",Program Lead / Principal

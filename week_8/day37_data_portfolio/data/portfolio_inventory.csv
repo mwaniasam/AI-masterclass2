@@ -1,0 +1,7 @@
+project_name,vertical,lead_pick,has_readme,has_visuals,has_sample_output,has_live_link,score_out_of_4,headline_outcome
+M-Pesa Business Tracker (W5),Retail & SME Treasury,True,True,True,True,True,4,"KES 1.96M inflows, KES 8,411 fee leakage audit, 8 anomalies flagged"
+inkOS Client Engagement (W7),Campus Print & Digital SME,True,True,True,True,False,3,"KES 16,730/mo churn risk sized across 32 accounts + 51.4% profit mix"
+Otieno Wholesale Report (W6),Wholesale & Distribution,True,True,True,True,False,3,KES 13.60M Q3 revenue audited; 62.2% top-3 concentration + Excel workbook
+Atieno Multi-Sheet Excel (W6),Wholesale & Distribution,False,True,True,True,False,3,Automated 3-county openpyxl workbook with embedded BarChart
+Nakuru School Portal (W5),Education / Institutions,False,True,False,True,False,2,Multi-class Streamlit attendance tracker (89.6% Term 3 mean)
+Kisumu Fish SQL Pipeline (W4),Fisheries & Retail SQL,False,True,True,False,False,2,Normalized SQLite reporting pipeline & executive summary

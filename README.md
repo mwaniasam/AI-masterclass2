@@ -226,6 +226,22 @@ AI-masterclass2/
 |       |-- retrospective.md
 |       |-- notes.md
 |       \-- README.md
+\-- week_8/
+    |-- README.md
+    |-- day36_service_positioning/
+    |   |-- data/                                    # target_industries.csv
+    |   |-- charts/                                  # target_market_positioning_matrix.png
+    |   |-- service_positioning.md
+    |   |-- positioning_validator.py
+    |   |-- notes.md
+    |   \-- README.md
+    \-- day37_data_portfolio/
+        |-- data/                                    # portfolio_inventory.csv
+        |-- charts/                                  # portfolio_readiness_scorecard.png
+        |-- portfolio_audit.py
+        |-- portfolio_showcase.md
+        |-- notes.md
+        \-- README.md
 ```
 
 ---
@@ -322,3 +338,14 @@ Five-day end-to-end client analytics engagement (`KES 40,000` full package) anal
 | 33 | [Analysis & Visualization](week_7/day33_analysis_and_visualization/) | `+70.8%` headline growth masks `KES 16,730` churn risk (`28` lapsed + `4` declining); Digital/Tax drives `51.4%` profit; `at_risk_customers.xlsx` exported | `python3 week_7/day33_analysis_and_visualization/analyze_inkos.py` |
 | 34 | [Report & Presentation](week_7/day34_report_and_presentation/) | 4-page PDF report + 5-slide PDF/PPTX deck + `KES 40,000` invoice + Q&A prep + mobile-ready Streamlit explorer (`5` charts) | `python3 week_7/day34_report_and_presentation/generate_client_deliverables.py` |
 | 35 | [Delivery & Retrospective](week_7/day35_delivery_and_retrospective/) | Assembled 6-file `delivery_inkos/` package + walkthrough script + `16.0h vs 20.5h` retro + reusable `clean_excel_template.py` | `python3 week_7/day35_delivery_and_retrospective/assemble_delivery.py` |
+
+---
+
+## Week 8: Launch Your Data Analysis Service
+
+Commercial positioning, client-ready portfolio curation, pricing tiers, outreach templates, and final launch (`Days 36–40`). Full details are in [`week_8/README.md`](week_8/README.md).
+
+| Day | Project | Key Result | Run Command |
+|:---:|:---|:---|:---|
+| 36 | [Your Service Positioning](week_8/day36_service_positioning/) | Honest scope boundary + Kenya SME/distributor positioning (`KES 15K–50K`, 5d turnaround) + verified proof assets | `python3 week_8/day36_service_positioning/positioning_validator.py` |
+| 37 | [Building Your Data Portfolio](week_8/day37_data_portfolio/) | Audited `6` repo projects (`M-Pesa Tracker 4/4`, `inkOS 3/4`, `Otieno 3/4`) + outcome showcase & GitHub/LinkedIn/Upwork copy | `python3 week_8/day37_data_portfolio/portfolio_audit.py` |
