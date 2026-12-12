@@ -18,13 +18,22 @@ week_8/
 |   |-- positioning_validator.py
 |   |-- notes.md
 |   \-- README.md
-\-- day37_data_portfolio/
+|-- day37_data_portfolio/
+|   |-- data/
+|   |   \-- portfolio_inventory.csv
+|   |-- charts/
+|   |   \-- portfolio_readiness_scorecard.png
+|   |-- portfolio_audit.py
+|   |-- portfolio_showcase.md
+|   |-- notes.md
+|   \-- README.md
+\-- day38_pricing_data_work/
     |-- data/
-    |   \-- portfolio_inventory.csv
+    |   \-- service_menu_3x3.csv
     |-- charts/
-    |   \-- portfolio_readiness_scorecard.png
-    |-- portfolio_audit.py
-    |-- portfolio_showcase.md
+    |   \-- pricing_tiers_comparison.png
+    |-- pricing_calculator.py
+    |-- service_menu.md
     |-- notes.md
     \-- README.md
 ```
@@ -47,6 +56,16 @@ Audits `6` repository projects (`Week 4–Week 7`) on disk, scores business evid
 
 ```bash
 python3 week_8/day37_data_portfolio/portfolio_audit.py
+```
+
+---
+
+## Day 38: Pricing Data Work
+
+Constructs a `3`-offering by `3`-tier (`9`-package) service menu (`KES 10K–45K`, `KES 12K/mo` retainer) aligned against `https://www.mwaaniasam.com/consulting/` (`Tier 01–02`, `129.5 KES/USD`), pairs a no-hedging quote script and four instant qualification answers in [`service_menu.md`](day38_pricing_data_work/service_menu.md), and validates effective hourly margins inside [`pricing_calculator.py`](day38_pricing_data_work/pricing_calculator.py).
+
+```bash
+python3 week_8/day38_pricing_data_work/pricing_calculator.py
 ```
 
 ---

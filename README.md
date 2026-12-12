@@ -235,11 +235,18 @@ AI-masterclass2/
     |   |-- positioning_validator.py
     |   |-- notes.md
     |   \-- README.md
-    \-- day37_data_portfolio/
-        |-- data/                                    # portfolio_inventory.csv
-        |-- charts/                                  # portfolio_readiness_scorecard.png
-        |-- portfolio_audit.py
-        |-- portfolio_showcase.md
+    |-- day37_data_portfolio/
+    |   |-- data/                                    # portfolio_inventory.csv
+    |   |-- charts/                                  # portfolio_readiness_scorecard.png
+    |   |-- portfolio_audit.py
+    |   |-- portfolio_showcase.md
+    |   |-- notes.md
+    |   \-- README.md
+    \-- day38_pricing_data_work/
+        |-- data/                                    # service_menu_3x3.csv
+        |-- charts/                                  # pricing_tiers_comparison.png
+        |-- pricing_calculator.py
+        |-- service_menu.md
         |-- notes.md
         \-- README.md
 ```
@@ -349,3 +356,4 @@ Commercial positioning, client-ready portfolio curation, pricing tiers, outreach
 |:---:|:---|:---|:---|
 | 36 | [Your Service Positioning](week_8/day36_service_positioning/) | Honest scope boundary + Kenya SME/distributor positioning (`KES 15K–50K`, 5d turnaround) + verified proof assets | `python3 week_8/day36_service_positioning/positioning_validator.py` |
 | 37 | [Building Your Data Portfolio](week_8/day37_data_portfolio/) | Audited `6` repo projects (`M-Pesa Tracker 4/4`, `inkOS 3/4`, `Otieno 3/4`) + outcome showcase & GitHub/LinkedIn/Upwork copy | `python3 week_8/day37_data_portfolio/portfolio_audit.py` |
+| 38 | [Pricing Data Work](week_8/day38_pricing_data_work/) | `3x3` service menu (`KES 10K–45K`, `KES 12K/mo` retainer) aligned to `mwaaniasam.com/consulting` + quote engine & scripts | `python3 week_8/day38_pricing_data_work/pricing_calculator.py` |

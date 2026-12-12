@@ -1,0 +1,10 @@
+offering,tier,kes_price,usd_ref,turnaround_days,est_hours,deliverables,effective_kes_per_hr
+1. Data Cleaning & Audit,Basic,10000,100,2,4.0,Clean CSV + audit counts (no analysis or charts),2500
+1. Data Cleaning & Audit,Standard,18000,150,3,6.5,Reusable Python clean.py + Data Quality PDF + 1 revision,2769
+1. Data Cleaning & Audit,Premium,28000,250,4,9.5,Multi-sheet Excel/SQLite pipeline + scheduled CLI + validation suite,2947
+2. Business Analysis & Report,Basic,15000,150,4,7.0,3 findings + 3 charts (300 DPI) + action Excel sheet,2143
+2. Business Analysis & Report,Standard,25000,250,5,11.0,Clean + analysis + 4-page PDF report + 5-slide deck + Excel list,2273
+2. Business Analysis & Report,Premium,40000,350,5,16.0,Full Week-7 inkOS scope: Report + Deck + Excel + Dashboard + 30m call,2500
+3. Dashboard & Retainer,Basic,28000,250,5,12.0,Live mobile-ready Streamlit dashboard + CSV upload + Cloud link,2333
+3. Dashboard & Retainer,Standard,45000,400,7,18.0,Multi-tab Plotly Streamlit app + Excel export + report + walkthrough,2500
+3. Dashboard & Retainer,Premium,12000,300,30,5.0,Monthly refresh (KES 12K/mo SME | $300/mo consulting retainer),2400
