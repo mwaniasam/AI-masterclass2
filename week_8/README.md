@@ -27,13 +27,24 @@ week_8/
 |   |-- portfolio_showcase.md
 |   |-- notes.md
 |   \-- README.md
-\-- day38_pricing_data_work/
+|-- day38_pricing_data_work/
+|   |-- data/
+|   |   \-- service_menu_3x3.csv
+|   |-- charts/
+|   |   \-- pricing_tiers_comparison.png
+|   |-- pricing_calculator.py
+|   |-- service_menu.md
+|   |-- notes.md
+|   \-- README.md
+\-- day39_finding_data_clients/
     |-- data/
-    |   \-- service_menu_3x3.csv
+    |   \-- outreach_targets.csv
+    |-- output/
+    |   \-- client_outreach_pipeline.xlsx
     |-- charts/
-    |   \-- pricing_tiers_comparison.png
-    |-- pricing_calculator.py
-    |-- service_menu.md
+    |   \-- outreach_funnel_projection.png
+    |-- outreach_playbook.md
+    |-- pipeline_tracker.py
     |-- notes.md
     \-- README.md
 ```
@@ -66,6 +77,16 @@ Constructs a `3`-offering by `3`-tier (`9`-package) service menu (`KES 10K–45K
 
 ```bash
 python3 week_8/day38_pricing_data_work/pricing_calculator.py
+```
+
+---
+
+## Day 39: Finding Data Clients
+
+Maps five Kenyan business verticals without in-house analysts, drafts five observation-first outreach templates (`KES 136,000` staged pipeline), defines a weekly `5`-touchpoint outreach cadence (`20/month` -> `KES 25K–75K` modeled yield), and builds the formatted CRM queue [`client_outreach_pipeline.xlsx`](day39_finding_data_clients/output/client_outreach_pipeline.xlsx).
+
+```bash
+python3 week_8/day39_finding_data_clients/pipeline_tracker.py
 ```
 
 ---

@@ -1,0 +1,6 @@
+slot_id,channel,target_segment,observation_hook,recommended_tier,est_value_kes,proof_url,status
+OUT-01,LinkedIn DM,SACCOs & LPO Lenders,Financing SME LPOs with spreadsheet/manual award checks,2. Business Analysis (Premium) / Tier 02,40000,https://www.mwaaniasam.com/consulting/,Ready to Send (Manual)
+OUT-02,Facebook (Biashara Kenya),Retail & SME Service Hubs,Post asking how to speed up Monday M-Pesa Till reconciliation,3. Dashboard & Retainer (Basic),28000,https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/,Ready to Send (Manual)
+OUT-03,Upwork Proposal,NGOs & Development Orgs,Listing requesting messy donor CSV cleaning + automated charts,2. Business Analysis (Standard),25000,https://github.com/mwaniasam/AI-masterclass2/tree/main/week_7/day32_data_acquisition_and_cleaning,Ready to Apply (Manual)
+OUT-04,LinkedIn DM,Wholesale & Distribution,Operations lead scaling multi-county depot deliveries,2. Business Analysis (Standard),25000,https://github.com/mwaniasam/AI-masterclass2/tree/main/week_6/day30_business_analysis_report,Ready to Send (Manual)
+OUT-05,WhatsApp SME Community,Retail & Campus Print/Services,Discussion on repeat walk-ins and M-Pesa fee leakage,1. Data Cleaning & Audit (Standard),18000,https://ai-masterclass2-brlappsretondyan96fjfec.streamlit.app/,Ready to Send (Manual)
