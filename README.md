@@ -1,6 +1,6 @@
 # AI Masterclass — Phase II (Track B: Data Analyst)
 
-Projects, scripts, datasets, and written exercises from Phase II of the AI Masterclass (Data Analyst track). Each week is organized into self-contained folders with consistent naming (`week_1/`, `week_2/`, `week_3/`, `week_4/`, `week_5/`), a single `requirements.txt`, and relative paths inside every script so any analysis can be reproduced directly from the repository root.
+Projects, scripts, datasets, and written exercises from Phase II of the AI Masterclass (Data Analyst track, `Days 1–40` complete). Each week is organized into self-contained folders (`week_1/` through `week_8/`), a single `requirements.txt`, and relative paths inside every script so any analysis can be reproduced directly from the repository root.
 
 ---
 
@@ -249,12 +249,19 @@ AI-masterclass2/
     |   |-- service_menu.md
     |   |-- notes.md
     |   \-- README.md
-    \-- day39_finding_data_clients/
-        |-- data/                                    # outreach_targets.csv
-        |-- output/                                  # client_outreach_pipeline.xlsx
-        |-- charts/                                  # outreach_funnel_projection.png
-        |-- outreach_playbook.md
-        |-- pipeline_tracker.py
+    |-- day39_finding_data_clients/
+    |   |-- data/                                    # outreach_targets.csv
+    |   |-- output/                                  # client_outreach_pipeline.xlsx
+    |   |-- charts/                                  # outreach_funnel_projection.png
+    |   |-- outreach_playbook.md
+    |   |-- pipeline_tracker.py
+    |   |-- notes.md
+    |   \-- README.md
+    \-- day40_launch_day/
+        |-- data/                                    # track_b_completion_inventory.csv + ninety_day_roadmap.csv
+        |-- charts/                                  # ninety_day_launch_roadmap.png
+        |-- launch_kit.md
+        |-- launch_readiness_audit.py
         |-- notes.md
         \-- README.md
 ```
@@ -366,3 +373,4 @@ Commercial positioning, client-ready portfolio curation, pricing tiers, outreach
 | 37 | [Building Your Data Portfolio](week_8/day37_data_portfolio/) | Audited `6` repo projects (`M-Pesa Tracker 4/4`, `inkOS 3/4`, `Otieno 3/4`) + outcome showcase & GitHub/LinkedIn/Upwork copy | `python3 week_8/day37_data_portfolio/portfolio_audit.py` |
 | 38 | [Pricing Data Work](week_8/day38_pricing_data_work/) | `3x3` service menu (`KES 10K–45K`, `KES 12K/mo` retainer) aligned to `mwaaniasam.com/consulting` + quote engine & scripts | `python3 week_8/day38_pricing_data_work/pricing_calculator.py` |
 | 39 | [Finding Data Clients](week_8/day39_finding_data_clients/) | `5` observation-first outreach slots (`KES 136K` staged) + weekly `5`-touchpoint funnel & `client_outreach_pipeline.xlsx` | `python3 week_8/day39_finding_data_clients/pipeline_tracker.py` |
+| 40 | [Launch Day](week_8/day40_launch_day/) | Pre-launch kit, announcement & referral templates, `90`-day targets, and full Weeks `1–8` audit (`44` scripts, `40` charts) | `python3 week_8/day40_launch_day/launch_readiness_audit.py` |

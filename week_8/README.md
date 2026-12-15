@@ -36,15 +36,25 @@ week_8/
 |   |-- service_menu.md
 |   |-- notes.md
 |   \-- README.md
-\-- day39_finding_data_clients/
+|-- day39_finding_data_clients/
+|   |-- data/
+|   |   \-- outreach_targets.csv
+|   |-- output/
+|   |   \-- client_outreach_pipeline.xlsx
+|   |-- charts/
+|   |   \-- outreach_funnel_projection.png
+|   |-- outreach_playbook.md
+|   |-- pipeline_tracker.py
+|   |-- notes.md
+|   \-- README.md
+\-- day40_launch_day/
     |-- data/
-    |   \-- outreach_targets.csv
-    |-- output/
-    |   \-- client_outreach_pipeline.xlsx
+    |   |-- track_b_completion_inventory.csv
+    |   \-- ninety_day_roadmap.csv
     |-- charts/
-    |   \-- outreach_funnel_projection.png
-    |-- outreach_playbook.md
-    |-- pipeline_tracker.py
+    |   \-- ninety_day_launch_roadmap.png
+    |-- launch_kit.md
+    |-- launch_readiness_audit.py
     |-- notes.md
     \-- README.md
 ```
@@ -87,6 +97,16 @@ Maps five Kenyan business verticals without in-house analysts, drafts five obser
 
 ```bash
 python3 week_8/day39_finding_data_clients/pipeline_tracker.py
+```
+
+---
+
+## Day 40: Launch Day (`Track B Complete`)
+
+Finalizes pre-launch checklists, LinkedIn/X launch post, community live-demo showcase (`M-Pesa Business Tracker`), three warm referral WhatsApp templates, and `90`-day commercial targets (`KES 25K -> KES 40K -> KES 52K -> KES 92K` anchor) inside [`launch_kit.md`](day40_launch_day/launch_kit.md), while [`launch_readiness_audit.py`](day40_launch_day/launch_readiness_audit.py) audits all `8` completed weeks (`44` scripts, `40` PNG charts, `7` Excel workbooks, `8` PDFs).
+
+```bash
+python3 week_8/day40_launch_day/launch_readiness_audit.py
 ```
 
 ---
